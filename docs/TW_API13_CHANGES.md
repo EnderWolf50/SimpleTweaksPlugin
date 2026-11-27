@@ -1,0 +1,56 @@
+# SimpleTweaksPlugin Taiwan API 13 maintenance
+
+## Lineage
+
+- Upstream: <https://github.com/Caraxi/SimpleTweaksPlugin> (remote `upstream`, default branch `main`). The fork is remote `origin`.
+- Base: `e1b181a5574f49168bf40bebcbb4779f0d77637c` ("1.10.12.6", 2025-11-29). No tag; `git describe` gives `1.10.5.1-144-ge1b181a`. At this commit `SimpleTweaksPlugin.csproj` targets `net9.0-windows`, references `DalamudPackager` 13.0.0, sets `Version` 1.10.12.6, and restores from a lock file.
+- Evidence: the next upstream commit changing the API is `4cbb8753157a934bb126843d693a51491e0a0e6b` ("Preliminary 7.4", 2025-12-19), whose first parent is the base. It moves the target framework from `net9.0-windows` to `net10.0-windows`, `DalamudPackager` from 13.0.0 to 14.0.1, and `lib/KamiToolKit` to a newer revision.
+- Submodules: `lib/KamiToolKit` at `ec4704b299c78b85d618059e3dc17c045b6bf845` (MidoriKami/KamiToolKit, `Dalamud.NET.Sdk/13.1.0`).
+- Other remotes compared: `reference` (cycleapple/SimpleTweaksPlugin, branch `api13-tw`). Its merge base with upstream is `f2ba77b14f3fe2b3bf870210b44f8a0c4dabbf48` ("1.10.11.1", 2025-08-10), 34 first-parent commits before this base. Its only commit since then, `2c7b83c` ("fix: observe optional metrics request failures"), catches exceptions from the optional metrics upload in `MetricsService.cs` and raises `Version` to 1.10.11.2. It is a general robustness change, not a Taiwan client fix, and is not ported.
+
+## Changes
+
+- `Tweaks/Chat/ReplyChannelSwitch.cs`: adds a `ClientLanguage.TraditionalChinese` arm with the Taiwan `/r` error text `「/r」出現問題：1號指定的字串不存在。`. Without it the language switch reached its throwing default arm, so the Reply Channel Switch tweak failed to enable on the Taiwan client. The text is LogMessage row 3802 (`「<string(lstr3)>」出現問題：<num(lnum1)>號指定的<string(lstr2)>不存在。`) rendered with the command `/r`, parameter number 1 and Addon row 3632 (`字串`), the same rows the English text (`“/r” requires a valid string.`, Addon 3632 `string`) comes from.
+- `Tweaks/FixTarget.cs`: adds a `ClientLanguage.TraditionalChinese` regex `^「(.+)」出現問題：\d+號指定的目標名不正確。$`. Without it the regex was null and the chat handler threw a `NullReferenceException` on the first error message after `/target <name>`. The pattern is LogMessage row 3803 (`「<string(lstr3)>」出現問題：<num(lnum1)>號指定的<string(lstr2)>不正確。`) with Addon row 3621 (`目標名`), the rows behind the English `“(.+)” is not a valid target name.`; it captures the name as the other languages do.
+
+## Build and package
+
+`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 injector directory. The commands pass it explicitly as `DalamudLibPath`. Initialize the submodule first.
+
+```bash
+git -c url.https://github.com/.insteadOf=git@github.com: submodule update --init --recursive
+dotnet restore SimpleTweaksPlugin.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build SimpleTweaksPlugin.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
+
+Last verified build: 2026-11-27, commit `364e17ea3368229434c133941aaec7cd82b09b8a`; the branch tip adds only these docs, so its source is identical to that commit.
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 1.10.12.6.
+- Package: `bin/Release/SimpleTweaksPlugin/latest.zip`.
+- `latest.zip` SHA-256: `8b5571a84a50d3230abe7a62cea62a0764596f366b393e4e62751e7fb1037d32`.
+
+The cycleapple reference ships `AssemblyVersion` 1.10.11.2.
+
+## Runtime verification
+
+Confirmed in game: none.
+
+Signature scan (`scripts/sigscan.py` in the DalamudPlugins home repository, 2026-11-27) against the Taiwan `ffxiv_dx11.exe`: 100 byte patterns, 98 distinct, 1 missing. The missing one is `E8 ?? ?? ?? ?? 48 8D 4F 40 48 8B D0` in `Debugging/AddonDebug.cs`, hooked only when the "Enable Logging" box on the debug window's Addon Text tab is ticked, so only that debug logging is unavailable. It is unchanged since the reference merge base, so the reference build lacks it too. `E8 ?? ?? ?? ?? 41 B1 08` (`Tweaks/UiAdjustment/MarketEnhancements.cs`, the list setup hook) matches 20 call sites. Signature resolution takes the first, whose call target is the one 16 of the 20 share; whether it is the function the Market Enhancements tweak expects is an in-game check. Hooks declared through `TweakHook(typeof(...), nameof(...))` resolve through the Taiwan Dalamud's FFXIVClientStructs and are not part of the scan.
+
+Pending in the Taiwan client:
+
+- Load and reload Simple Tweaks, and open its configuration window.
+- Reply Channel Switch: typing `/r` alone switches the chat channel to Tell (the added error text is rendered from the sheets, not recorded from the client).
+- Fix '/target' command: `/target <part of a name>` targets the nearest matching object.
+- Market Enhancements: the market board result list still sets up and the tweak's additions appear.
+- Fixed offsets the plugin defines outside FFXIVClientStructs, which the scan cannot check. Added since the reference merge base: `Tweaks/AbstractTweaks/CommandTweak.cs` (`RaptureShellModule` + 0x2B2, macro error suppression for command tweaks) and `Tweaks/Chat/IncreaseChatBubbleLines.cs` (chat bubble entry `Timestamp` at 0x1B8). Present in the reference too: `Debugging/DebugManager.cs`, `Tweaks/CharaViewIncreasedZoom.cs`, `Tweaks/Chat/DisableChatAutoscroll.cs`, `Tweaks/EmoteLogSubcommand.cs`, `Tweaks/ExtendedMacroIcon.cs`, `Tweaks/OpenEstateAccess.cs`, `Tweaks/SpecialCharacterInput.cs`, `Tweaks/UiAdjustment/FadeUnavailableActions.cs`, `Tweaks/UiAdjustment/FastSearch.cs`, `Tweaks/UiAdjustment/RememberTitleSorting.cs`, `Utility/SendInput.cs`, `Utility/ValueParser.cs`, `lib/KamiToolKit/Nodes/InputText/TextInputNode.cs`.
+
+Known limitations on the Taiwan client, unchanged from upstream:
+
+- Tweaks that compare game text for English, Japanese, German and French only and fall back to English text elsewhere do not match Taiwan text: Auto Open Loot Window, Blue Action Info's duplicate check, Logos Tooltip, Exp Gain Level Percent (English-only regex).
+- The View On Console Games Wiki and View On Gamer Escape hotkeys read the English `Item` sheet, and View On Eriones the Japanese one. The Taiwan data has only Traditional Chinese sheets and Lumina returns those, so the sites are searched with the Traditional Chinese name.
+
+## Rebase policy
+
+Do not fast-forward `api13` across the API 14 transition `4cbb875`; the base is its first parent, so no newer upstream revision stays on API 13. Review and cherry-pick later upstream fixes individually, only once their API 13 compatibility and their signatures on the Taiwan executable are shown. Keep the base above when rebuilding or distributing this branch.
