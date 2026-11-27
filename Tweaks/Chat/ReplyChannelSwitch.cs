@@ -18,6 +18,7 @@ public class ReplyChannelSwitch : ChatTweaks.SubTweak {
             ClientLanguage.English => @"“/r” requires a valid string.",
             ClientLanguage.German => @"Das Textkommando „/r“ erfordert den Unterbefehl [Name/Eingabe] an 1. Stelle.",
             ClientLanguage.French => @"L'argument “nom” est manquant (/r).",
+            ClientLanguage.TraditionalChinese => @"「/r」出現問題：1號指定的字串不存在。",
             _ => throw new ArgumentOutOfRangeException()
         };
 
