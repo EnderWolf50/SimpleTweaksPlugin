@@ -25,6 +25,7 @@ public class FixTarget : Tweak {
             ClientLanguage.German => new Regex(@"^Der Unterbefehl \[Name des Ziels\] an der \d+\. Stelle des Textkommandos \((.+)\) ist fehlerhaft\.$"),
             ClientLanguage.French => new Regex(@"^Le \d+er? argument “nom de la cible” est incorrect \((.*?)\)\.$"),
             ClientLanguage.English => new Regex(@"^“(.+)” is not a valid target name\.$"),
+            ClientLanguage.TraditionalChinese => new Regex(@"^「(.+)」出現問題：\d+號指定的目標名不正確。$"),
             _ => null
         };
 
