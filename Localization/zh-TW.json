@@ -1,0 +1,2570 @@
+{
+  "All Tweaks": {
+    "message": "所有調整",
+    "description": "All Tweaks Tab Header"
+  },
+  "AutoLockHotbar / Description": {
+    "message": "在符合特定條件時自動鎖定快速鍵。",
+    "description": "[AutoLockHotbar] Tweak Description"
+  },
+  "AutoLockHotbar / Lock at beginning of combat.": {
+    "message": "戰鬥開始時鎖定。",
+    "description": "[AutoLockHotbar] [Config] Lock at beginning of combat."
+  },
+  "AutoLockHotbar / Lock Cross Hotbar": {
+    "message": "鎖定十字快速鍵",
+    "description": "[AutoLockHotbar] [Config] Lock Cross Hotbar"
+  },
+  "AutoLockHotbar / Lock when changing zone.": {
+    "message": "切換區域時鎖定。",
+    "description": "[AutoLockHotbar] [Config] Lock when changing zone."
+  },
+  "AutoLockHotbar / Name": {
+    "message": "自動鎖定快速鍵",
+    "description": "[AutoLockHotbar] Tweak Name"
+  },
+  "AutoLockHotbar / Unlock when combat ends.": {
+    "message": "戰鬥結束時解除鎖定。",
+    "description": "[AutoLockHotbar] [Config] Unlock when combat ends."
+  },
+  "AutoOpenCommendWindow / Description": {
+    "message": "任務完成時開啟最優隊員推薦視窗。",
+    "description": "[AutoOpenCommendWindow] Tweak Description"
+  },
+  "AutoOpenCommendWindow / Name": {
+    "message": "自動開啟最優隊員推薦視窗",
+    "description": "[AutoOpenCommendWindow] Tweak Name"
+  },
+  "AutoOpenLootWindow / Description": {
+    "message": "有新的戰利品可供擲骰時開啟戰利品視窗。",
+    "description": "[AutoOpenLootWindow] Tweak Description"
+  },
+  "AutoOpenLootWindow / Name": {
+    "message": "新增戰利品時開啟戰利品視窗",
+    "description": "[AutoOpenLootWindow] Tweak Name"
+  },
+  "AutoRefreshMaterialList / Description": {
+    "message": "自動重新整理所需材料列表與配方樹狀圖視窗。",
+    "description": "[AutoRefreshMaterialList] Tweak Description"
+  },
+  "AutoRefreshMaterialList / Name": {
+    "message": "自動重新整理材料列表",
+    "description": "[AutoRefreshMaterialList] Tweak Name"
+  },
+  "BaitCommand / Description": {
+    "message": "新增 /bait 指令以切換釣餌。",
+    "description": "[BaitCommand] Tweak Description"
+  },
+  "BaitCommand / Name": {
+    "message": "釣餌指令",
+    "description": "[BaitCommand] Tweak Name"
+  },
+  "Category / Chat": {
+    "message": "聊天",
+    "description": "Tweak Category"
+  },
+  "Category / Command": {
+    "message": "指令",
+    "description": "Tweak Category"
+  },
+  "Category / Experimental": {
+    "message": "實驗性",
+    "description": "Tweak Category"
+  },
+  "Category / Other": {
+    "message": "其他",
+    "description": "Tweak Category"
+  },
+  "Category / QoL": {
+    "message": "便利性",
+    "description": "Tweak Category"
+  },
+  "Category / Tooltip": {
+    "message": "說明提示",
+    "description": "Tweak Category"
+  },
+  "Category / UI": {
+    "message": "介面",
+    "description": "Tweak Category"
+  },
+  "CharaCardCommand / Description": {
+    "message": "新增開啟冒險者銘牌的指令。",
+    "description": "[CharaCardCommand] Tweak Description"
+  },
+  "CharaCardCommand / Name": {
+    "message": "開啟冒險者銘牌指令",
+    "description": "[CharaCardCommand] Tweak Name"
+  },
+  "CharacterClassSwitcher / Description": {
+    "message": "可點選職業以切換至對應套裝。",
+    "description": "[CharacterClassSwitcher] Tweak Description"
+  },
+  "CharacterClassSwitcher / Name": {
+    "message": "角色視窗職業切換",
+    "description": "[CharacterClassSwitcher] Tweak Name"
+  },
+  "CharaViewIncreasedZoom / Description": {
+    "message": "可在試穿、查看等角色預覽畫面中幾乎無限放大。",
+    "description": "[CharaViewIncreasedZoom] Tweak Description"
+  },
+  "CharaViewIncreasedZoom / Name": {
+    "message": "角色預覽放大倍率提升",
+    "description": "[CharaViewIncreasedZoom] Tweak Name"
+  },
+  "ChatTweaks / Name": {
+    "message": "聊天調整",
+    "description": "[ChatTweaks] Tweak Name"
+  },
+  "ChatTweaks@CaseInsensitiveCommands / Description": {
+    "message": "輸入文字指令時不區分大小寫。",
+    "description": "[CaseInsensitiveCommands] Tweak Description"
+  },
+  "ChatTweaks@CaseInsensitiveCommands / Name": {
+    "message": "文字指令不區分大小寫",
+    "description": "[CaseInsensitiveCommands] Tweak Name"
+  },
+  "ChatTweaks@CaseInsensitiveCommands / Resolve Dalamud-provided commands)": {
+    "message": "解析 Dalamud 提供的指令)",
+    "description": "[CaseInsensitiveCommands] [Config] Resolve Dalamud-provided commands)"
+  },
+  "ChatTweaks@ChatNameColours / ApplyDefaultColour": {
+    "message": "未列出的玩家使用指定顏色",
+    "description": "[ChatNameColours] Chat Name Colours - Use a specific colour for unlisted players"
+  },
+  "ChatTweaks@ChatNameColours / Description": {
+    "message": "在聊天中為玩家隨機上色，或手動設定名稱顏色。",
+    "description": "[ChatNameColours] Tweak Description"
+  },
+  "ChatTweaks@ChatNameColours / LegacyColours": {
+    "message": "使用舊的顏色限制。",
+    "description": "[ChatNameColours] Chat Name Colours - Use old colour limits."
+  },
+  "ChatTweaks@ChatNameColours / Name": {
+    "message": "聊天名稱顏色",
+    "description": "[ChatNameColours] Tweak Name"
+  },
+  "ChatTweaks@ChatNameColours / NameAlreadyAddedError": {
+    "message": "名稱已在列表中。",
+    "description": "[ChatNameColours] Chat Name Colours - Name is already in list."
+  },
+  "ChatTweaks@ChatNameColours / Player Name": {
+    "message": "玩家名稱",
+    "description": "[ChatNameColours] Chat Name Colours - Player Name"
+  },
+  "ChatTweaks@ChatNameColours / RandomColours": {
+    "message": "未列出的玩家使用隨機顏色",
+    "description": "[ChatNameColours] Chat Name Colours - Use random colours for unlisted players"
+  },
+  "ChatTweaks@ChatNameColours / Server": {
+    "message": "伺服器",
+    "description": "[ChatNameColours] Chat Name Colours - Server"
+  },
+  "ChatTweaks@ChatSoundsEverywhere / Description": {
+    "message": "在所有頻道啟用 <se.#> 聊天音效。",
+    "description": "[ChatSoundsEverywhere] Tweak Description"
+  },
+  "ChatTweaks@ChatSoundsEverywhere / Name": {
+    "message": "所有頻道聊天音效",
+    "description": "[ChatSoundsEverywhere] Tweak Name"
+  },
+  "ChatTweaks@ClickableLinks / Description": {
+    "message": "解析聊天中貼出的連結並可點選開啟。",
+    "description": "[ClickableLinks] Tweak Description"
+  },
+  "ChatTweaks@ClickableLinks / Name": {
+    "message": "聊天連結可點選",
+    "description": "[ClickableLinks] Tweak Name"
+  },
+  "ChatTweaks@CustomTimestampFormat / Description": {
+    "message": "自訂聊天訊息顯示的時間戳記。",
+    "description": "[CustomTimestampFormat] Tweak Description"
+  },
+  "ChatTweaks@CustomTimestampFormat / Name": {
+    "message": "自訂時間戳記格式",
+    "description": "[CustomTimestampFormat] Tweak Name"
+  },
+  "ChatTweaks@DisableAutoChatInputs / Description": {
+    "message": "防止遊戲在聊天輸入欄插入 <flag> 等參數。",
+    "description": "[DisableAutoChatInputs] Tweak Description"
+  },
+  "ChatTweaks@DisableAutoChatInputs / Disable <flag> when setting map flags.": {
+    "message": "設定地圖旗標時不插入 <flag>。",
+    "description": "[DisableAutoChatInputs] [Config] Disable <flag> when setting map flags."
+  },
+  "ChatTweaks@DisableAutoChatInputs / Disable <item> when linking items.": {
+    "message": "連結道具時不插入 <item>。",
+    "description": "[DisableAutoChatInputs] [Config] Disable <item> when linking items."
+  },
+  "ChatTweaks@DisableAutoChatInputs / Disable <pfinder> when linking party finder.": {
+    "message": "連結隊員招募時不插入 <pfinder>。",
+    "description": "[DisableAutoChatInputs] [Config] Disable <pfinder> when linking party finder."
+  },
+  "ChatTweaks@DisableAutoChatInputs / Disable <quest> when linking quests.": {
+    "message": "連結任務時不插入 <quest>。",
+    "description": "[DisableAutoChatInputs] [Config] Disable <quest> when linking quests."
+  },
+  "ChatTweaks@DisableAutoChatInputs / Disable <status> when linking a status.": {
+    "message": "連結狀態時不插入 <status>。",
+    "description": "[DisableAutoChatInputs] [Config] Disable <status> when linking a status."
+  },
+  "ChatTweaks@DisableAutoChatInputs / Name": {
+    "message": "停用聊天自動輸入",
+    "description": "[DisableAutoChatInputs] Tweak Name"
+  },
+  "ChatTweaks@DisableChatAutoscroll / AllowAutoscrollLabel": {
+    "message": "以下分頁一律允許自動捲動：",
+    "description": "[DisableChatAutoscroll] Smart AutoScroll - Always allow autoscrolling in:"
+  },
+  "ChatTweaks@DisableChatAutoscroll / Description": {
+    "message": "往上捲動時，嘗試避免收到新聊天訊息後自動捲動。",
+    "description": "[DisableChatAutoscroll] Tweak Description"
+  },
+  "ChatTweaks@DisableChatAutoscroll / Name": {
+    "message": "智慧自動捲動",
+    "description": "[DisableChatAutoscroll] Tweak Name"
+  },
+  "ChatTweaks@DisableChatAutoscroll / TabLabel": {
+    "message": "分頁 {0}",
+    "description": "[DisableChatAutoscroll] Smart AutoScroll - Tab {0}"
+  },
+  "ChatTweaks@DisableChatMovement / Description": {
+    "message": "防止移動訊息視窗。",
+    "description": "[DisableChatMovement] Tweak Description"
+  },
+  "ChatTweaks@DisableChatMovement / Name": {
+    "message": "禁止移動訊息視窗",
+    "description": "[DisableChatMovement] Tweak Name"
+  },
+  "ChatTweaks@DisableChatResize / Description": {
+    "message": "防止調整訊息視窗大小。",
+    "description": "[DisableChatResize] Tweak Description"
+  },
+  "ChatTweaks@DisableChatResize / Name": {
+    "message": "禁止調整訊息視窗大小",
+    "description": "[DisableChatResize] Tweak Name"
+  },
+  "ChatTweaks@EchoPartyFinder / Description": {
+    "message": "加入隊伍並進入任務時，將隊員招募說明輸出至聊天。",
+    "description": "[EchoPartyFinder] Tweak Description"
+  },
+  "ChatTweaks@EchoPartyFinder / Name": {
+    "message": "輸出隊員招募說明",
+    "description": "[EchoPartyFinder] Tweak Name"
+  },
+  "ChatTweaks@EchoStorySelection / Description": {
+    "message": "任務中出現多個選項時，將所選選項輸出至聊天。",
+    "description": "[EchoStorySelection] Tweak Description"
+  },
+  "ChatTweaks@EchoStorySelection / Display Character Name": {
+    "message": "顯示角色名稱",
+    "description": "[EchoStorySelection] [Config] Display Character Name"
+  },
+  "ChatTweaks@EchoStorySelection / Name": {
+    "message": "輸出劇情選項",
+    "description": "[EchoStorySelection] Tweak Name"
+  },
+  "ChatTweaks@ExpGainLevelPercent / Description": {
+    "message": "在聊天的經驗值獲得訊息中加入占下一級所需經驗值的百分比。",
+    "description": "[ExpGainLevelPercent] Tweak Description"
+  },
+  "ChatTweaks@ExpGainLevelPercent / Name": {
+    "message": "顯示經驗值占等級百分比",
+    "description": "[ExpGainLevelPercent] Tweak Name"
+  },
+  "ChatTweaks@HideChat / Description": {
+    "message": "提供隱藏聊天的指令。（/chatvis show|hide|toggle）",
+    "description": "[HideChat] Tweak Description"
+  },
+  "ChatTweaks@HideChat / Name": {
+    "message": "隱藏聊天",
+    "description": "[HideChat] Tweak Name"
+  },
+  "ChatTweaks@HideChatAuto / Description": {
+    "message": "除了輸入文字時以外，自動隱藏聊天。",
+    "description": "[HideChatAuto] Tweak Description"
+  },
+  "ChatTweaks@HideChatAuto / Name": {
+    "message": "自動隱藏聊天",
+    "description": "[HideChatAuto] Tweak Name"
+  },
+  "ChatTweaks@HideChatPanelButtons / Description": {
+    "message": "在從主視窗分離的面板上隱藏訊息視窗名稱與關閉按鈕。",
+    "description": "[HideChatPanelButtons] Tweak Description"
+  },
+  "ChatTweaks@HideChatPanelButtons / Name": {
+    "message": "隱藏聊天面板按鈕",
+    "description": "[HideChatPanelButtons] Tweak Name"
+  },
+  "ChatTweaks@ImprovedFontSizes / Description": {
+    "message": "可將訊息視窗的字體大小調整至超出預設範圍，並讓分離的聊天分頁與主分頁分別保留字體大小。",
+    "description": "[ImprovedFontSizes] Tweak Description"
+  },
+  "ChatTweaks@ImprovedFontSizes / Name": {
+    "message": "改良聊天字體大小",
+    "description": "[ImprovedFontSizes] Tweak Name"
+  },
+  "ChatTweaks@PrintSearchComment / Description": {
+    "message": "將被查看者的個性簽名輸出至聊天。",
+    "description": "[PrintSearchComment] Tweak Description"
+  },
+  "ChatTweaks@PrintSearchComment / Name": {
+    "message": "輸出個性簽名",
+    "description": "[PrintSearchComment] Tweak Name"
+  },
+  "ChatTweaks@RenameChatTabs / Description": {
+    "message": "可重新命名訊息視窗中的通常與戰鬥分頁。",
+    "description": "[RenameChatTabs] Tweak Description"
+  },
+  "ChatTweaks@RenameChatTabs / Name": {
+    "message": "重新命名聊天分頁",
+    "description": "[RenameChatTabs] Tweak Name"
+  },
+  "ChatTweaks@RenameChatTabs / TabLabel": {
+    "message": "分頁 {0}",
+    "description": "[RenameChatTabs] Rename Chat Tabs - Tab {0}"
+  },
+  "ChatTweaks@ReplyChannelSwitch / Description": {
+    "message": "輸入 /r 即可將目前聊天頻道設為悄悄話。",
+    "description": "[ReplyChannelSwitch] Tweak Description"
+  },
+  "ChatTweaks@ReplyChannelSwitch / Name": {
+    "message": "回覆頻道切換",
+    "description": "[ReplyChannelSwitch] Tweak Name"
+  },
+  "ChatTweaks@StickyChat / Description": {
+    "message": "使用臨時聊天訊息時一併切換聊天頻道。\n範例：「/p hello!」會將聊天頻道設為小隊",
+    "description": "[StickyChat] Tweak Description"
+  },
+  "ChatTweaks@StickyChat / Name": {
+    "message": "固定聊天頻道",
+    "description": "[StickyChat] Tweak Name"
+  },
+  "ChatTweaks@StickyShoutChat / Description": {
+    "message": "防止遊戲自動切離喊話頻道。",
+    "description": "[StickyShoutChat] Tweak Description"
+  },
+  "ChatTweaks@StickyShoutChat / Name": {
+    "message": "固定喊話頻道",
+    "description": "[StickyShoutChat] Tweak Name"
+  },
+  "ChatTweaks@ZoomedChatCustomization / Description": {
+    "message": "可自訂放大聊天畫面的大小與位置。",
+    "description": "[ZoomedChatCustomization] Tweak Description"
+  },
+  "ChatTweaks@ZoomedChatCustomization / Name": {
+    "message": "自訂放大聊天畫面",
+    "description": "[ZoomedChatCustomization] Tweak Name"
+  },
+  "ChrDirCommand / Description": {
+    "message": "新增開啟用戶端角色資料儲存目錄的指令。",
+    "description": "[ChrDirCommand] Tweak Description"
+  },
+  "ChrDirCommand / Name": {
+    "message": "角色目錄指令",
+    "description": "[ChrDirCommand] Tweak Name"
+  },
+  "ClickableAlarm / Description": {
+    "message": "可點選基本情報列中的鬧鐘圖示以開啟鬧鐘視窗。",
+    "description": "[ClickableAlarm] Tweak Description"
+  },
+  "ClickableAlarm / Name": {
+    "message": "鬧鐘圖示可點選",
+    "description": "[ClickableAlarm] Tweak Name"
+  },
+  "CombatMovementControl / Description": {
+    "message": "依是否在戰鬥中或是否拔出武器，切換標準與傳統移動操作類型。",
+    "description": "[CombatMovementControl] Tweak Description"
+  },
+  "CombatMovementControl / Name": {
+    "message": "戰鬥移動操作類型控制",
+    "description": "[CombatMovementControl] Tweak Name"
+  },
+  "CommandAlias / \nEnabled": {
+    "message": "\n啟用",
+    "description": "[CommandAlias] Command Alias - \nEnabled"
+  },
+  "CommandAlias / \nInput Command": {
+    "message": "\n輸入指令",
+    "description": "[CommandAlias] Command Alias - \nInput Command"
+  },
+  "CommandAlias / \nOutput Command": {
+    "message": "\n輸出指令",
+    "description": "[CommandAlias] Command Alias - \nOutput Command"
+  },
+  "CommandAlias / Alt\nMode": {
+    "message": "Alt\n模式",
+    "description": "[CommandAlias] Command Alias - Alt\nMode"
+  },
+  "CommandAlias / Description": {
+    "message": "可將輸入聊天欄的指令替換為其他指令。",
+    "description": "[CommandAlias] Tweak Description"
+  },
+  "CommandAlias / EmptyInputError": {
+    "message": "輸入不可為空。",
+    "description": "[CommandAlias] Command Alias - Input must not be empty."
+  },
+  "CommandAlias / EmptyOutputError": {
+    "message": "輸出不可為空。",
+    "description": "[CommandAlias] Command Alias - Output must not be empty."
+  },
+  "CommandAlias / Enabled": {
+    "message": "啟用",
+    "description": "[CommandAlias] Command Alias - Enabled"
+  },
+  "CommandAlias / Input Command": {
+    "message": "輸入指令",
+    "description": "[CommandAlias] Command Alias - Input Command"
+  },
+  "CommandAlias / Instruction": {
+    "message": "新增指令別名列表。指令開頭請勿加上「/」\n這些別名依設計不適用於巨集。",
+    "description": "[CommandAlias] Command Alias - Add list of command alias. Do not start command with the '/'\nThese aliases, by design, do not work with macros."
+  },
+  "CommandAlias / MacroHelp": {
+    "message": "巨集不支援別名，以免巨集備份至伺服器時將別名送往伺服器。\n請在巨集中使用原本的指令。",
+    "description": "[CommandAlias] Macro Help Tooltip"
+  },
+  "CommandAlias / Name": {
+    "message": "指令別名",
+    "description": "[CommandAlias] Tweak Name"
+  },
+  "CommandAlias / New Label": {
+    "message": "新增：",
+    "description": "[CommandAlias] Command Alias - New:"
+  },
+  "CommandAlias / Output Command": {
+    "message": "輸出指令",
+    "description": "[CommandAlias] Command Alias - Output Command"
+  },
+  "CommandAlias / ProtectedCommandError": {
+    "message": "「/{0}」是受保護的指令。",
+    "description": "[CommandAlias] Command Alias - '/{0}' is a protected command."
+  },
+  "ContentsFinderConfirmClassSwitch / Description": {
+    "message": "點選出發確認視窗中的「先前」職業圖示以切換職業。",
+    "description": "[ContentsFinderConfirmClassSwitch] Tweak Description"
+  },
+  "ContentsFinderConfirmClassSwitch / Name": {
+    "message": "出發確認切換職業",
+    "description": "[ContentsFinderConfirmClassSwitch] Tweak Name"
+  },
+  "CustomDefaultQuantity / Description": {
+    "message": "可自訂使用「從僱員處取回指定數量」與「交給僱員保管指定數量」時的預設數量。",
+    "description": "[CustomDefaultQuantity] Tweak Description"
+  },
+  "CustomDefaultQuantity / Name": {
+    "message": "自訂保管與取回的預設數量",
+    "description": "[CustomDefaultQuantity] Tweak Name"
+  },
+  "CustomizeGroupPoseCameraControl / Description": {
+    "message": "可自訂集體動作中的鏡頭操作",
+    "description": "[CustomizeGroupPoseCameraControl] Tweak Description"
+  },
+  "CustomizeGroupPoseCameraControl / Name": {
+    "message": "自訂集體動作鏡頭操作",
+    "description": "[CustomizeGroupPoseCameraControl] Tweak Name"
+  },
+  "DataCentreOnTitleScreen / Description": {
+    "message": "在標題畫面顯示目前的 DC",
+    "description": "[DataCentreOnTitleScreen] Tweak Description"
+  },
+  "DataCentreOnTitleScreen / Name": {
+    "message": "標題畫面顯示 DC",
+    "description": "[DataCentreOnTitleScreen] Tweak Name"
+  },
+  "DataCentreOnTitleScreen / Show Service Account Number": {
+    "message": "顯示遊戲帳號編號",
+    "description": "[DataCentreOnTitleScreen] [Config] Show Service Account Number"
+  },
+  "DisableCameraCulling / Description": {
+    "message": "停用鏡頭過於靠近時隱藏角色的功能。",
+    "description": "[DisableCameraCulling] Tweak Description"
+  },
+  "DisableCameraCulling / Name": {
+    "message": "停用鏡頭剔除",
+    "description": "[DisableCameraCulling] Tweak Name"
+  },
+  "DisableClickTargeting / AddButton": {
+    "message": "新增",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Add"
+  },
+  "DisableClickTargeting / CombatHeader": {
+    "message": "僅限\n戰鬥中",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Only in\nCombat"
+  },
+  "DisableClickTargeting / DefaultNameText": {
+    "message": "預設（未符合的名稱）",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Default (Unmatched Names)"
+  },
+  "DisableClickTargeting / Description": {
+    "message": "可停用滑鼠左鍵與右鍵點選時的選取目標功能。",
+    "description": "[DisableClickTargeting] Tweak Description"
+  },
+  "DisableClickTargeting / EverythingDisabled": {
+    "message": "全部停用的話就什麼也不會做……",
+    "description": "[DisableClickTargeting] Disable Click Targeting - It is doing nothing if everything is disabled..."
+  },
+  "DisableClickTargeting / LeftHeader": {
+    "message": "停用\n左鍵",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Disable\nLeft"
+  },
+  "DisableClickTargeting / Name": {
+    "message": "停用點選目標",
+    "description": "[DisableClickTargeting] Tweak Name"
+  },
+  "DisableClickTargeting / NameFiltering": {
+    "message": "啟用名稱篩選",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Enable Name Filtering"
+  },
+  "DisableClickTargeting / NameFiltersHelp": {
+    "message": "個別對象的選項：",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Per actor options for "
+  },
+  "DisableClickTargeting / NameFiltersLabel": {
+    "message": "名稱篩選：",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Name Filters:"
+  },
+  "DisableClickTargeting / NameHeader": {
+    "message": "\n名稱",
+    "description": "[DisableClickTargeting] Disable Click Targeting - \nName"
+  },
+  "DisableClickTargeting / NamePlaceholder": {
+    "message": "名稱",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Name"
+  },
+  "DisableClickTargeting / PlayerHeader": {
+    "message": "僅限\n玩家",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Only\nPlayers"
+  },
+  "DisableClickTargeting / RemoveTooltip": {
+    "message": "移除 {0}",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Remove {0}"
+  },
+  "DisableClickTargeting / RightHeader": {
+    "message": "停用\n右鍵",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Disable\nRight"
+  },
+  "DisableClickTargeting / SimpleCombatOnly": {
+    "message": "僅在戰鬥中停用",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Only disable in combat"
+  },
+  "DisableClickTargeting / SimpleDisableLeftClick": {
+    "message": "停用左鍵點選目標",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Disable Left Click Targeting"
+  },
+  "DisableClickTargeting / SimpleDisableRightClick": {
+    "message": "停用右鍵點選目標",
+    "description": "[DisableClickTargeting] Disable Click Targeting - Disable Right Click Targeting"
+  },
+  "DisableMountVolumeChange / Description": {
+    "message": "防止坐騎音樂在靜止時變小聲。",
+    "description": "[DisableMountVolumeChange] Tweak Description"
+  },
+  "DisableMountVolumeChange / Name": {
+    "message": "停用坐騎音樂音量變化",
+    "description": "[DisableMountVolumeChange] Tweak Name"
+  },
+  "DisableMouseCameraControl / Description": {
+    "message": "停用所有以滑鼠操作鏡頭的功能。",
+    "description": "[DisableMouseCameraControl] Tweak Description"
+  },
+  "DisableMouseCameraControl / Name": {
+    "message": "停用滑鼠鏡頭操作",
+    "description": "[DisableMouseCameraControl] Tweak Name"
+  },
+  "DisableNoviceNetworkAutoSwitch / Description": {
+    "message": "停用登入或傳送至其他伺服器時自動選擇新人頻道。",
+    "description": "[DisableNoviceNetworkAutoSwitch] Tweak Description"
+  },
+  "DisableNoviceNetworkAutoSwitch / Name": {
+    "message": "停用新人頻道自動切換",
+    "description": "[DisableNoviceNetworkAutoSwitch] Tweak Name"
+  },
+  "DisableTitleScreenMovie / Description": {
+    "message": "防止標題畫面在 60 秒後播放開場影片。",
+    "description": "[DisableTitleScreenMovie] Tweak Description"
+  },
+  "DisableTitleScreenMovie / Name": {
+    "message": "停用標題畫面影片",
+    "description": "[DisableTitleScreenMovie] Tweak Name"
+  },
+  "DutyTimer / Description": {
+    "message": "完成任務時顯示該任務花費的時間。",
+    "description": "[DutyTimer] Tweak Description"
+  },
+  "DutyTimer / Name": {
+    "message": "任務計時",
+    "description": "[DutyTimer] Tweak Name"
+  },
+  "EmoteLogServerBarEntry / Description": {
+    "message": "在基本情報列顯示情感動作記錄的狀態。",
+    "description": "[EmoteLogServerBarEntry] Tweak Description"
+  },
+  "EmoteLogServerBarEntry / Name": {
+    "message": "基本情報列顯示情感動作記錄狀態",
+    "description": "[EmoteLogServerBarEntry] Tweak Name"
+  },
+  "EmoteLogSubcommand / Description": {
+    "message": "停用情感動作記錄時，為情感動作新增「text」子指令。  /yes text",
+    "description": "[EmoteLogSubcommand] Tweak Description"
+  },
+  "EmoteLogSubcommand / Name": {
+    "message": "情感動作記錄子指令",
+    "description": "[EmoteLogSubcommand] Tweak Name"
+  },
+  "Enabled Tweaks": {
+    "message": "已啟用的調整",
+    "description": "Enabled Tweaks Tab Header"
+  },
+  "EnsureTooltipRemainsOnScreen / Description": {
+    "message": "防止說明提示延伸到畫面底部之外。搭配會加長說明提示的調整時很有用。",
+    "description": "[EnsureTooltipRemainsOnScreen] Tweak Description"
+  },
+  "EnsureTooltipRemainsOnScreen / Name": {
+    "message": "確保說明提示留在畫面內",
+    "description": "[EnsureTooltipRemainsOnScreen] Tweak Name"
+  },
+  "EnsureTooltipRemainsOnScreen / Padding": {
+    "message": "邊距",
+    "description": "[EnsureTooltipRemainsOnScreen] [Config] Padding"
+  },
+  "EquipFromHotbar / Description": {
+    "message": "可裝備設定在快速鍵上的道具。",
+    "description": "[EquipFromHotbar] Tweak Description"
+  },
+  "EquipFromHotbar / Name": {
+    "message": "從快速鍵裝備道具",
+    "description": "[EquipFromHotbar] Tweak Name"
+  },
+  "EquipJobCommand / Description": {
+    "message": "新增切換至職業或特職套裝的指令。",
+    "description": "[EquipJobCommand] Tweak Description"
+  },
+  "EquipJobCommand / Name": {
+    "message": "裝備職業指令",
+    "description": "[EquipJobCommand] Tweak Name"
+  },
+  "EquipJobCommand / PriorityHelp": {
+    "message": "在職業／特職之間通用時很有用（例如 /equipjob pld gla）",
+    "description": "[EquipJobCommand] Allow Priority Tooltip"
+  },
+  "EquipJobCommand / PriorityName": {
+    "message": "允許職業優先順序列表？（僅可使用縮寫）",
+    "description": "[EquipJobCommand] Allow Priority Config Option"
+  },
+  "EstateListCommand / Description": {
+    "message": "新增開啟好友房屋列表的指令。（/estatelist）",
+    "description": "[EstateListCommand] Tweak Description"
+  },
+  "EstateListCommand / Name": {
+    "message": "房屋列表指令",
+    "description": "[EstateListCommand] Tweak Name"
+  },
+  "ExitGame / Description": {
+    "message": "按下 Alt + F4 會安全地關閉遊戲。",
+    "description": "[ExitGame] Tweak Description"
+  },
+  "ExitGame / Name": {
+    "message": "Alt + F4 結束遊戲",
+    "description": "[ExitGame] Tweak Name"
+  },
+  "ExtendedMacroIcon / Description": {
+    "message": "可在巨集中使用「/macroicon # id」指定特定圖示 ID。",
+    "description": "[ExtendedMacroIcon] Tweak Description"
+  },
+  "ExtendedMacroIcon / Name": {
+    "message": "擴充巨集圖示",
+    "description": "[ExtendedMacroIcon] Tweak Name"
+  },
+  "FixedShadowDistance / Description": {
+    "message": "為陰影繪製設定固定值，避免飛行時改變。",
+    "description": "[FixedShadowDistance] Tweak Description"
+  },
+  "FixedShadowDistance / Name": {
+    "message": "固定陰影距離",
+    "description": "[FixedShadowDistance] Tweak Name"
+  },
+  "FixedShadowDistance / Shadow Distance": {
+    "message": "陰影距離",
+    "description": "[FixedShadowDistance] Fixed Shadow Distance - Shadow Distance"
+  },
+  "FixTarget / Description": {
+    "message": "可使用預設的「/target」指令以名稱選取玩家或 NPC。",
+    "description": "[FixTarget] Tweak Description"
+  },
+  "FixTarget / Name": {
+    "message": "修正「/target」指令",
+    "description": "[FixTarget] Tweak Name"
+  },
+  "FurnitureClocksCustomTime / Description": {
+    "message": "變更時鐘家具顯示的時間。",
+    "description": "[FurnitureClocksCustomTime] Tweak Description"
+  },
+  "FurnitureClocksCustomTime / Mode": {
+    "message": "模式",
+    "description": "[FurnitureClocksCustomTime] [Config] Mode"
+  },
+  "FurnitureClocksCustomTime / Name": {
+    "message": "時鐘家具使用自訂時間",
+    "description": "[FurnitureClocksCustomTime] Tweak Name"
+  },
+  "GcArmyChemistryAvailable / Description": {
+    "message": "在有新吉兆可用的冒險者分隊隊員上方顯示圖示。",
+    "description": "[GcArmyChemistryAvailable] Tweak Description"
+  },
+  "GcArmyChemistryAvailable / Name": {
+    "message": "冒險者分隊吉兆可用圖示",
+    "description": "[GcArmyChemistryAvailable] Tweak Name"
+  },
+  "GearsetSaveCurrent / Description": {
+    "message": "以目前的裝備更新使用中的套裝。",
+    "description": "[GearsetSaveCurrent] Tweak Description"
+  },
+  "GearsetSaveCurrent / Name": {
+    "message": "套裝更新指令",
+    "description": "[GearsetSaveCurrent] Tweak Name"
+  },
+  "General Options / Analytics Opt Out": {
+    "message": "不提供使用統計",
+    "description": "General Options / Analytics Opt Out - Opt out of metrics"
+  },
+  "General Options / Auto Open Changelog": {
+    "message": "自動開啟新的更新記錄",
+    "description": "General Options / Auto Open Changelog - Open New Changelogs Automatically"
+  },
+  "General Options / Disable Changelog Notice": {
+    "message": "停用更新記錄通知",
+    "description": "General Options / Disable Changelog Notice - Disable Changelog Notifications"
+  },
+  "General Options / Festive Decorations": {
+    "message": "節慶裝飾",
+    "description": "General Options / Festive Decorations - Festive Decorations"
+  },
+  "General Options / Formatting Culture": {
+    "message": "格式化文化設定",
+    "description": "General Options / Formatting Culture - Formatting Culture"
+  },
+  "General Options / Hide KoFi": {
+    "message": "隱藏 Ko-fi 連結。",
+    "description": "General Options / Hide KoFi - Hide Ko-fi link."
+  },
+  "General Options / Language": {
+    "message": "語言",
+    "description": "General Options / Language - Language"
+  },
+  "General Options / Show Experimental Tweaks": {
+    "message": "顯示實驗性調整。",
+    "description": "General Options / Show Experimental Tweaks - Show Experimental Tweaks."
+  },
+  "General Options / Show Tweak Descriptions": {
+    "message": "顯示調整說明。",
+    "description": "General Options / Show Tweak Descriptions - Show tweak descriptions."
+  },
+  "General Options / Show Tweak IDs": {
+    "message": "顯示調整 ID。",
+    "description": "General Options / Show Tweak IDs - Show tweak IDs."
+  },
+  "General Options / TabHeader": {
+    "message": "一般選項",
+    "description": "General Options / TabHeader - General Options"
+  },
+  "General Options / Use Fuzzy Search": {
+    "message": "使用模糊搜尋",
+    "description": "General Options / Use Fuzzy Search - Use fuzzy search"
+  },
+  "General Options / Visible Category Tabs": {
+    "message": "顯示的分類分頁",
+    "description": "General Options / Visible Category Tabs - Visible Category Tabs"
+  },
+  "General Tweaks": {
+    "message": "一般調整",
+    "description": "General Tweaks Tab Header"
+  },
+  "Hide Tweak": {
+    "message": "隱藏調整",
+    "description": "Hide Tweak - Hide Tweak"
+  },
+  "HideHotbarLock / Description": {
+    "message": "隱藏快速鍵鎖定按鈕，並可選擇在按住 SHIFT 時顯示。",
+    "description": "[HideHotbarLock] Tweak Description"
+  },
+  "HideHotbarLock / Name": {
+    "message": "隱藏快速鍵鎖定",
+    "description": "[HideHotbarLock] Tweak Name"
+  },
+  "HideMouseAfterInactivity / Description": {
+    "message": "像影片播放器一樣，在一段時間沒有操作後隱藏滑鼠游標。",
+    "description": "[HideMouseAfterInactivity] Tweak Description"
+  },
+  "HideMouseAfterInactivity / Name": {
+    "message": "閒置後隱藏滑鼠游標",
+    "description": "[HideMouseAfterInactivity] Tweak Name"
+  },
+  "HighResScreenshots / Description": {
+    "message": "可拍攝更高解析度的截圖、隱藏 Dalamud 與遊戲介面，並移除截圖上的版權聲明。",
+    "description": "[HighResScreenshots] Tweak Description"
+  },
+  "HighResScreenshots / Name": {
+    "message": "截圖改良",
+    "description": "[HighResScreenshots] Tweak Name"
+  },
+  "HotkeyHelper.Set": {
+    "message": "設定快捷鍵",
+    "description": "HotkeyHelper.Set - Set Keybind"
+  },
+  "HouseLightCommand / Description": {
+    "message": "新增控制自家房屋區域照明的指令。",
+    "description": "[HouseLightCommand] Tweak Description"
+  },
+  "HouseLightCommand / Name": {
+    "message": "房屋照明指令",
+    "description": "[HouseLightCommand] Tweak Name"
+  },
+  "ImprovedCraftingLog / Description": {
+    "message": "修改製作筆記中的製作按鈕，使其可切換職業或從製作姿勢站起，不必關閉製作筆記即可停止製作。",
+    "description": "[ImprovedCraftingLog] Tweak Description"
+  },
+  "ImprovedCraftingLog / Name": {
+    "message": "改良製作筆記",
+    "description": "[ImprovedCraftingLog] Tweak Name"
+  },
+  "ImprovedSentMessageHistory / Description": {
+    "message": "在聊天中誤按上鍵後可找回訊息，並增加保留的歷史數量。",
+    "description": "[ImprovedSentMessageHistory] Tweak Description"
+  },
+  "ImprovedSentMessageHistory / Name": {
+    "message": "改良已傳送訊息歷史",
+    "description": "[ImprovedSentMessageHistory] Tweak Name"
+  },
+  "IncreaseChatBubbleLines / Description": {
+    "message": "聊天氣泡最多可顯示 7 行文字。",
+    "description": "[IncreaseChatBubbleLines] Tweak Description"
+  },
+  "IncreaseChatBubbleLines / Max Lines": {
+    "message": "最大行數",
+    "description": "[IncreaseChatBubbleLines] [Config] Max Lines"
+  },
+  "IncreaseChatBubbleLines / Name": {
+    "message": "增加聊天氣泡最大行數",
+    "description": "[IncreaseChatBubbleLines] Tweak Name"
+  },
+  "JokeTweaks / Name": {
+    "message": "玩笑調整",
+    "description": "[JokeTweaks] Tweak Name"
+  },
+  "JokeTweaks@Fools2023 / Description": {
+    "message": "重新啟用 2023 年愚人節功能",
+    "description": "[Fools2023] Tweak Description"
+  },
+  "JokeTweaks@Fools2023 / Name": {
+    "message": "2023 年愚人節",
+    "description": "[Fools2023] Tweak Name"
+  },
+  "KeepOpen / Description": {
+    "message": "防止特定視窗在某些情況下隱藏。",
+    "description": "[KeepOpen] Tweak Description"
+  },
+  "KeepOpen / Name": {
+    "message": "保持視窗開啟",
+    "description": "[KeepOpen] Tweak Name"
+  },
+  "KeyInterrupt / Description": {
+    "message": "封鎖 Alt-Tab 等按鍵，讓你留在遊戲中。",
+    "description": "[KeyInterrupt] Tweak Description"
+  },
+  "KeyInterrupt / Name": {
+    "message": "鍵盤遊戲模式",
+    "description": "[KeyInterrupt] Tweak Name"
+  },
+  "LeaveDutyCommand / Description": {
+    "message": "新增退出目前任務的指令。",
+    "description": "[LeaveDutyCommand] Tweak Description"
+  },
+  "LeaveDutyCommand / Name": {
+    "message": "退出任務指令",
+    "description": "[LeaveDutyCommand] Tweak Name"
+  },
+  "LegacyCameraLock / Description": {
+    "message": "使用傳統移動操作類型時防止鏡頭旋轉。",
+    "description": "[LegacyCameraLock] Tweak Description"
+  },
+  "LegacyCameraLock / Name": {
+    "message": "傳統鏡頭鎖定",
+    "description": "[LegacyCameraLock] Tweak Name"
+  },
+  "LevelingDungeonCommand / Description": {
+    "message": "新增開啟符合你等級的最高等級練級迷宮的指令。",
+    "description": "[LevelingDungeonCommand] Tweak Description"
+  },
+  "LevelingDungeonCommand / Name": {
+    "message": "練級迷宮指令",
+    "description": "[LevelingDungeonCommand] Tweak Name"
+  },
+  "LongVeil / Description": {
+    "message": "將婚紗頭紗替換為平常只在十二神大聖堂中顯示的長版。",
+    "description": "[LongVeil] Tweak Description"
+  },
+  "LongVeil / Name": {
+    "message": "長頭紗",
+    "description": "[LongVeil] Tweak Name"
+  },
+  "MainCommandCommand / Description": {
+    "message": "新增「/maincommand [name]」指令，可從聊天或巨集使用任何設定選單項目。",
+    "description": "[MainCommandCommand] Tweak Description"
+  },
+  "MainCommandCommand / Name": {
+    "message": "設定選單指令",
+    "description": "[MainCommandCommand] Tweak Name"
+  },
+  "MinionAway / Description": {
+    "message": "新增收回目前寵物的指令。/minionaway",
+    "description": "[MinionAway] Tweak Description"
+  },
+  "MinionAway / Name": {
+    "message": "收回寵物指令",
+    "description": "[MinionAway] Tweak Name"
+  },
+  "MoreGearSets / Description": {
+    "message": "將套裝上限增加至 100。",
+    "description": "[MoreGearSets] Tweak Description"
+  },
+  "MoreGearSets / Name": {
+    "message": "更多套裝",
+    "description": "[MoreGearSets] Tweak Name"
+  },
+  "MoveCutsceneTalk / Description": {
+    "message": "可自訂過場動畫中對話框的位置。",
+    "description": "[MoveCutsceneTalk] Tweak Description"
+  },
+  "MoveCutsceneTalk / Name": {
+    "message": "調整過場動畫對話框位置",
+    "description": "[MoveCutsceneTalk] Tweak Name"
+  },
+  "NoCharacterNotFoundWarning / Description": {
+    "message": "防止遊戲顯示「The character you last logged out with could not be found on the current data center.」訊息。",
+    "description": "[NoCharacterNotFoundWarning] Tweak Description"
+  },
+  "NoCharacterNotFoundWarning / Name": {
+    "message": "隱藏「找不到角色」訊息",
+    "description": "[NoCharacterNotFoundWarning] Tweak Name"
+  },
+  "NoSellList / Description": {
+    "message": "可設定無法出售給商人的道具列表。",
+    "description": "[NoSellList] Tweak Description"
+  },
+  "NoSellList / Name": {
+    "message": "禁售列表",
+    "description": "[NoSellList] Tweak Name"
+  },
+  "OpenEstateAccess / Description": {
+    "message": "新增開啟目前房屋入場權限設定的指令。",
+    "description": "[OpenEstateAccess] Tweak Description"
+  },
+  "OpenEstateAccess / Name": {
+    "message": "房屋入場權限指令",
+    "description": "[OpenEstateAccess] Tweak Name"
+  },
+  "PhantomJobCommand / Description": {
+    "message": "新增在蜃景幻界新月島中切換輔助職業的指令",
+    "description": "[PhantomJobCommand] Tweak Description"
+  },
+  "PhantomJobCommand / Name": {
+    "message": "輔助職業指令",
+    "description": "[PhantomJobCommand] Tweak Name"
+  },
+  "PidCommand / Description": {
+    "message": "新增「/pid」指令以顯示目前的處理程序 ID。",
+    "description": "[PidCommand] Tweak Description"
+  },
+  "PidCommand / Name": {
+    "message": "顯示處理程序 ID 指令",
+    "description": "[PidCommand] Tweak Name"
+  },
+  "QuickSellItems / Description": {
+    "message": "按住輔助鍵即可一鍵出售物品中的道具。",
+    "description": "[QuickSellItems] Tweak Description"
+  },
+  "QuickSellItems / Name": {
+    "message": "向商人快速出售道具",
+    "description": "[QuickSellItems] Tweak Name"
+  },
+  "RecommendEquipCommand / Description": {
+    "message": "新增 /equiprecommended 以裝備最強裝備。",
+    "description": "[RecommendEquipCommand] Tweak Description"
+  },
+  "RecommendEquipCommand / Name": {
+    "message": "裝備最強裝備指令",
+    "description": "[RecommendEquipCommand] Tweak Name"
+  },
+  "RefreshMarketPrices / Description": {
+    "message": "收到「請稍後重新搜尋。」訊息時重新取得價格",
+    "description": "[RefreshMarketPrices] Tweak Description"
+  },
+  "RefreshMarketPrices / Name": {
+    "message": "重新整理市場價格",
+    "description": "[RefreshMarketPrices] Tweak Name"
+  },
+  "RememberQuickGathering / Description": {
+    "message": "在未知採集點採集後仍記住簡易採集狀態。",
+    "description": "[RememberQuickGathering] Tweak Description"
+  },
+  "RememberQuickGathering / Name": {
+    "message": "記住簡易採集",
+    "description": "[RememberQuickGathering] Tweak Name"
+  },
+  "RememberSelectedWorld / Description": {
+    "message": "記住每個 DC 所選的 World。",
+    "description": "[RememberSelectedWorld] Tweak Description"
+  },
+  "RememberSelectedWorld / Name": {
+    "message": "記住所選 World",
+    "description": "[RememberSelectedWorld] Tweak Name"
+  },
+  "RemoveClientLimit / Description": {
+    "message": "可開啟超過標準兩個的 FFXIV 用戶端。",
+    "description": "[RemoveClientLimit] Tweak Description"
+  },
+  "RemoveClientLimit / Name": {
+    "message": "移除用戶端數量限制",
+    "description": "[RemoveClientLimit] Tweak Name"
+  },
+  "SanctuarySprintReplacer / Description": {
+    "message": "在開拓無人島時將一般的衝刺替換為海島衝刺。",
+    "description": "[SanctuarySprintReplacer] Tweak Description"
+  },
+  "SanctuarySprintReplacer / Name": {
+    "message": "開拓無人島衝刺替換",
+    "description": "[SanctuarySprintReplacer] Tweak Name"
+  },
+  "ScreenshotFileName / Description": {
+    "message": "變更截圖的檔名格式。",
+    "description": "[ScreenshotFileName] Tweak Description"
+  },
+  "ScreenshotFileName / Name": {
+    "message": "截圖檔名",
+    "description": "[ScreenshotFileName] Tweak Name"
+  },
+  "SearchableFriendList / CTRL-F to focus search": {
+    "message": "CTRL-F 聚焦搜尋",
+    "description": "[SearchableFriendList] [Config] CTRL-F to focus search"
+  },
+  "SearchableFriendList / Description": {
+    "message": "在好友名單加入搜尋列。",
+    "description": "[SearchableFriendList] Tweak Description"
+  },
+  "SearchableFriendList / Ignore selected filter group": {
+    "message": "忽略所選篩選群組",
+    "description": "[SearchableFriendList] [Config] Ignore selected filter group"
+  },
+  "SearchableFriendList / Name": {
+    "message": "可搜尋的好友名單",
+    "description": "[SearchableFriendList] Tweak Name"
+  },
+  "SetOptionCommand / alias": {
+    "message": "別名",
+    "description": "[SetOptionCommand] Set Option Command - alias"
+  },
+  "SetOptionCommand / Available Options": {
+    "message": "可用選項",
+    "description": "[SetOptionCommand] Set Option Command - Available Options"
+  },
+  "SetOptionCommand / Description": {
+    "message": "新增變更各種設定的指令。",
+    "description": "[SetOptionCommand] Tweak Description"
+  },
+  "SetOptionCommand / Name": {
+    "message": "設定選項指令",
+    "description": "[SetOptionCommand] Tweak Name"
+  },
+  "SetOptionCommand / option": {
+    "message": "選項",
+    "description": "[SetOptionCommand] Set Option Command - option"
+  },
+  "SetOptionCommand / values": {
+    "message": "值",
+    "description": "[SetOptionCommand] Set Option Command - values"
+  },
+  "SmartStrafe / Description": {
+    "message": "智慧切換鍵盤操作的平移與轉向。\n（僅限傳統移動操作類型）",
+    "description": "[SmartStrafe] Tweak Description"
+  },
+  "SmartStrafe / Name": {
+    "message": "智慧平移",
+    "description": "[SmartStrafe] Tweak Name"
+  },
+  "SortWorldList / Description": {
+    "message": "取消跨界傳送 World 列表的隨機排序。",
+    "description": "[SortWorldList] Tweak Description"
+  },
+  "SortWorldList / Name": {
+    "message": "排序跨界傳送列表",
+    "description": "[SortWorldList] Tweak Name"
+  },
+  "SpecialCharacterInput / Description": {
+    "message": "新增在文字輸入欄插入特殊字元的視窗。",
+    "description": "[SpecialCharacterInput] Tweak Description"
+  },
+  "SpecialCharacterInput / Name": {
+    "message": "特殊字元輸入",
+    "description": "[SpecialCharacterInput] Tweak Name"
+  },
+  "SyncCrafterBars / Description": {
+    "message": "同步能工巧匠職業的快速鍵",
+    "description": "[SyncCrafterBars] Tweak Description"
+  },
+  "SyncCrafterBars / Name": {
+    "message": "同步能工巧匠快速鍵",
+    "description": "[SyncCrafterBars] Tweak Name"
+  },
+  "SyncGathererBars / Description": {
+    "message": "同步採掘師與園藝師的快速鍵。",
+    "description": "[SyncGathererBars] Tweak Description"
+  },
+  "SyncGathererBars / Name": {
+    "message": "同步大地使者快速鍵",
+    "description": "[SyncGathererBars] Tweak Name"
+  },
+  "SystemConfigInGroupPose / Description": {
+    "message": "可在集體動作中使用 /systemconfig 指令。",
+    "description": "[SystemConfigInGroupPose] Tweak Description"
+  },
+  "SystemConfigInGroupPose / Name": {
+    "message": "集體動作中開啟系統設定",
+    "description": "[SystemConfigInGroupPose] Tweak Name"
+  },
+  "TalkAdjustments / Description": {
+    "message": "可進一步自訂 Talk 介面。",
+    "description": "[TalkAdjustments] Tweak Description"
+  },
+  "TalkAdjustments / Name": {
+    "message": "對話調整",
+    "description": "[TalkAdjustments] Tweak Name"
+  },
+  "TooltipTweaks / Name": {
+    "message": "說明提示調整",
+    "description": "[TooltipTweaks] Tweak Name"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Additional Data": {
+    "message": "額外資料",
+    "description": "[AdditionalItemInfo] [Config] Additional Data"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Craftable": {
+    "message": "可製作",
+    "description": "[AdditionalItemInfo] [Config] Craftable"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Description": {
+    "message": "在道具說明提示中加入額外資訊",
+    "description": "[AdditionalItemInfo] Tweak Description"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Gearsets": {
+    "message": "套裝",
+    "description": "[AdditionalItemInfo] [Config] Gearsets"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Grand Company Seal Value": {
+    "message": "軍票價值",
+    "description": "[AdditionalItemInfo] [Config] Grand Company Seal Value"
+  },
+  "TooltipTweaks@AdditionalItemInfo / Name": {
+    "message": "說明提示額外資訊",
+    "description": "[AdditionalItemInfo] Tweak Name"
+  },
+  "TooltipTweaks@AdditionalItemInfo / No Sell List": {
+    "message": "禁售列表",
+    "description": "[AdditionalItemInfo] [Config] No Sell List"
+  },
+  "TooltipTweaks@BlueActionInfo / Description": {
+    "message": "在青魔道士技能中加入傷害類型、屬性與階級。",
+    "description": "[BlueActionInfo] Tweak Description"
+  },
+  "TooltipTweaks@BlueActionInfo / Name": {
+    "message": "改良青魔道士技能說明提示",
+    "description": "[BlueActionInfo] Tweak Name"
+  },
+  "TooltipTweaks@CollectableRewards / Colour scrip values": {
+    "message": "工票數值上色",
+    "description": "[CollectableRewards] [Config] Colour scrip values"
+  },
+  "TooltipTweaks@CollectableRewards / Description": {
+    "message": "查看收藏品交納道具時顯示報酬。",
+    "description": "[CollectableRewards] Tweak Description"
+  },
+  "TooltipTweaks@CollectableRewards / Name": {
+    "message": "顯示收藏品報酬",
+    "description": "[CollectableRewards] Tweak Name"
+  },
+  "TooltipTweaks@CopyHotkey / Browser Only": {
+    "message": "僅限瀏覽器",
+    "description": "[CopyHotkey] Item Hotkeys - Browser Only"
+  },
+  "TooltipTweaks@CopyHotkey / Cancel": {
+    "message": "取消",
+    "description": "[CopyHotkey] Item Hotkeys - Cancel"
+  },
+  "TooltipTweaks@CopyHotkey / Confirm": {
+    "message": "確認",
+    "description": "[CopyHotkey] Item Hotkeys - Confirm"
+  },
+  "TooltipTweaks@CopyHotkey / Copy Item Name": {
+    "message": "複製道具名稱",
+    "description": "[CopyHotkey] Item Hotkeys - Copy Item Name"
+  },
+  "TooltipTweaks@CopyHotkey / Description": {
+    "message": "道具詳細資訊視窗顯示時，新增各種動作的快捷鍵。",
+    "description": "[CopyHotkey] Tweak Description"
+  },
+  "TooltipTweaks@CopyHotkey / Name": {
+    "message": "道具快捷鍵",
+    "description": "[CopyHotkey] Tweak Name"
+  },
+  "TooltipTweaks@CopyHotkey / NoHelpText": {
+    "message": "不在說明提示上顯示快捷鍵說明",
+    "description": "[CopyHotkey] Item Hotkeys - Don't show hotkey help on Tooltip"
+  },
+  "TooltipTweaks@CopyHotkey / Set Keybind": {
+    "message": "設定快捷鍵",
+    "description": "[CopyHotkey] Item Hotkeys - Set Keybind"
+  },
+  "TooltipTweaks@CopyHotkey / View on Eriones (JP)": {
+    "message": "在 Eriones (JP) 上查看",
+    "description": "[CopyHotkey] Item Hotkeys - View on Eriones (JP)"
+  },
+  "TooltipTweaks@CopyHotkey / View on Gamer Escape": {
+    "message": "在 Gamer Escape 上查看",
+    "description": "[CopyHotkey] Item Hotkeys - View on Gamer Escape"
+  },
+  "TooltipTweaks@CopyHotkey / View on Garland Tools": {
+    "message": "在 Garland Tools 上查看",
+    "description": "[CopyHotkey] Item Hotkeys - View on Garland Tools"
+  },
+  "TooltipTweaks@CopyHotkey / View on Teamcraft": {
+    "message": "在 Teamcraft 上查看",
+    "description": "[CopyHotkey] Item Hotkeys - View on Teamcraft"
+  },
+  "TooltipTweaks@CraftingActionInfo / Description": {
+    "message": "在說明提示中加入製作技能的計算效率。",
+    "description": "[CraftingActionInfo] Tweak Description"
+  },
+  "TooltipTweaks@CraftingActionInfo / Name": {
+    "message": "改良製作技能說明提示",
+    "description": "[CraftingActionInfo] Tweak Name"
+  },
+  "TooltipTweaks@CraftingActionInfo / Show Results Preview": {
+    "message": "顯示結果預覽",
+    "description": "[CraftingActionInfo] [Config] Show Results Preview"
+  },
+  "TooltipTweaks@DesynthesisSkill / Colour Value": {
+    "message": "數值上色",
+    "description": "[DesynthesisSkill] Show Desynthesis Skill - Colour Value"
+  },
+  "TooltipTweaks@DesynthesisSkill / Description": {
+    "message": "查看可分解的道具時顯示你目前的分解技能等級。",
+    "description": "[DesynthesisSkill] Tweak Description"
+  },
+  "TooltipTweaks@DesynthesisSkill / Desynthesis Delta": {
+    "message": "分解技能差值",
+    "description": "[DesynthesisSkill] Show Desynthesis Skill - Desynthesis Delta"
+  },
+  "TooltipTweaks@DesynthesisSkill / Name": {
+    "message": "顯示分解技能",
+    "description": "[DesynthesisSkill] Tweak Name"
+  },
+  "TooltipTweaks@FoodStats / Description": {
+    "message": "依你目前的能力值計算消耗品會帶來的能力值結果。",
+    "description": "[FoodStats] Tweak Description"
+  },
+  "TooltipTweaks@FoodStats / Highlight Active": {
+    "message": "標示生效中",
+    "description": "[FoodStats] Show expected food and potion stats - Highlight Active"
+  },
+  "TooltipTweaks@FoodStats / Name": {
+    "message": "顯示料理與藥品的預期能力值",
+    "description": "[FoodStats] Tweak Name"
+  },
+  "TooltipTweaks@GlamItemNames / Description": {
+    "message": "在實際道具名稱下方顯示投影的道具名稱。",
+    "description": "[GlamItemNames] Tweak Description"
+  },
+  "TooltipTweaks@GlamItemNames / Name": {
+    "message": "在道具名稱顯示投影",
+    "description": "[GlamItemNames] Tweak Name"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Description": {
+    "message": "可在戰鬥中隱藏技能及／或道具說明提示。",
+    "description": "[HideTooltipsInCombat] Tweak Description"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Action Tooltips in Combat": {
+    "message": "戰鬥中隱藏技能說明提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Action Tooltips in Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Action Tooltips out of Combat": {
+    "message": "非戰鬥中隱藏技能說明提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Action Tooltips out of Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Cross Bar Hints in Combat": {
+    "message": "戰鬥中隱藏十字快速鍵提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Cross Bar Hints in Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Cross Bar Hints out of Combat": {
+    "message": "非戰鬥中隱藏十字快速鍵提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Cross Bar Hints out of Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Item Tooltips in Combat": {
+    "message": "戰鬥中隱藏道具說明提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Item Tooltips in Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Item Tooltips out of Combat": {
+    "message": "非戰鬥中隱藏道具說明提示",
+    "description": "[HideTooltipsInCombat] [Config] Hide Item Tooltips out of Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Pop-up Help in Combat": {
+    "message": "戰鬥中隱藏彈出說明",
+    "description": "[HideTooltipsInCombat] [Config] Hide Pop-up Help in Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Hide Pop-up Help out of Combat": {
+    "message": "非戰鬥中隱藏彈出說明",
+    "description": "[HideTooltipsInCombat] [Config] Hide Pop-up Help out of Combat"
+  },
+  "TooltipTweaks@HideTooltipsInCombat / Name": {
+    "message": "戰鬥中隱藏說明提示",
+    "description": "[HideTooltipsInCombat] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys / Description": {
+    "message": "道具詳細資訊視窗顯示時，新增各種動作的快捷鍵。",
+    "description": "[ItemHotkeys] Tweak Description"
+  },
+  "TooltipTweaks@ItemHotkeys / Name": {
+    "message": "道具快捷鍵",
+    "description": "[ItemHotkeys] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys / NoHelpText": {
+    "message": "不在說明提示上顯示快捷鍵說明",
+    "description": "[ItemHotkeys] Item Hotkeys - Don't show hotkey help on Tooltip"
+  },
+  "TooltipTweaks@ItemHotkeys.CopyNameHotkey / Name": {
+    "message": "複製道具名稱",
+    "description": "[Item Hotkey - CopyNameHotkey] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.OpenCraftingRecipe / Name": {
+    "message": "開啟製作配方",
+    "description": "[Item Hotkey - OpenCraftingRecipe] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnConsoleGamesWiki / Name": {
+    "message": "在 Console Games Wiki 上查看",
+    "description": "[Item Hotkey - ViewOnConsoleGamesWiki] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnEriones / Name": {
+    "message": "在 Eriones (JP) 上查看",
+    "description": "[Item Hotkey - ViewOnEriones] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnGamerEscape / Name": {
+    "message": "在 Gamer Escape 上查看",
+    "description": "[Item Hotkey - ViewOnGamerEscape] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnGarlandTools / Name": {
+    "message": "在 Garland Tools 上查看",
+    "description": "[Item Hotkey - ViewOnGarlandTools] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnTeamcraft / Name": {
+    "message": "在 Teamcraft 上查看",
+    "description": "[Item Hotkey - ViewOnTeamcraft] Tweak Name"
+  },
+  "TooltipTweaks@ItemHotkeys.ViewOnUniversalis / Name": {
+    "message": "在 Universalis 上查看",
+    "description": "[Item Hotkey - ViewOnUniversalis] Tweak Name"
+  },
+  "TooltipTweaks@LogosTooltip / Description": {
+    "message": "在文理碎晶的說明提示中加入可獲得的文理記憶種類。",
+    "description": "[LogosTooltip] Tweak Description"
+  },
+  "TooltipTweaks@LogosTooltip / Name": {
+    "message": "文理說明提示",
+    "description": "[LogosTooltip] Tweak Name"
+  },
+  "TooltipTweaks@MateriaStats / Colour Value": {
+    "message": "數值上色",
+    "description": "[MateriaStats] Materia Stats - Colour Value"
+  },
+  "TooltipTweaks@MateriaStats / Description": {
+    "message": "顯示能力值時計入道具鑲嵌的魔晶石。",
+    "description": "[MateriaStats] Tweak Description"
+  },
+  "TooltipTweaks@MateriaStats / Name": {
+    "message": "魔晶石能力值",
+    "description": "[MateriaStats] Tweak Name"
+  },
+  "TooltipTweaks@MateriaStats / Show Delta": {
+    "message": "顯示差值",
+    "description": "[MateriaStats] Materia Stats - Show Delta"
+  },
+  "TooltipTweaks@MateriaStats / Show Total": {
+    "message": "顯示總計",
+    "description": "[MateriaStats] Materia Stats - Show Total"
+  },
+  "TooltipTweaks@MateriaStats / Simplified Combined Display": {
+    "message": "簡化合併顯示",
+    "description": "[MateriaStats] Materia Stats - Simplified Combined Display"
+  },
+  "TooltipTweaks@PaintingPreview / Description": {
+    "message": "在道具說明提示中加入繪畫作品的圖片預覽。",
+    "description": "[PaintingPreview] Tweak Description"
+  },
+  "TooltipTweaks@PaintingPreview / Name": {
+    "message": "顯示繪畫作品預覽",
+    "description": "[PaintingPreview] Tweak Name"
+  },
+  "TooltipTweaks@PrecisionDurability / Description": {
+    "message": "顯示耐久度的小數百分比。",
+    "description": "[PrecisionDurability] Tweak Description"
+  },
+  "TooltipTweaks@PrecisionDurability / Name": {
+    "message": "精確耐久度",
+    "description": "[PrecisionDurability] Tweak Name"
+  },
+  "TooltipTweaks@PrecisionDurability / Trailing Zeros": {
+    "message": "補零",
+    "description": "[PrecisionDurability] Precise Durability - Trailing Zeros"
+  },
+  "TooltipTweaks@PrecisionSpiritbond / Description": {
+    "message": "顯示精煉度的小數百分比。",
+    "description": "[PrecisionSpiritbond] Tweak Description"
+  },
+  "TooltipTweaks@PrecisionSpiritbond / Name": {
+    "message": "精確精煉度",
+    "description": "[PrecisionSpiritbond] Tweak Name"
+  },
+  "TooltipTweaks@PrecisionSpiritbond / Trailing Zeros": {
+    "message": "補零",
+    "description": "[PrecisionSpiritbond] Precise Spiritbond - Trailing Zeros"
+  },
+  "TooltipTweaks@ShowItemID / Description": {
+    "message": "在技能與道具的說明提示上顯示其 ID。",
+    "description": "[ShowItemID] Tweak Description"
+  },
+  "TooltipTweaks@ShowItemID / Name": {
+    "message": "顯示 ID",
+    "description": "[ShowItemID] Tweak Name"
+  },
+  "TooltipTweaks@ShowItemID / Show Both HEX and Decimal": {
+    "message": "同時顯示十六進位與十進位",
+    "description": "[ShowItemID] [Config] Show Both HEX and Decimal"
+  },
+  "TooltipTweaks@ShowItemID / Show Original Action ID": {
+    "message": "顯示原始技能 ID",
+    "description": "[ShowItemID] [Config] Show Original Action ID"
+  },
+  "TooltipTweaks@ShowItemID / Show Resolved Action ID": {
+    "message": "顯示解析後的技能 ID",
+    "description": "[ShowItemID] [Config] Show Resolved Action ID"
+  },
+  "TooltipTweaks@ShowItemID / Use Hexadecimal ID": {
+    "message": "使用十六進位 ID",
+    "description": "[ShowItemID] [Config] Use Hexadecimal ID"
+  },
+  "TooltipTweaks@SimplifiedClassJobDisplay / Description": {
+    "message": "已解鎖特職時，從裝備說明提示中隱藏對應的職業。",
+    "description": "[SimplifiedClassJobDisplay] Tweak Description"
+  },
+  "TooltipTweaks@SimplifiedClassJobDisplay / Name": {
+    "message": "簡化裝備職業顯示",
+    "description": "[SimplifiedClassJobDisplay] Tweak Name"
+  },
+  "TooltipTweaks@TrackFadedRolls / Description": {
+    "message": "為褪色的管弦樂琴樂譜加上收藏勾選標記。",
+    "description": "[TrackFadedRolls] Tweak Description"
+  },
+  "TooltipTweaks@TrackFadedRolls / Name": {
+    "message": "追蹤褪色的管弦樂琴樂譜",
+    "description": "[TrackFadedRolls] Tweak Name"
+  },
+  "TooltipTweaks@TrackGachaItems / Description": {
+    "message": "取得所有可能的道具後，為九宮幻卡包等抽獎道具加上收藏勾選標記。",
+    "description": "[TrackGachaItems] Tweak Description"
+  },
+  "TooltipTweaks@TrackGachaItems / Name": {
+    "message": "追蹤抽獎道具",
+    "description": "[TrackGachaItems] Tweak Name"
+  },
+  "TooltipTweaks@TrackOutfits / Description": {
+    "message": "顯示是否已用游標所指的道具製作套裝幻影。",
+    "description": "[TrackOutfits] Tweak Description"
+  },
+  "TooltipTweaks@TrackOutfits / Name": {
+    "message": "追蹤套裝幻影",
+    "description": "[TrackOutfits] Tweak Name"
+  },
+  "TooltipTweaks@UnlockablePreviews / Description": {
+    "message": "顯示坐騎、寵物與髮型的預覽圖片。",
+    "description": "[UnlockablePreviews] Tweak Description"
+  },
+  "TooltipTweaks@UnlockablePreviews / Name": {
+    "message": "預覽可解鎖道具",
+    "description": "[UnlockablePreviews] Tweak Name"
+  },
+  "TreasureHuntTargets / Description": {
+    "message": "停用選取其他玩家尋寶任務中的敵人。",
+    "description": "[TreasureHuntTargets] Tweak Description"
+  },
+  "TreasureHuntTargets / Name": {
+    "message": "禁止選取尋寶敵人",
+    "description": "[TreasureHuntTargets] Tweak Name"
+  },
+  "TryOnCorrectItem / Description": {
+    "message": "試穿已投影的道具時顯示正確的道具。",
+    "description": "[TryOnCorrectItem] Tweak Description"
+  },
+  "TryOnCorrectItem / Name": {
+    "message": "試穿正確道具",
+    "description": "[TryOnCorrectItem] Tweak Name"
+  },
+  "UiAdjustments / Name": {
+    "message": "介面調整",
+    "description": "[UiAdjustments] Tweak Name"
+  },
+  "UiAdjustments@AccurateVentureTimes / Description": {
+    "message": "在僱員列表上即時倒數探險完成時間。",
+    "description": "[AccurateVentureTimes] Tweak Description"
+  },
+  "UiAdjustments@AccurateVentureTimes / Name": {
+    "message": "精確探險時間",
+    "description": "[AccurateVentureTimes] Tweak Name"
+  },
+  "UiAdjustments@AccurateVentureTimes / Simple Display": {
+    "message": "簡易顯示",
+    "description": "[AccurateVentureTimes] [Config] Simple Display"
+  },
+  "UiAdjustments@ActionPressMirroring / Description": {
+    "message": "啟動技能時，即使技能重複放在多條快速鍵上也都顯示按下效果。",
+    "description": "[ActionPressMirroring] Tweak Description"
+  },
+  "UiAdjustments@ActionPressMirroring / Name": {
+    "message": "快速鍵間同步技能按下效果",
+    "description": "[ActionPressMirroring] Tweak Name"
+  },
+  "UiAdjustments@AddNumberSeparators / Description": {
+    "message": "為介面中的各種數字加上分隔符號",
+    "description": "[AddNumberSeparators] Tweak Description"
+  },
+  "UiAdjustments@AddNumberSeparators / Name": {
+    "message": "加上數字分隔符號",
+    "description": "[AddNumberSeparators] Tweak Name"
+  },
+  "UiAdjustments@AlwaysYes / Description": {
+    "message": "使用確認（num 0）時游標預設在「是」。",
+    "description": "[AlwaysYes] Tweak Description"
+  },
+  "UiAdjustments@AlwaysYes / Name": {
+    "message": "預設選擇是",
+    "description": "[AlwaysYes] Tweak Name"
+  },
+  "UiAdjustments@AutoFocusMarketboardSearch / Description": {
+    "message": "開啟市場佈告板時自動聚焦道具搜尋。",
+    "description": "[AutoFocusMarketboardSearch] Tweak Description"
+  },
+  "UiAdjustments@AutoFocusMarketboardSearch / Name": {
+    "message": "自動聚焦市場佈告板道具搜尋",
+    "description": "[AutoFocusMarketboardSearch] Tweak Name"
+  },
+  "UiAdjustments@AutoFocusRecipeSearch / Description": {
+    "message": "開啟製作筆記時自動聚焦配方搜尋。",
+    "description": "[AutoFocusRecipeSearch] Tweak Description"
+  },
+  "UiAdjustments@AutoFocusRecipeSearch / Name": {
+    "message": "自動聚焦配方搜尋",
+    "description": "[AutoFocusRecipeSearch] Tweak Name"
+  },
+  "UiAdjustments@BattleTalkAdjustments / Description": {
+    "message": "可移動戰鬥中出現在畫面中央的對話框。",
+    "description": "[BattleTalkAdjustments] Tweak Description"
+  },
+  "UiAdjustments@BattleTalkAdjustments / Name": {
+    "message": "戰鬥對話調整",
+    "description": "[BattleTalkAdjustments] Tweak Name"
+  },
+  "UiAdjustments@BattleTalkAdjustments / PositionPreviewText": {
+    "message": "新的戰鬥對話框位置",
+    "description": "[BattleTalkAdjustments] Battle Talk Adjustments - NEW BATTLE TALK DIALOGUE BOX POSITION"
+  },
+  "UiAdjustments@BattleTalkAdjustments / Scale": {
+    "message": "縮放",
+    "description": "[BattleTalkAdjustments] Battle Talk Adjustments - Scale"
+  },
+  "UiAdjustments@BattleTalkAdjustments / X Offset": {
+    "message": "X 偏移",
+    "description": "[BattleTalkAdjustments] Battle Talk Adjustments - X Offset"
+  },
+  "UiAdjustments@BattleTalkAdjustments / Y Offset": {
+    "message": "Y 偏移",
+    "description": "[BattleTalkAdjustments] Battle Talk Adjustments - Y Offset"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Buff List": {
+    "message": "強化效果列表",
+    "description": "[BuffListVerticalGrowth] [Config] Buff List"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Conditional Buff List": {
+    "message": "條件強化效果列表",
+    "description": "[BuffListVerticalGrowth] [Config] Conditional Buff List"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Debuff List": {
+    "message": "弱化效果列表",
+    "description": "[BuffListVerticalGrowth] [Config] Debuff List"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Description": {
+    "message": "可變更強化／弱化效果的垂直對齊，讓列表由下往上增長。",
+    "description": "[BuffListVerticalGrowth] Tweak Description"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Food/FC Buffs List": {
+    "message": "料理／公會效果列表",
+    "description": "[BuffListVerticalGrowth] [Config] Food/FC Buffs List"
+  },
+  "UiAdjustments@BuffListVerticalGrowth / Name": {
+    "message": "強化效果列表垂直增長",
+    "description": "[BuffListVerticalGrowth] Tweak Name"
+  },
+  "UiAdjustments@CastBarAdjustments / Align Ability Name": {
+    "message": "對齊技能名稱",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Align Ability Name"
+  },
+  "UiAdjustments@CastBarAdjustments / Align Countdown Text": {
+    "message": "對齊倒數文字",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Align Countdown Text"
+  },
+  "UiAdjustments@CastBarAdjustments / Classic Mode": {
+    "message": "經典模式",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Classic Mode"
+  },
+  "UiAdjustments@CastBarAdjustments / Description": {
+    "message": "可隱藏或移動詠唱欄的特定部分。",
+    "description": "[CastBarAdjustments] Tweak Description"
+  },
+  "UiAdjustments@CastBarAdjustments / Hide Ability Name": {
+    "message": "隱藏技能名稱",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Hide Ability Name"
+  },
+  "UiAdjustments@CastBarAdjustments / Hide Casting": {
+    "message": "隱藏「發動中」文字",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Hide 'Casting' Text"
+  },
+  "UiAdjustments@CastBarAdjustments / Hide Countdown Text": {
+    "message": "隱藏倒數文字",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Hide Countdown Text"
+  },
+  "UiAdjustments@CastBarAdjustments / Hide Icon": {
+    "message": "隱藏圖示",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Hide Icon"
+  },
+  "UiAdjustments@CastBarAdjustments / Hide Interrupted Text": {
+    "message": "隱藏「中斷」文字",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Hide Interrupted Text"
+  },
+  "UiAdjustments@CastBarAdjustments / Name": {
+    "message": "詠唱欄調整",
+    "description": "[CastBarAdjustments] Tweak Name"
+  },
+  "UiAdjustments@CastBarAdjustments / Offset": {
+    "message": "偏移",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Offset"
+  },
+  "UiAdjustments@CastBarAdjustments / Show SlideCast Marker": {
+    "message": "顯示滑步詠唱標記",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - Show SlideCast Marker"
+  },
+  "UiAdjustments@CastBarAdjustments / SlideCast Marker Colour": {
+    "message": "滑步詠唱標記顏色",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - SlideCast Marker Colour"
+  },
+  "UiAdjustments@CastBarAdjustments / SlideCast Offset Time": {
+    "message": "滑步詠唱偏移時間",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - SlideCast Offset Time"
+  },
+  "UiAdjustments@CastBarAdjustments / SlideCast Ready Colour": {
+    "message": "可滑步詠唱顏色",
+    "description": "[CastBarAdjustments] Cast Bar Adjustments - SlideCast Ready Colour"
+  },
+  "UiAdjustments@CastingTextVisibility / Description": {
+    "message": "變更詠唱文字的字體大小、顏色與背景。",
+    "description": "[CastingTextVisibility] Tweak Description"
+  },
+  "UiAdjustments@CastingTextVisibility / Name": {
+    "message": "詠唱文字可見度",
+    "description": "[CastingTextVisibility] Tweak Name"
+  },
+  "UiAdjustments@ChangeMapAreaColors / Description": {
+    "message": "可變更任務目標與 F.A.T.E. 等地圖區域的顏色。",
+    "description": "[ChangeMapAreaColors] Tweak Description"
+  },
+  "UiAdjustments@ChangeMapAreaColors / Name": {
+    "message": "變更地圖區域顏色",
+    "description": "[ChangeMapAreaColors] Tweak Name"
+  },
+  "UiAdjustments@ColoredDutyRoulette / Description": {
+    "message": "為隨機任務名稱上色以標示完成狀態",
+    "description": "[ColoredDutyRoulette] Tweak Description"
+  },
+  "UiAdjustments@ColoredDutyRoulette / Name": {
+    "message": "隨機任務名稱上色",
+    "description": "[ColoredDutyRoulette] Tweak Name"
+  },
+  "UiAdjustments@ComboTimer / Alternative UI Attachment": {
+    "message": "替代介面附著位置",
+    "description": "[ComboTimer] [Config] Alternative UI Attachment"
+  },
+  "UiAdjustments@ComboTimer / Always Visible": {
+    "message": "一律顯示",
+    "description": "[ComboTimer] [Config] Always Visible"
+  },
+  "UiAdjustments@ComboTimer / Decimal Places": {
+    "message": "小數位數",
+    "description": "[ComboTimer] [Config] Decimal Places"
+  },
+  "UiAdjustments@ComboTimer / Description": {
+    "message": "顯示連擊技能的倒數。",
+    "description": "[ComboTimer] Tweak Description"
+  },
+  "UiAdjustments@ComboTimer / Font Size": {
+    "message": "字體大小",
+    "description": "[ComboTimer] [Config] Font Size"
+  },
+  "UiAdjustments@ComboTimer / Hide 'COMBO' Text": {
+    "message": "隱藏「連擊」文字",
+    "description": "[ComboTimer] [Config] Hide 'COMBO' Text"
+  },
+  "UiAdjustments@ComboTimer / Leading Zero": {
+    "message": "前置零",
+    "description": "[ComboTimer] [Config] Leading Zero"
+  },
+  "UiAdjustments@ComboTimer / Name": {
+    "message": "連擊計時器",
+    "description": "[ComboTimer] Tweak Name"
+  },
+  "UiAdjustments@ComboTimer / Text Color": {
+    "message": "文字顏色",
+    "description": "[ComboTimer] [Config] Text Color"
+  },
+  "UiAdjustments@ComboTimer / Text Outline Color": {
+    "message": "文字外框顏色",
+    "description": "[ComboTimer] [Config] Text Outline Color"
+  },
+  "UiAdjustments@ComboTimer / X Position Offset": {
+    "message": "X 位置偏移",
+    "description": "[ComboTimer] [Config] X Position Offset"
+  },
+  "UiAdjustments@ComboTimer / Y Position Offset": {
+    "message": "Y 位置偏移",
+    "description": "[ComboTimer] [Config] Y Position Offset"
+  },
+  "UiAdjustments@ControlHintMirroring / Description": {
+    "message": "將任一快速鍵欄位的按鍵提示，顯示在放有相同技能但未設定按鍵的欄位上。",
+    "description": "[ControlHintMirroring] Tweak Description"
+  },
+  "UiAdjustments@ControlHintMirroring / Name": {
+    "message": "快速鍵間同步按鍵提示",
+    "description": "[ControlHintMirroring] Tweak Name"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / AddButton": {
+    "message": "新增",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Add"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / ColourHelpLink": {
+    "message": "點此查看支援的顏色與光暈列表。",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Click here for a list of supported colours and glows."
+  },
+  "UiAdjustments@CustomFreeCompanyTags / Description": {
+    "message": "可隱藏或自訂公會與流浪者標籤。",
+    "description": "[CustomFreeCompanyTags] Tweak Description"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / DuplicateNameError": {
+    "message": "此名稱已新增。",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - This name is already added."
+  },
+  "UiAdjustments@CustomFreeCompanyTags / FC Tag": {
+    "message": "公會標籤",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - FC Tag"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / FCAlreadyAddedError": {
+    "message": "公會已在列表中。",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - FC is already on list."
+  },
+  "UiAdjustments@CustomFreeCompanyTags / Name": {
+    "message": "自訂公會標籤",
+    "description": "[CustomFreeCompanyTags] Tweak Name"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / NoFCNote": {
+    "message": "輸入名稱以將公會加入列表。",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Enter name to add FC to list."
+  },
+  "UiAdjustments@CustomFreeCompanyTags / Replace": {
+    "message": "取代",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Replace"
+  },
+  "UiAdjustments@CustomFreeCompanyTags / Replacement": {
+    "message": "取代內容",
+    "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Replacement"
+  },
+  "UiAdjustments@CustomTimeFormat / Description": {
+    "message": "可為遊戲內時鐘設定自訂時間格式。使用 C# 格式字串。",
+    "description": "[CustomTimeFormat] Tweak Description"
+  },
+  "UiAdjustments@CustomTimeFormat / Eorzea Time": {
+    "message": "艾奧傑亞時間",
+    "description": "[CustomTimeFormat] Custom Time Formats - Eorzea Time"
+  },
+  "UiAdjustments@CustomTimeFormat / Local Time": {
+    "message": "本地時間",
+    "description": "[CustomTimeFormat] Custom Time Formats - Local Time"
+  },
+  "UiAdjustments@CustomTimeFormat / Name": {
+    "message": "自訂時間格式",
+    "description": "[CustomTimeFormat] Tweak Name"
+  },
+  "UiAdjustments@CustomTimeFormat / Server Time": {
+    "message": "伺服器時間",
+    "description": "[CustomTimeFormat] Custom Time Formats - Server Time"
+  },
+  "UiAdjustments@DutyListBackground / Description": {
+    "message": "為任務清單加上可設定的背景",
+    "description": "[DutyListBackground] Tweak Description"
+  },
+  "UiAdjustments@DutyListBackground / Name": {
+    "message": "任務清單背景",
+    "description": "[DutyListBackground] Tweak Name"
+  },
+  "UiAdjustments@ExamineItemLevel / Description": {
+    "message": "查看其他玩家時計算其品級。\n紅色數值代表該玩家穿著隨等級調整的道具，且顯示的是最高等級。",
+    "description": "[ExamineItemLevel] Tweak Description"
+  },
+  "UiAdjustments@ExamineItemLevel / ItemLevelIcon": {
+    "message": "顯示品級圖示",
+    "description": "[ExamineItemLevel] Item Level in Examine - Show Item Level Icon"
+  },
+  "UiAdjustments@ExamineItemLevel / Name": {
+    "message": "查看時顯示品級",
+    "description": "[ExamineItemLevel] Tweak Name"
+  },
+  "UiAdjustments@ExamineItemLevel / Show Item Level Icon": {
+    "message": "顯示品級圖示",
+    "description": "[ExamineItemLevel] [Config] Show Item Level Icon"
+  },
+  "UiAdjustments@ExpandedCurrencyDisplay / Description": {
+    "message": "可顯示額外的貨幣。",
+    "description": "[ExpandedCurrencyDisplay] Tweak Description"
+  },
+  "UiAdjustments@ExpandedCurrencyDisplay / Name": {
+    "message": "擴充貨幣顯示",
+    "description": "[ExpandedCurrencyDisplay] Tweak Name"
+  },
+  "UiAdjustments@ExpPercentage / Decimals": {
+    "message": "小數位數",
+    "description": "[ExpPercentage] [Config] Decimals"
+  },
+  "UiAdjustments@ExpPercentage / Description": {
+    "message": "計算目前經驗值百分比並顯示在經驗值條上。",
+    "description": "[ExpPercentage] Tweak Description"
+  },
+  "UiAdjustments@ExpPercentage / Move chain bonus text above bar": {
+    "message": "將連鎖加成文字移至條上方",
+    "description": "[ExpPercentage] [Config] Move chain bonus text above bar"
+  },
+  "UiAdjustments@ExpPercentage / Move EXP text above bar": {
+    "message": "將 EXP 文字移至條上方",
+    "description": "[ExpPercentage] [Config] Move EXP text above bar"
+  },
+  "UiAdjustments@ExpPercentage / Name": {
+    "message": "顯示經驗值百分比",
+    "description": "[ExpPercentage] Tweak Name"
+  },
+  "UiAdjustments@ExpPercentage / Only show percentage": {
+    "message": "僅顯示百分比",
+    "description": "[ExpPercentage] [Config] Only show percentage"
+  },
+  "UiAdjustments@ExpPercentage / Show only Rested Experience as percentage": {
+    "message": "僅以百分比顯示休息經驗值",
+    "description": "[ExpPercentage] [Config] Show only Rested Experience as percentage"
+  },
+  "UiAdjustments@ExpPercentage / Show Rested Experience": {
+    "message": "顯示休息經驗值",
+    "description": "[ExpPercentage] [Config] Show Rested Experience"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / BlockClickOnGearset": {
+    "message": "禁止點選套裝中的道具。",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Block clicking on gearset items."
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / Description": {
+    "message": "在分解道具選擇視窗顯示你目前的分解技能等級與道具的最佳等級。\n也會標示道具是否屬於套裝，並可選擇禁止選取套裝道具。",
+    "description": "[ExtendedDesynthesisWindow] Tweak Description"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / DesynthesisDelta": {
+    "message": "顯示分解技能差值",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Show desynthesis delta"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / ExcludeGearSet": {
+    "message": "套裝中的道具。",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Items in gear sets."
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / ExcludeHeader": {
+    "message": "從「所有道具」分類中排除：",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Exlude from the 'All Items' category:"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / ExcludeNoSkill": {
+    "message": "不會提升分解技能等級的道具。",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Items that give no desynthesis levels."
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / LimitNote": {
+    "message": "注意：一次最多只能顯示 140 個道具，超出的部分會被截斷。",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Note: Only 140 items can be displayed at once, anything more will be cut off."
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / Name": {
+    "message": "擴充分解視窗",
+    "description": "[ExtendedDesynthesisWindow] Tweak Name"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / ShowAll": {
+    "message": "加入顯示所有道具的選項",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Add option to show all items"
+  },
+  "UiAdjustments@ExtendedDesynthesisWindow / YellowForSkillGain": {
+    "message": "標示可能提升技能的道具（黃色）",
+    "description": "[ExtendedDesynthesisWindow] Extended Desynthesis Window - Highlight potential skill gains (Yellow)"
+  },
+  "UiAdjustments@ExtraEstateTeleportation / Description": {
+    "message": "在更多位置加入房屋傳送選項。",
+    "description": "[ExtraEstateTeleportation] Tweak Description"
+  },
+  "UiAdjustments@ExtraEstateTeleportation / Name": {
+    "message": "額外房屋傳送",
+    "description": "[ExtraEstateTeleportation] Tweak Name"
+  },
+  "UiAdjustments@ExtraEstateTeleportation / PartyList": {
+    "message": "小隊列表",
+    "description": "[ExtraEstateTeleportation] Extra Estate Teleportation - Party List"
+  },
+  "UiAdjustments@ExtraEstateTeleportation / PartyMemberList": {
+    "message": "小隊隊員列表（社交視窗）",
+    "description": "[ExtraEstateTeleportation] Extra Estate Teleportation - Party Member List (Social window)"
+  },
+  "UiAdjustments@FadeUnavailableActions / Description": {
+    "message": "無法使用的圖示改為半透明，而非變暗。",
+    "description": "[FadeUnavailableActions] Tweak Description"
+  },
+  "UiAdjustments@FadeUnavailableActions / Name": {
+    "message": "淡化無法使用的技能",
+    "description": "[FadeUnavailableActions] Tweak Name"
+  },
+  "UiAdjustments@FastSearch / Description": {
+    "message": "為市場佈告板與製作筆記啟用超快速搜尋。",
+    "description": "[FastSearch] Tweak Description"
+  },
+  "UiAdjustments@FastSearch / Name": {
+    "message": "快速道具搜尋",
+    "description": "[FastSearch] Tweak Name"
+  },
+  "UiAdjustments@FastSearch / Use Fuzzy Search": {
+    "message": "使用模糊搜尋",
+    "description": "[FastSearch] [Config] Use Fuzzy Search"
+  },
+  "UiAdjustments@GearPositions / Description": {
+    "message": "重新排列角色選單與查看中的裝備位置，讓版面不那麼難看。",
+    "description": "[GearPositions] Tweak Description"
+  },
+  "UiAdjustments@GearPositions / Name": {
+    "message": "調整裝備位置",
+    "description": "[GearPositions] Tweak Name"
+  },
+  "UiAdjustments@GearPositions / Soulstone Above Offhand": {
+    "message": "靈魂水晶置於副手上方",
+    "description": "[GearPositions] [Config] Soulstone Above Offhand"
+  },
+  "UiAdjustments@HideAchievementsNotifications / Description": {
+    "message": "完全隱藏登入／進入區域時的即將完成成就通知。",
+    "description": "[HideAchievementsNotifications] Tweak Description"
+  },
+  "UiAdjustments@HideAchievementsNotifications / HideLogIn": {
+    "message": "隱藏登入時的通知。",
+    "description": "[HideAchievementsNotifications] Hide Achievements Nearing Completion Notifications - Hide the login notification."
+  },
+  "UiAdjustments@HideAchievementsNotifications / HideZoneIn": {
+    "message": "隱藏進入區域時的通知。",
+    "description": "[HideAchievementsNotifications] Hide Achievements Nearing Completion Notifications - Hide the zone-in notification."
+  },
+  "UiAdjustments@HideAchievementsNotifications / Name": {
+    "message": "隱藏即將完成成就通知",
+    "description": "[HideAchievementsNotifications] Tweak Name"
+  },
+  "UiAdjustments@HideExperienceBar / Description": {
+    "message": "達到最高等級時隱藏經驗值條。",
+    "description": "[HideExperienceBar] Tweak Description"
+  },
+  "UiAdjustments@HideExperienceBar / Name": {
+    "message": "最高等級時隱藏經驗值條",
+    "description": "[HideExperienceBar] Tweak Name"
+  },
+  "UiAdjustments@HideGuildhestObjectivePopup / Description": {
+    "message": "開始行會令時隱藏目標彈出視窗。",
+    "description": "[HideGuildhestObjectivePopup] Tweak Description"
+  },
+  "UiAdjustments@HideGuildhestObjectivePopup / Name": {
+    "message": "隱藏行會令目標彈出視窗",
+    "description": "[HideGuildhestObjectivePopup] Tweak Name"
+  },
+  "UiAdjustments@HideJobGauge / Description": {
+    "message": "可在非戰鬥中或不在迷宮時隱藏職業量譜。",
+    "description": "[HideJobGauge] Tweak Description"
+  },
+  "UiAdjustments@HideJobGauge / Name": {
+    "message": "隱藏職業量譜",
+    "description": "[HideJobGauge] Tweak Name"
+  },
+  "UiAdjustments@HideJobGauge / Show In Combat": {
+    "message": "戰鬥中顯示",
+    "description": "[HideJobGauge] [Config] Show In Combat"
+  },
+  "UiAdjustments@HideJobGauge / Show In Duty": {
+    "message": "任務中顯示",
+    "description": "[HideJobGauge] [Config] Show In Duty"
+  },
+  "UiAdjustments@HideQualityWhenNoHQ / Description": {
+    "message": "製作無法成為優質或收藏品的道具時，隱藏製作作業視窗中的品質條。",
+    "description": "[HideQualityWhenNoHQ] Tweak Description"
+  },
+  "UiAdjustments@HideQualityWhenNoHQ / Name": {
+    "message": "製作無優質道具時隱藏品質條。",
+    "description": "[HideQualityWhenNoHQ] Tweak Name"
+  },
+  "UiAdjustments@HideTargetCircle / Description": {
+    "message": "可在非戰鬥中或不在迷宮時隱藏目標環。",
+    "description": "[HideTargetCircle] Tweak Description"
+  },
+  "UiAdjustments@HideTargetCircle / Name": {
+    "message": "隱藏目標環",
+    "description": "[HideTargetCircle] Tweak Name"
+  },
+  "UiAdjustments@HideTargetCircle / Out of Combat Time (Seconds)": {
+    "message": "脫離戰鬥時間（秒）",
+    "description": "[HideTargetCircle] [Config] Out of Combat Time (Seconds)"
+  },
+  "UiAdjustments@HideTargetCircle / Show In Combat": {
+    "message": "戰鬥中顯示",
+    "description": "[HideTargetCircle] [Config] Show In Combat"
+  },
+  "UiAdjustments@HideTargetCircle / Show In Duty": {
+    "message": "任務中顯示",
+    "description": "[HideTargetCircle] [Config] Show In Duty"
+  },
+  "UiAdjustments@HideTargetCircle / Show While Weapon Is Drawn": {
+    "message": "拔出武器時顯示",
+    "description": "[HideTargetCircle] [Config] Show While Weapon Is Drawn"
+  },
+  "UiAdjustments@HideUnwantedBanner / Description": {
+    "message": "隱藏「探險完成」或「已接受理符任務」等資訊橫幅",
+    "description": "[HideUnwantedBanner] Tweak Description"
+  },
+  "UiAdjustments@HideUnwantedBanner / Name": {
+    "message": "隱藏不需要的橫幅",
+    "description": "[HideUnwantedBanner] Tweak Name"
+  },
+  "UiAdjustments@HouseLotteryTimer / Description": {
+    "message": "在任務情報視窗中顯示目前房屋抽選期間結束前的剩餘時間。",
+    "description": "[HouseLotteryTimer] Tweak Description"
+  },
+  "UiAdjustments@HouseLotteryTimer / Name": {
+    "message": "房屋抽選計時",
+    "description": "[HouseLotteryTimer] Tweak Name"
+  },
+  "UiAdjustments@ImprovedDutyFinderSettings / Description": {
+    "message": "將任務搜尋器設定改為按鈕。",
+    "description": "[ImprovedDutyFinderSettings] Tweak Description"
+  },
+  "UiAdjustments@ImprovedDutyFinderSettings / Name": {
+    "message": "改良任務搜尋器設定",
+    "description": "[ImprovedDutyFinderSettings] Tweak Name"
+  },
+  "UiAdjustments@ImprovedInterruptableCastbars / Description": {
+    "message": "在可中斷的詠唱欄旁顯示圖示。",
+    "description": "[ImprovedInterruptableCastbars] Tweak Description"
+  },
+  "UiAdjustments@ImprovedInterruptableCastbars / Name": {
+    "message": "改良可中斷詠唱欄",
+    "description": "[ImprovedInterruptableCastbars] Tweak Name"
+  },
+  "UiAdjustments@ImprovedWorldVisit / Description": {
+    "message": "整理跨界傳送選單，並依列表順序顯示你目前所在位置。",
+    "description": "[ImprovedWorldVisit] Tweak Description"
+  },
+  "UiAdjustments@ImprovedWorldVisit / Name": {
+    "message": "簡潔跨界傳送選單",
+    "description": "[ImprovedWorldVisit] Tweak Name"
+  },
+  "UiAdjustments@InventoryGil / Description": {
+    "message": "如同僱員一樣，在物品視窗中顯示你目前的 Gil。",
+    "description": "[InventoryGil] Tweak Description"
+  },
+  "UiAdjustments@InventoryGil / Name": {
+    "message": "物品視窗顯示 Gil",
+    "description": "[InventoryGil] Tweak Name"
+  },
+  "UiAdjustments@LargeCooldownCounter / Description": {
+    "message": "放大快速鍵上的冷卻倒數數字。",
+    "description": "[LargeCooldownCounter] Tweak Description"
+  },
+  "UiAdjustments@LargeCooldownCounter / Edge Colour": {
+    "message": "外框顏色",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Edge Colour"
+  },
+  "UiAdjustments@LargeCooldownCounter / Font": {
+    "message": "字體",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Font"
+  },
+  "UiAdjustments@LargeCooldownCounter / Font Size Adjust": {
+    "message": "字體大小調整",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Font Size Adjust"
+  },
+  "UiAdjustments@LargeCooldownCounter / Name": {
+    "message": "調整大型冷卻倒數",
+    "description": "[LargeCooldownCounter] Tweak Name"
+  },
+  "UiAdjustments@LargeCooldownCounter / Out Of Range Colour": {
+    "message": "超出範圍顏色",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Out Of Range Colour"
+  },
+  "UiAdjustments@LargeCooldownCounter / Out Of Range Edge Colour": {
+    "message": "超出範圍外框顏色",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Out Of Range Edge Colour"
+  },
+  "UiAdjustments@LargeCooldownCounter / Simple Mode": {
+    "message": "簡易模式",
+    "description": "[LargeCooldownCounter] Large Cooldown Counter - Simple Mode"
+  },
+  "UiAdjustments@LargeCooldownCounter / SimpleModeDescription": {
+    "message": "改回舊的冷卻檢查方式。\n可修正與 XIVCombo 的問題。\n超出範圍時會有一些問題。\n啟用簡易模式時無法變更文字顏色。",
+    "description": "[LargeCooldownCounter] Large Cooldown Counter - Reverts to old cooldown checking.\nFixes issues with XIVCombo.\nHas some issues when out of range.\nCannot change colour of text with Simple Mode enabled."
+  },
+  "UiAdjustments@LargeCooldownCounter / Text Colour": {
+    "message": "文字顏色",
+    "description": "[LargeCooldownCounter] Adjust Large Cooldown Counter - Text Colour"
+  },
+  "UiAdjustments@LimitBreakAdjustments / Description": {
+    "message": "簡單自訂極限爆發量表",
+    "description": "[LimitBreakAdjustments] Tweak Description"
+  },
+  "UiAdjustments@LimitBreakAdjustments / Name": {
+    "message": "極限爆發調整",
+    "description": "[LimitBreakAdjustments] Tweak Name"
+  },
+  "UiAdjustments@LimitTargetStatusEffects / Description": {
+    "message": "可篩選目標身上的特定狀態效果，並限制顯示數量。",
+    "description": "[LimitTargetStatusEffects] Tweak Description"
+  },
+  "UiAdjustments@LimitTargetStatusEffects / LimitOnlyInCombat": {
+    "message": "僅在戰鬥中限制##LimitOnlyInCombat",
+    "description": "[LimitTargetStatusEffects] Limit Target Status Effects - Only limit in combat##LimitOnlyInCombat"
+  },
+  "UiAdjustments@LimitTargetStatusEffects / Name": {
+    "message": "目標狀態調整",
+    "description": "[LimitTargetStatusEffects] Tweak Name"
+  },
+  "UiAdjustments@LimitTargetStatusEffects / NbStatusEffects": {
+    "message": "顯示的狀態效果數量##nbStatusEffectsDisplayed",
+    "description": "[LimitTargetStatusEffects] Limit Target Status Effects - Number of status effects displayed##nbStatusEffectsDisplayed"
+  },
+  "UiAdjustments@LockWindowPosition / Description": {
+    "message": "可鎖定幾乎所有介面視窗的位置。",
+    "description": "[LockWindowPosition] Tweak Description"
+  },
+  "UiAdjustments@LockWindowPosition / HelpMessage": {
+    "message": "可從視窗的右鍵選單鎖定或解除鎖定視窗（在視窗上按右鍵）。",
+    "description": "[LockWindowPosition] Lock Window Positions - You can lock or unlock windows from their context menu (right click the window)."
+  },
+  "UiAdjustments@LockWindowPosition / Lock Window Position": {
+    "message": "鎖定視窗位置",
+    "description": "[LockWindowPosition] Lock Window Positions - Lock Window Position"
+  },
+  "UiAdjustments@LockWindowPosition / Name": {
+    "message": "鎖定視窗位置",
+    "description": "[LockWindowPosition] Tweak Name"
+  },
+  "UiAdjustments@LockWindowPosition / Unlock": {
+    "message": "解除鎖定",
+    "description": "[LockWindowPosition] Lock Window Positions - Unlock"
+  },
+  "UiAdjustments@LockWindowPosition / Unlock Window Position": {
+    "message": "解除鎖定視窗位置",
+    "description": "[LockWindowPosition] Lock Window Positions - Unlock Window Position"
+  },
+  "UiAdjustments@LootWindowDuplicateUniqueItemIndicator / Description": {
+    "message": "在戰利品視窗中標示無法取得及已解鎖的道具。",
+    "description": "[LootWindowDuplicateUniqueItemIndicator] Tweak Description"
+  },
+  "UiAdjustments@LootWindowDuplicateUniqueItemIndicator / Mark Already Unlocked Items": {
+    "message": "標示已解鎖的道具",
+    "description": "[LootWindowDuplicateUniqueItemIndicator] [Config] Mark Already Unlocked Items"
+  },
+  "UiAdjustments@LootWindowDuplicateUniqueItemIndicator / Mark Un-obtainable Items": {
+    "message": "標示無法取得的道具",
+    "description": "[LootWindowDuplicateUniqueItemIndicator] [Config] Mark Un-obtainable Items"
+  },
+  "UiAdjustments@LootWindowDuplicateUniqueItemIndicator / Name": {
+    "message": "強化戰利品視窗",
+    "description": "[LootWindowDuplicateUniqueItemIndicator] Tweak Name"
+  },
+  "UiAdjustments@LootWindowSelectNext / Description": {
+    "message": "按下「需求」、「貪婪」或「放棄」後自動選擇下一個戰利品。",
+    "description": "[LootWindowSelectNext] Tweak Description"
+  },
+  "UiAdjustments@LootWindowSelectNext / Name": {
+    "message": "戰利品視窗選擇下一個道具",
+    "description": "[LootWindowSelectNext] Tweak Name"
+  },
+  "UiAdjustments@MarketEnhancements / ##LazyTax": {
+    "message": "##LazyTax",
+    "description": "[MarketEnhancements] [Config] ##LazyTax"
+  },
+  "UiAdjustments@MarketEnhancements / ##ResellProfit": {
+    "message": "##ResellProfit",
+    "description": "[MarketEnhancements] [Config] ##ResellProfit"
+  },
+  "UiAdjustments@MarketEnhancements / Description": {
+    "message": "市場佈告板的介面強化，例如計入稅金及標示懶人稅。",
+    "description": "[MarketEnhancements] Tweak Description"
+  },
+  "UiAdjustments@MarketEnhancements / Highlight items that can be purchased from an NPC for cheaper.": {
+    "message": "標示可向 NPC 以更低價格購買的道具。",
+    "description": "[MarketEnhancements] [Config] Highlight items that can be purchased from an NPC for cheaper."
+  },
+  "UiAdjustments@MarketEnhancements / Highlight items that can be purchased from an NPC for cheaper. (Red)": {
+    "message": "標示可向 NPC 以更低價格購買的道具。（紅色）",
+    "description": "[MarketEnhancements] [Config] Highlight items that can be purchased from an NPC for cheaper. (Red)"
+  },
+  "UiAdjustments@MarketEnhancements / Highlight items that can be sold to NPC for more.": {
+    "message": "標示可以更高價格賣給 NPC 的道具。",
+    "description": "[MarketEnhancements] [Config] Highlight items that can be sold to NPC for more."
+  },
+  "UiAdjustments@MarketEnhancements / Highlight items that can be sold to NPC for more. (Green)": {
+    "message": "標示可以更高價格賣給 NPC 的道具。（綠色）",
+    "description": "[MarketEnhancements] [Config] Highlight items that can be sold to NPC for more. (Green)"
+  },
+  "UiAdjustments@MarketEnhancements / Include tax in single price.": {
+    "message": "單價計入稅金。",
+    "description": "[MarketEnhancements] [Config] Include tax in single price."
+  },
+  "UiAdjustments@MarketEnhancements / Include tax in total price.": {
+    "message": "總價計入稅金。",
+    "description": "[MarketEnhancements] [Config] Include tax in total price."
+  },
+  "UiAdjustments@MarketEnhancements / Name": {
+    "message": "市場強化",
+    "description": "[MarketEnhancements] Tweak Name"
+  },
+  "UiAdjustments@MinimapAdjustments / Description": {
+    "message": "可隱藏小地圖上的顯示元素。",
+    "description": "[MinimapAdjustments] Tweak Description"
+  },
+  "UiAdjustments@MinimapAdjustments / Name": {
+    "message": "小地圖調整",
+    "description": "[MinimapAdjustments] Tweak Name"
+  },
+  "UiAdjustments@NamePlateIconSpacing / Description": {
+    "message": "加大名牌上狀態圖示與角色名稱之間的距離。",
+    "description": "[NamePlateIconSpacing] Tweak Description"
+  },
+  "UiAdjustments@NamePlateIconSpacing / Name": {
+    "message": "名牌圖示間距",
+    "description": "[NamePlateIconSpacing] Tweak Name"
+  },
+  "UiAdjustments@NotificationToastAdjustments / Description": {
+    "message": "可移動或隱藏各種時候出現在畫面中央的通知。",
+    "description": "[NotificationToastAdjustments] Tweak Description"
+  },
+  "UiAdjustments@NotificationToastAdjustments / Name": {
+    "message": "快顯通知調整",
+    "description": "[NotificationToastAdjustments] Tweak Name"
+  },
+  "UiAdjustments@OldNameplatesTweak / Description": {
+    "message": "名牌使用舊字體。",
+    "description": "[OldNameplatesTweak] Tweak Description"
+  },
+  "UiAdjustments@OldNameplatesTweak / Name": {
+    "message": "舊版名牌",
+    "description": "[OldNameplatesTweak] Tweak Name"
+  },
+  "UiAdjustments@OpenGlamourDresserToCurrentJob / Description": {
+    "message": "開啟投影台時，將職業選擇下拉選單設為目前的職業。",
+    "description": "[OpenGlamourDresserToCurrentJob] Tweak Description"
+  },
+  "UiAdjustments@OpenGlamourDresserToCurrentJob / Name": {
+    "message": "投影台開啟時選擇目前職業",
+    "description": "[OpenGlamourDresserToCurrentJob] Tweak Name"
+  },
+  "UiAdjustments@ParameterBarAdjustments / AutoHideMp": {
+    "message": "不使用 MP 的職業隱藏 MP 條",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide MP Bar on jobs that don't use MP"
+  },
+  "UiAdjustments@ParameterBarAdjustments / CancelDefaultTint": {
+    "message": "移除預設的條色調",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Remove default bar tint"
+  },
+  "UiAdjustments@ParameterBarAdjustments / CenterHpWithMpHidden": {
+    "message": "不使用 MP 的職業將 HP 條置中",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Center the HP Bar on jobs that don't use MP"
+  },
+  "UiAdjustments@ParameterBarAdjustments / CP Bar Color": {
+    "message": "CP 條顏色",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - CP Bar Color"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Description": {
+    "message": "可隱藏或移動參數條（HP 與 MP 條）的特定部分。",
+    "description": "[ParameterBarAdjustments] Tweak Description"
+  },
+  "UiAdjustments@ParameterBarAdjustments / GP Bar Color": {
+    "message": "GP 條顏色",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - GP Bar Color"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide 'HP' Text": {
+    "message": "隱藏「HP」文字",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide 'HP' Text"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide 'MP' Text": {
+    "message": "隱藏「MP」文字",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide 'MP' Text"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide HP Bar": {
+    "message": "隱藏 HP 條",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide HP Bar"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide HP Value": {
+    "message": "隱藏 HP 數值",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide HP Value"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide MP Bar": {
+    "message": "隱藏 MP 條",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide MP Bar"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide MP Value": {
+    "message": "隱藏 MP 數值",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide MP Value"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Hide Target Cycling": {
+    "message": "隱藏目標切換",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide Target Cycling"
+  },
+  "UiAdjustments@ParameterBarAdjustments / HP Bar Color": {
+    "message": "HP 條顏色",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - HP Bar Color"
+  },
+  "UiAdjustments@ParameterBarAdjustments / MP Bar Color": {
+    "message": "MP 條顏色",
+    "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - MP Bar Color"
+  },
+  "UiAdjustments@ParameterBarAdjustments / Name": {
+    "message": "參數條調整",
+    "description": "[ParameterBarAdjustments] Tweak Name"
+  },
+  "UiAdjustments@PartyListStatusTimers / Description": {
+    "message": "在小隊列表的狀態效果上顯示計時。",
+    "description": "[PartyListStatusTimers] Tweak Description"
+  },
+  "UiAdjustments@PartyListStatusTimers / Name": {
+    "message": "小隊列表狀態計時",
+    "description": "[PartyListStatusTimers] Tweak Name"
+  },
+  "UiAdjustments@RecolorOwnStatusTimers / Description": {
+    "message": "可重新設定自身狀態計時的顏色。",
+    "description": "[RecolorOwnStatusTimers] Tweak Description"
+  },
+  "UiAdjustments@RecolorOwnStatusTimers / Name": {
+    "message": "自身狀態計時重新上色",
+    "description": "[RecolorOwnStatusTimers] Tweak Name"
+  },
+  "UiAdjustments@ReducedDeepDungeonInfo / Description": {
+    "message": "移除深層迷宮角色資訊中的多餘資訊。",
+    "description": "[ReducedDeepDungeonInfo] Tweak Description"
+  },
+  "UiAdjustments@ReducedDeepDungeonInfo / Name": {
+    "message": "精簡深層迷宮資訊",
+    "description": "[ReducedDeepDungeonInfo] Tweak Name"
+  },
+  "UiAdjustments@RememberTitleSorting / Description": {
+    "message": "記住稱號選擇選單中所選的排序選項。",
+    "description": "[RememberTitleSorting] Tweak Description"
+  },
+  "UiAdjustments@RememberTitleSorting / Name": {
+    "message": "記住稱號排序",
+    "description": "[RememberTitleSorting] Tweak Name"
+  },
+  "UiAdjustments@RemoveCommunityFinder / Description": {
+    "message": "從社交視窗隱藏社群搜尋按鈕。",
+    "description": "[RemoveCommunityFinder] Tweak Description"
+  },
+  "UiAdjustments@RemoveCommunityFinder / Name": {
+    "message": "移除社群搜尋",
+    "description": "[RemoveCommunityFinder] Tweak Name"
+  },
+  "UiAdjustments@RemoveQuestMarkerLimit / Description": {
+    "message": "讓地圖與小地圖可顯示超過 5 個進行中任務的標記。",
+    "description": "[RemoveQuestMarkerLimit] Tweak Description"
+  },
+  "UiAdjustments@RemoveQuestMarkerLimit / Name": {
+    "message": "移除任務標記數量限制",
+    "description": "[RemoveQuestMarkerLimit] Tweak Name"
+  },
+  "UiAdjustments@RenameFreeCompanyChestTabs / Description": {
+    "message": "可重新命名公會儲物櫃的各個分頁。",
+    "description": "[RenameFreeCompanyChestTabs] Tweak Description"
+  },
+  "UiAdjustments@RenameFreeCompanyChestTabs / Name": {
+    "message": "重新命名公會儲物櫃分頁",
+    "description": "[RenameFreeCompanyChestTabs] Tweak Name"
+  },
+  "UiAdjustments@ResizeExperienceBar / Description": {
+    "message": "變更經驗值條的水平縮放，不影響文字縮放。",
+    "description": "[ResizeExperienceBar] Tweak Description"
+  },
+  "UiAdjustments@ResizeExperienceBar / Name": {
+    "message": "變更經驗值條大小",
+    "description": "[ResizeExperienceBar] Tweak Name"
+  },
+  "UiAdjustments@ScenarioProgressionDisplay / Description": {
+    "message": "顯示主線任務的完成百分比。",
+    "description": "[ScenarioProgressionDisplay] Tweak Description"
+  },
+  "UiAdjustments@ScenarioProgressionDisplay / Name": {
+    "message": "主線進度顯示",
+    "description": "[ScenarioProgressionDisplay] Tweak Name"
+  },
+  "UiAdjustments@ScenarioProgressionDisplay / Percentage Accuracy": {
+    "message": "百分比精確度",
+    "description": "[ScenarioProgressionDisplay] [Config] Percentage Accuracy"
+  },
+  "UiAdjustments@ScenarioProgressionDisplay / Show for current expansion": {
+    "message": "顯示目前資料片的進度",
+    "description": "[ScenarioProgressionDisplay] [Config] Show for current expansion"
+  },
+  "UiAdjustments@ScenarioProgressionDisplay / Show percentage before quest": {
+    "message": "在任務前顯示百分比",
+    "description": "[ScenarioProgressionDisplay] [Config] Show percentage before quest"
+  },
+  "UiAdjustments@SellMaxTripleTriadCards / Description": {
+    "message": "在卡片兌換員出售卡片時，預設數量設為你持有的卡片數量。",
+    "description": "[SellMaxTripleTriadCards] Tweak Description"
+  },
+  "UiAdjustments@SellMaxTripleTriadCards / Name": {
+    "message": "出售九宮幻卡時預設為最大數量",
+    "description": "[SellMaxTripleTriadCards] Tweak Name"
+  },
+  "UiAdjustments@ShiftTargetCastBarText / Description": {
+    "message": "移動目標詠唱欄上的文字，使其更易閱讀",
+    "description": "[ShiftTargetCastBarText] Tweak Description"
+  },
+  "UiAdjustments@ShiftTargetCastBarText / Name": {
+    "message": "調整目標詠唱欄文字位置",
+    "description": "[ShiftTargetCastBarText] Tweak Name"
+  },
+  "UiAdjustments@ShowShieldOnHPBar / Description": {
+    "message": "在 HP 條上顯示大約的護盾量。",
+    "description": "[ShowShieldOnHPBar] Tweak Description"
+  },
+  "UiAdjustments@ShowShieldOnHPBar / Name": {
+    "message": "HP 條顯示護盾",
+    "description": "[ShowShieldOnHPBar] Tweak Name"
+  },
+  "UiAdjustments@ShowShieldOnHPBar / Shield Colour": {
+    "message": "護盾顏色",
+    "description": "[ShowShieldOnHPBar] [Config] Shield Colour"
+  },
+  "UiAdjustments@SmartNameplates / Description": {
+    "message": "提供在戰鬥中依特定條件隱藏其他玩家名牌的選項。",
+    "description": "[SmartNameplates] Tweak Description"
+  },
+  "UiAdjustments@SmartNameplates / Ignore Alliance Members": {
+    "message": "忽略團隊隊員",
+    "description": "[SmartNameplates] Smart Nameplates - Ignore Alliance Members"
+  },
+  "UiAdjustments@SmartNameplates / Ignore Dead Players": {
+    "message": "忽略陣亡玩家",
+    "description": "[SmartNameplates] Smart Nameplates - Ignore Dead Players"
+  },
+  "UiAdjustments@SmartNameplates / Ignore Friends": {
+    "message": "忽略好友",
+    "description": "[SmartNameplates] Smart Nameplates - Ignore Friends"
+  },
+  "UiAdjustments@SmartNameplates / Ignore Party Members": {
+    "message": "忽略小隊隊員",
+    "description": "[SmartNameplates] Smart Nameplates - Ignore Party Members"
+  },
+  "UiAdjustments@SmartNameplates / Ignore Targeted Players": {
+    "message": "忽略被選為目標的玩家",
+    "description": "[SmartNameplates] Smart Nameplates - Ignore Targeted Players"
+  },
+  "UiAdjustments@SmartNameplates / IgnorePlayersNote": {
+    "message": "以下選項會對特定玩家停用此調整。",
+    "description": "[SmartNameplates] Smart Nameplates - The following options will disable the tweak for certain players."
+  },
+  "UiAdjustments@SmartNameplates / Name": {
+    "message": "智慧名牌",
+    "description": "[SmartNameplates] Tweak Name"
+  },
+  "UiAdjustments@SmartNameplates / Show HP": {
+    "message": "顯示 HP",
+    "description": "[SmartNameplates] Smart Nameplates - Show HP"
+  },
+  "UiAdjustments@StopCraftingButton / Description": {
+    "message": "修改製作筆記中的製作按鈕，使其可切換職業或從製作姿勢站起，不必關閉製作筆記即可停止製作。",
+    "description": "[StopCraftingButton] Tweak Description"
+  },
+  "UiAdjustments@StopCraftingButton / Name": {
+    "message": "改良製作筆記",
+    "description": "[StopCraftingButton] Tweak Name"
+  },
+  "UiAdjustments@SubmarineDestinationLetters / Description": {
+    "message": "使用標準 A-Z 字母標示潛水艇目的地，方便搭配其他工具使用。",
+    "description": "[SubmarineDestinationLetters] Tweak Description"
+  },
+  "UiAdjustments@SubmarineDestinationLetters / Name": {
+    "message": "以字母標示潛水艇目的地",
+    "description": "[SubmarineDestinationLetters] Tweak Name"
+  },
+  "UiAdjustments@TargetCastbarCountdown / Description": {
+    "message": "顯示目標技能詠唱的剩餘時間。",
+    "description": "[TargetCastbarCountdown] Tweak Description"
+  },
+  "UiAdjustments@TargetCastbarCountdown / Name": {
+    "message": "目標詠唱欄倒數",
+    "description": "[TargetCastbarCountdown] Tweak Name"
+  },
+  "UiAdjustments@TargetHP / Description": {
+    "message": "顯示目標 HP 的精確（或選擇四捨五入的）數值。",
+    "description": "[TargetHP] Tweak Description"
+  },
+  "UiAdjustments@TargetHP / Name": {
+    "message": "目標 HP",
+    "description": "[TargetHP] Tweak Name"
+  },
+  "UiAdjustments@TimerOnDutyWaiting / Description": {
+    "message": "任務準備完畢後顯示 45 秒倒數。",
+    "description": "[TimerOnDutyWaiting] Tweak Description"
+  },
+  "UiAdjustments@TimerOnDutyWaiting / Name": {
+    "message": "任務等待計時",
+    "description": "[TimerOnDutyWaiting] Tweak Name"
+  },
+  "UiAdjustments@TimeUntilGpMax / Description": {
+    "message": "使用大地使者職業時顯示倒數，估算 GP 達到上限所需時間。",
+    "description": "[TimeUntilGpMax] Tweak Description"
+  },
+  "UiAdjustments@TimeUntilGpMax / EorzeaTime": {
+    "message": "顯示艾奧傑亞時間",
+    "description": "[TimeUntilGpMax] Time Until GP Max - Display Eorzea Time"
+  },
+  "UiAdjustments@TimeUntilGpMax / Name": {
+    "message": "GP 全滿所需時間",
+    "description": "[TimeUntilGpMax] Tweak Name"
+  },
+  "Unhide Tweak": {
+    "message": "取消隱藏調整",
+    "description": "Unhide Tweak - Unhide Tweak"
+  },
+  "UseCollectionCommand / Description": {
+    "message": "新增使用重要物品的指令。/usecollection",
+    "description": "[UseCollectionCommand] Tweak Description"
+  },
+  "UseCollectionCommand / Name": {
+    "message": "使用重要物品指令",
+    "description": "[UseCollectionCommand] Tweak Name"
+  }
+}

@@ -12,6 +12,7 @@
 
 - `Tweaks/Chat/ReplyChannelSwitch.cs`: adds a `ClientLanguage.TraditionalChinese` arm with the Taiwan `/r` error text `「/r」出現問題：1號指定的字串不存在。`. Without it the language switch reached its throwing default arm, so the Reply Channel Switch tweak failed to enable on the Taiwan client. The text is LogMessage row 3802 (`「<string(lstr3)>」出現問題：<num(lnum1)>號指定的<string(lstr2)>不存在。`) rendered with the command `/r`, parameter number 1 and Addon row 3632 (`字串`), the same rows the English text (`“/r” requires a valid string.`, Addon 3632 `string`) comes from.
 - `Tweaks/FixTarget.cs`: adds a `ClientLanguage.TraditionalChinese` regex `^「(.+)」出現問題：\d+號指定的目標名不正確。$`. Without it the regex was null and the chat handler threw a `NullReferenceException` on the first error message after `/target <name>`. The pattern is LogMessage row 3803 (`「<string(lstr3)>」出現問題：<num(lnum1)>號指定的<string(lstr2)>不正確。`) with Addon row 3621 (`目標名`), the rows behind the English `“(.+)” is not a valid target name.`; it captures the name as the other languages do.
+- Traditional Chinese interface through the plugin's own `Loc` (Crowdin format): `Localization/zh-TW.json` translates all 642 keys of `strings.json` (game terms from the Taiwan sheets, `docs/zh-tw-glossary.tsv`), embedded in `SimpleTweaksPlugin.csproj` as `SimpleTweaksPlugin.Localization.zh-TW.json`, which `Loc.LoadLanguage` falls back to when the plugin's loc directory has no `zh-TW/strings.json`. `SimpleTweaksPlugin.SetupLocalization` picks `zh-TW` for `ClientLanguage.TraditionalChinese` or, on another client, when Dalamud's UI language is `tw`; it applies only while `PluginConfig.Language` is unset, and `zh-TW` is listed in the settings' language dropdown (unless Crowdin's list ever adds it), so English stays selectable there. Hardcoded: the Description and Punchline in `SimpleTweaksPlugin.yaml`. About 770 player-visible literals outside `Loc.Localize`/`LocString` stay English (`docs/zh-TW-inventory.tsv`, state `translate`).
 
 ## Build and package
 
@@ -40,6 +41,7 @@ Signature scan (`scripts/sigscan.py` in the DalamudPlugins home repository, 2026
 
 Pending in the Taiwan client:
 
+- Localization: with no saved language, the settings and tweak names, descriptions and options show Traditional Chinese on the Taiwan client (and with Dalamud language `tw`); choosing `en` in General Options > Language shows English, choosing `zh-TW` again shows Chinese. A configuration saved before this change keeps its language until changed there.
 - Load and reload Simple Tweaks, and open its configuration window.
 - Reply Channel Switch: typing `/r` alone switches the chat channel to Tell (the added error text is rendered from the sheets, not recorded from the client).
 - Fix '/target' command: `/target <part of a name>` targets the nearest matching object.

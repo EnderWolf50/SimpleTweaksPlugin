@@ -200,6 +200,8 @@ namespace SimpleTweaksPlugin {
                 ClientLanguage.French => "fr",
                 ClientLanguage.German => "de",
                 ClientLanguage.Japanese => "ja",
+                ClientLanguage.TraditionalChinese => "zh-TW",
+                _ when Service.PluginInterface.UiLanguage == "tw" => "zh-TW",
                 _ => "en"
             };
 

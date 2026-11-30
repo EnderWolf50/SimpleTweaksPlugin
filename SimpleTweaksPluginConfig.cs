@@ -592,6 +592,12 @@ public partial class SimpleTweaksPluginConfig : IPluginConfiguration {
                                     Save();
                                 }
 
+                                if (!LanguageUpdates.ContainsKey("zh-TW") && ImGui.Selectable("zh-TW", Language == "zh-TW")) {
+                                    Language = "zh-TW";
+                                    plugin.SetupLocalization();
+                                    Save();
+                                }
+
 #if DEBUG
                                 if (ImGui.Selectable("DEBUG", Language == "DEBUG")) {
                                     Language = "DEBUG";

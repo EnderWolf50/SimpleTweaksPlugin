@@ -1,7 +1,7 @@
 name: Simple Tweaks Plugin
 author: Caraxi
 description: |-
-  A collection of Quality of Life tweaks. Aiming to improve the experience without changing anything drastically.
-  All changes are toggleable, with everything disabled by default. Visit the Repo for a full list of tweaks. (Globe icon below)
-punchline: This was supposed to be simple...
+  便利性調整合集。目標是在不大幅改變任何東西的前提下改善遊戲體驗。
+  所有變更皆可切換，且預設全部停用。完整的調整列表請前往 Repo 查看。（下方地球圖示）
+punchline: 本來應該很簡單的……
 repo_url: https://github.com/Caraxi/SimpleTweaksPlugin
