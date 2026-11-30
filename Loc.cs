@@ -39,15 +39,12 @@ internal static class Loc {
 
 
         var langFile = Path.Combine(locDir, $"{langCode}/strings.json");
-        if (File.Exists(langFile)) {
-            json = File.ReadAllText(langFile);
-        } else {
-            using var s = Assembly.GetExecutingAssembly().GetManifestResourceStream($"SimpleTweaksPlugin.Localization.{langCode}.json");
+        using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream($"SimpleTweaksPlugin.Localization.{langCode}.json")) {
             if (s != null) {
                 using var sr = new StreamReader(s);
                 json = sr.ReadToEnd();
-                if (!Directory.Exists(locDir)) Directory.CreateDirectory(locDir);
-                File.WriteAllText(langFile, json);
+            } else if (File.Exists(langFile)) {
+                json = File.ReadAllText(langFile);
             }
         }
 
