@@ -32,10 +32,10 @@ d5efb113d3	Changelog.cs	69	translate	P2	Tweaks can be in multiple categories.			
 20ff9a4b96	Changelog.cs	71	translate	P2	The 'All Tweaks' pseudo-category displays all available tweaks.			changelog; attribute or Add() text, not wrapped
 6a57020a46	Changelog.cs	72	translate	P2	The 'Enabled Tweaks' pesudo-category displays only enabled tweaks.			changelog; attribute or Add() text, not wrapped
 89ab7ec888	Changelog.cs	73	preserve	-	1.9.3.0			
-e8768b91d8	Changelog.cs	73	translate	P2	Added optional metrics collection	collection=合集#glossary		changelog; attribute or Add() text, not wrapped
-f10659575a	Changelog.cs	74	translate	P2	Everyone will be given a chance to opt in or our to the collection of a list of enabled tweaks when first accessing the simple tweaks config window.	Everyone=所有人可見#Addon:15087:0;collection=合集#glossary		changelog; attribute or Add() text, not wrapped
+e8768b91d8	Changelog.cs	73	translate	P2	Added optional metrics collection			changelog; attribute or Add() text, not wrapped
+f10659575a	Changelog.cs	74	translate	P2	Everyone will be given a chance to opt in or our to the collection of a list of enabled tweaks when first accessing the simple tweaks config window.	Everyone=所有人可見#Addon:15087:0		changelog; attribute or Add() text, not wrapped
 8bb0e41ed2	Changelog.cs	75	translate	P2	Anyone who preemptivly opted out will not see the notice as they already made the choice.			changelog; attribute or Add() text, not wrapped
-c538096406	Changelog.cs	76	translate	P2	No information will be collected until the 'Allow collection' button is pressed.	collection=合集#glossary		changelog; attribute or Add() text, not wrapped
+c538096406	Changelog.cs	76	translate	P2	No information will be collected until the 'Allow collection' button is pressed.			changelog; attribute or Add() text, not wrapped
 59e3a82750	Changelog.cs	77	preserve	-	1.9.5.0			
 0c1e5265f1	Changelog.cs	77	translate	P2	The Simple Tweaks config window will now be decorated during various festive periods.			changelog; attribute or Add() text, not wrapped
 34ab16b08e	Changelog.cs	78	translate	P2	This can be disabled in the 'General Options' tab.			changelog; attribute or Add() text, not wrapped
@@ -267,7 +267,7 @@ a87cd48db1	Debugging/AgentDebug.cs	264	internal-id	-	AgentView
 6c173230a1	Debugging/AgentDebug.cs	288	preserve	-	{0}			
 daf09a1081	Debugging/AgentDebug.cs	290	internal-id	-	{0}:SelectedType:{1}			
 b1c519e7f0	Debugging/AgentDebug.cs	300	preserve	-	{0}			
-a3e053b373	Debugging/AgentDebug.cs	301	translate	P2	Instance:	instance=分線#glossary		
+a3e053b373	Debugging/AgentDebug.cs	301	translate	P2	Instance:			
 a46231a15a	Debugging/AgentDebug.cs	303	preserve	-	{0:X}			
 613b9e354e	Debugging/AgentDebug.cs	307	translate	P2	      VTable:			
 1193ee5dca	Debugging/AgentDebug.cs	309	preserve	-	{0:X}			
@@ -4226,7 +4226,7 @@ c5cd34629b	Tweaks/UiAdjustment/KeepOpen.cs	11	preserve	-	Keep Windows Open			cov
 47f8b2465c	Tweaks/UiAdjustment/KeepOpen.cs	12	preserve	-	Prevents certain windows from hiding under specific circumstances.			covered by Loc.Localize
 a7009cdb27	Tweaks/UiAdjustment/KeepOpen.cs	13	preserve	-	1.8.2.1			
 6f668e6749	Tweaks/UiAdjustment/KeepOpen.cs	15	preserve	-	1.10.3.1			
-3d3993ec68	Tweaks/UiAdjustment/KeepOpen.cs	15	translate	P2	Added option for 'Raw Material List'	material=材質#glossary		changelog; attribute or Add() text, not wrapped
+3d3993ec68	Tweaks/UiAdjustment/KeepOpen.cs	15	translate	P2	Added option for 'Raw Material List'	Material=必要素材#Addon:10372:0		changelog; attribute or Add() text, not wrapped
 87142277a3	Tweaks/UiAdjustment/KeepOpen.cs	19	preserve	-	E8 ?? ?? ?? ?? 32 DB 0F B6 D3			
 f463cce6b2	Tweaks/UiAdjustment/KeepOpen.cs	29	translate	P1	Windows to keep open when accessing retainers, shops or market board:	Market Board=市場佈告板#PlaceName:1281:0;retainers=僱員#Addon:532:0	使用僱員、商店或市場佈告板時保持開啟的視窗：	
 f271512d98	Tweaks/UiAdjustment/KeepOpen.cs	33	preserve	-	{0}			
@@ -4368,7 +4368,7 @@ ee214d2aed	Tweaks/UiAdjustment/LootWindowSelectNext.cs	16	preserve	-	NeedGreed
 45ec73a27f	Tweaks/UiAdjustment/MarketEnhancements.cs	15	preserve	-	Market Enhancements	Market=市場#Addon:6556:0		covered by Loc.Localize
 c34df20f29	Tweaks/UiAdjustment/MarketEnhancements.cs	16	preserve	-	Highlight items that could be bought from, or sold to, an NPC for a better price.	NPC=NPC#glossary		covered by Loc.Localize
 d593d71bf4	Tweaks/UiAdjustment/MarketEnhancements.cs	18	preserve	-	1.8.9.0			
-84a64867ef	Tweaks/UiAdjustment/MarketEnhancements.cs	18	translate	P2	Return of the Lazy Tax/Profitable highlighting	tax=稅金#glossary		changelog; attribute or Add() text, not wrapped
+84a64867ef	Tweaks/UiAdjustment/MarketEnhancements.cs	18	translate	P2	Return of the Lazy Tax/Profitable highlighting			changelog; attribute or Add() text, not wrapped
 ecd5eaf1aa	Tweaks/UiAdjustment/MarketEnhancements.cs	21	internal-id	-	##ResellProfit			
 1453e89ea1	Tweaks/UiAdjustment/MarketEnhancements.cs	24	preserve	-	Highlight items that can be sold to NPC for more.	NPC=NPC#glossary		covered by Loc.Localize
 aa8bf80536	Tweaks/UiAdjustment/MarketEnhancements.cs	24	preserve	-	SimpleColor			
