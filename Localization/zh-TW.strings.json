@@ -296,7 +296,7 @@
     "description": "[HideChatPanelButtons] Tweak Name"
   },
   "ChatTweaks@ImprovedFontSizes / Description": {
-    "message": "可將訊息視窗的字體大小調整至超出預設範圍，並讓分離的聊天分頁與主分頁分別保留字體大小。",
+    "message": "可將訊息視窗的字體大小調整至超出預設範圍，並讓停靠的聊天分頁與主分頁分別保留字體大小。",
     "description": "[ImprovedFontSizes] Tweak Description"
   },
   "ChatTweaks@ImprovedFontSizes / Name": {
@@ -440,7 +440,7 @@
     "description": "[CommandAlias] Command Alias - '/{0}' is a protected command."
   },
   "ContentsFinderConfirmClassSwitch / Description": {
-    "message": "點選出發確認視窗中的「先前」職業圖示以切換職業。",
+    "message": "點選「出發準備完畢！」視窗中的「申請職業」圖示以切換職業。",
     "description": "[ContentsFinderConfirmClassSwitch] Tweak Description"
   },
   "ContentsFinderConfirmClassSwitch / Name": {
@@ -728,11 +728,11 @@
     "description": "General Options / Analytics Opt Out - Opt out of metrics"
   },
   "General Options / Auto Open Changelog": {
-    "message": "自動開啟新的更新記錄",
+    "message": "自動開啟新的更新日誌",
     "description": "General Options / Auto Open Changelog - Open New Changelogs Automatically"
   },
   "General Options / Disable Changelog Notice": {
-    "message": "停用更新記錄通知",
+    "message": "停用更新日誌通知",
     "description": "General Options / Disable Changelog Notice - Disable Changelog Notifications"
   },
   "General Options / Festive Decorations": {
@@ -940,7 +940,7 @@
     "description": "[MoveCutsceneTalk] Tweak Name"
   },
   "NoCharacterNotFoundWarning / Description": {
-    "message": "防止遊戲顯示「The character you last logged out with could not be found on the current data center.」訊息。",
+    "message": "防止遊戲顯示「沒能在此DC找到目前設備記錄的最後一個登出角色。」訊息。",
     "description": "[NoCharacterNotFoundWarning] Tweak Description"
   },
   "NoCharacterNotFoundWarning / Name": {
@@ -980,7 +980,7 @@
     "description": "[PidCommand] Tweak Name"
   },
   "QuickSellItems / Description": {
-    "message": "按住輔助鍵即可一鍵出售物品中的道具。",
+    "message": "按住修飾鍵即可一鍵出售物品欄中的道具。",
     "description": "[QuickSellItems] Tweak Description"
   },
   "QuickSellItems / Name": {
@@ -1092,7 +1092,7 @@
     "description": "[SmartStrafe] Tweak Name"
   },
   "SortWorldList / Description": {
-    "message": "取消跨界傳送 World 列表的隨機排序。",
+    "message": "取消超域傳送 World 列表的隨機排序。",
     "description": "[SortWorldList] Tweak Description"
   },
   "SortWorldList / Name": {
@@ -1468,11 +1468,11 @@
     "description": "[SimplifiedClassJobDisplay] Tweak Name"
   },
   "TooltipTweaks@TrackFadedRolls / Description": {
-    "message": "為褪色的管弦樂琴樂譜加上收藏勾選標記。",
+    "message": "為陳舊的樂譜加上收藏勾選標記。",
     "description": "[TrackFadedRolls] Tweak Description"
   },
   "TooltipTweaks@TrackFadedRolls / Name": {
-    "message": "追蹤褪色的管弦樂琴樂譜",
+    "message": "追蹤陳舊的樂譜",
     "description": "[TrackFadedRolls] Tweak Name"
   },
   "TooltipTweaks@TrackGachaItems / Description": {
@@ -1768,7 +1768,7 @@
     "description": "[CustomFreeCompanyTags] Custom Free Company Tags - Click here for a list of supported colours and glows."
   },
   "UiAdjustments@CustomFreeCompanyTags / Description": {
-    "message": "可隱藏或自訂公會與流浪者標籤。",
+    "message": "可隱藏或自訂公會與放浪神加護標籤。",
     "description": "[CustomFreeCompanyTags] Tweak Description"
   },
   "UiAdjustments@CustomFreeCompanyTags / DuplicateNameError": {
@@ -1860,11 +1860,11 @@
     "description": "[ExpPercentage] Tweak Description"
   },
   "UiAdjustments@ExpPercentage / Move chain bonus text above bar": {
-    "message": "將連鎖加成文字移至條上方",
+    "message": "將連鎖加成文字移至經驗值條上方",
     "description": "[ExpPercentage] [Config] Move chain bonus text above bar"
   },
   "UiAdjustments@ExpPercentage / Move EXP text above bar": {
-    "message": "將 EXP 文字移至條上方",
+    "message": "將 EXP 文字移至經驗值條上方",
     "description": "[ExpPercentage] [Config] Move EXP text above bar"
   },
   "UiAdjustments@ExpPercentage / Name": {
@@ -2024,7 +2024,7 @@
     "description": "[HideQualityWhenNoHQ] Tweak Description"
   },
   "UiAdjustments@HideQualityWhenNoHQ / Name": {
-    "message": "製作無優質道具時隱藏品質條。",
+    "message": "製作無法成為優質的道具時隱藏品質條。",
     "description": "[HideQualityWhenNoHQ] Tweak Name"
   },
   "UiAdjustments@HideTargetCircle / Description": {
@@ -2296,7 +2296,7 @@
     "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Hide MP Bar on jobs that don't use MP"
   },
   "UiAdjustments@ParameterBarAdjustments / CancelDefaultTint": {
-    "message": "移除預設的條色調",
+    "message": "移除預設的參數條色調",
     "description": "[ParameterBarAdjustments] Parameter Bar Adjustments - Remove default bar tint"
   },
   "UiAdjustments@ParameterBarAdjustments / CenterHpWithMpHidden": {
@@ -2388,11 +2388,11 @@
     "description": "[RememberTitleSorting] Tweak Name"
   },
   "UiAdjustments@RemoveCommunityFinder / Description": {
-    "message": "從社交視窗隱藏社群搜尋按鈕。",
+    "message": "從社交視窗隱藏尋找同好按鈕。",
     "description": "[RemoveCommunityFinder] Tweak Description"
   },
   "UiAdjustments@RemoveCommunityFinder / Name": {
-    "message": "移除社群搜尋",
+    "message": "移除尋找同好",
     "description": "[RemoveCommunityFinder] Tweak Name"
   },
   "UiAdjustments@RemoveQuestMarkerLimit / Description": {

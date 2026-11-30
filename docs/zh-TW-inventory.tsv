@@ -1305,7 +1305,7 @@ f8eaf5dc46	TweakSystem/Attributes/TweakCategoryAttribute.cs	27	translate	P1	Twea
 b82eb50b06	TweakSystem/Attributes/TweakCategoryAttribute.cs	28	internal-id	-	Command	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		
 7dd57cfc56	TweakSystem/Attributes/TweakCategoryAttribute.cs	28	translate	P1	Tweaks that add or adjust commands.		新增或調整指令的調整。	wrapped at use: TwLoc.T(description) in SimpleTweaksPluginConfig.DrawConfigUI
 601110c29d	TweakSystem/Attributes/TweakCategoryAttribute.cs	29	internal-id	-	Tooltip			
-046dd8cae7	TweakSystem/Attributes/TweakCategoryAttribute.cs	29	translate	P1	Tweaks that modify the game's tooltips.		修改遊戲提示框的調整。	wrapped at use: TwLoc.T(description) in SimpleTweaksPluginConfig.DrawConfigUI
+046dd8cae7	TweakSystem/Attributes/TweakCategoryAttribute.cs	29	translate	P1	Tweaks that modify the game's tooltips.		修改遊戲說明提示的調整。	wrapped at use: TwLoc.T(description) in SimpleTweaksPluginConfig.DrawConfigUI
 2ec387c467	TweakSystem/Attributes/TweakCategoryAttribute.cs	30	preserve	-	QoL			
 78081326f6	TweakSystem/Attributes/TweakCategoryAttribute.cs	30	translate	P1	Tweaks that improve some experience of the game.		改善遊戲某些體驗的調整。	wrapped at use: TwLoc.T(description) in SimpleTweaksPluginConfig.DrawConfigUI
 6d6fd64f25	TweakSystem/Attributes/TweakCategoryAttribute.cs	31	internal-id	-	Joke			
@@ -1546,7 +1546,7 @@ a59a5956dd	Tweaks/BaitCommand.cs	40	log	-	refusing to switch, same bait	bait=釣
 9c3183fffa	Tweaks/CharaCardCommand.cs	11	preserve	-	Open Adventurer Plate Command	Adventurer Plate=冒險者銘牌#Addon:14761:0;Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		covered by Loc.Localize
 10f026f631	Tweaks/CharaCardCommand.cs	12	preserve	-	Adds a command to open adventurer plates.			covered by Loc.Localize
 a74eb330f8	Tweaks/CharaCardCommand.cs	14	preserve	-	playerplate			
-112c1a5741	Tweaks/CharaCardCommand.cs	15	translate	P0	Opens the character card for the selected character.	!Selected Character=目前角色#Lobby:866:3	開啟所選角色的角色名片。	
+112c1a5741	Tweaks/CharaCardCommand.cs	15	translate	P0	Opens the character card for the selected character.	!Selected Character=目前角色#Lobby:866:3	開啟所選角色的冒險者銘牌。	
 844c485e8b	Tweaks/CharaCardCommand.cs	19	preserve	-	/{0} <t>			
 6466c936f1	Tweaks/CharaCardCommand.cs	38	translate	P0	{0} is not a player.		{0} 不是玩家。	
 6a06e4253e	Tweaks/CharaViewIncreasedZoom.cs	9	preserve	-	Increased zoom on character previews			covered by Loc.Localize
@@ -2122,7 +2122,7 @@ e8a73d2af9	Tweaks/EquipFromHotbar.cs	114	log	-	Error in UseItemDetour
 dae067a3ea	Tweaks/EquipJobCommand.cs	15	preserve	-	Lumina Sapphira			
 492a5d508b	Tweaks/EquipJobCommand.cs	16	preserve	-	1.9.6.0			
 4cb2c4e0b7	Tweaks/EquipJobCommand.cs	19	preserve	-	equipjob			
-52369fb6a3	Tweaks/EquipJobCommand.cs	20	translate	P0	Switches to the highest item-level gearset for a job.		切換到該職業物品等級最高的套裝。	
+52369fb6a3	Tweaks/EquipJobCommand.cs	20	translate	P0	Switches to the highest item-level gearset for a job.		切換到該職業物品品級最高的套裝。	
 e99f63ad47	Tweaks/EquipJobCommand.cs	29	preserve	-	PriorityName			
 4fd84f1a6d	Tweaks/EquipJobCommand.cs	29	preserve	-	Allow priority list of jobs? (Only allows using abbreviations)			covered by Loc.Localize
 cd40cff19d	Tweaks/EquipJobCommand.cs	29	internal-id	-	Allow Priority Config Option			
@@ -2349,8 +2349,8 @@ cd39565593	Tweaks/LongVeil.cs	9	preserve	-	Long Veil			covered by Loc.Localize
 445eff8d9e	Tweaks/MainCommandCommand.cs	8	preserve	-	Main Command Command	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		covered by Loc.Localize
 fe15b93a5d	Tweaks/MainCommandCommand.cs	9	preserve	-	Adds a command to allow using any Main Command from chat or macro.	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0;macro=巨集#glossary		covered by Loc.Localize
 0cdb666a6f	Tweaks/MainCommandCommand.cs	11	preserve	-	maincommand			
-fe90633c18	Tweaks/MainCommandCommand.cs	12	translate	P0	Execute a Main Command	Execute=執行#Addon:103:0;Command=指令#Addon:4965:0	執行主指令	
-afcf59c447	Tweaks/MainCommandCommand.cs	27	translate	P0	'{0}' is not a valid 'Main Command'.	Command=指令#Addon:4965:0	「{0}」不是有效的「主指令」。	
+fe90633c18	Tweaks/MainCommandCommand.cs	12	translate	P0	Execute a Main Command	Execute=執行#Addon:103:0;!Command=指令#Addon:4965:0	執行設定選單項目	
+afcf59c447	Tweaks/MainCommandCommand.cs	27	translate	P0	'{0}' is not a valid 'Main Command'.	!Command=指令#Addon:4965:0	「{0}」不是有效的「設定選單」項目。	
 586be18c66	Tweaks/MinionAway.cs	8	preserve	-	Dismiss Minion Command	Dismiss=收回#Addon:644:0;Dismiss=かえす#Addon:8350:0;Dismiss=不採用#Addon:10661:0;Minion=寵物#Addon:8303:0;Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		covered by Loc.Localize
 c1de8abc33	Tweaks/MinionAway.cs	9	preserve	-	Adds a command to dismiss your current minion.			covered by Loc.Localize
 424f4d73dd	Tweaks/MinionAway.cs	10	preserve	-	1.8.2.0			
@@ -3032,10 +3032,10 @@ fe39e05b04	Tweaks/Tooltips/FoodStats.cs	133	preserve	-	{0}%
 f8b0b522b2	Tweaks/Tooltips/FoodStats.cs	158	preserve	-	\n			
 3fab77d969	Tweaks/Tooltips/FoodStats.cs	160	preserve	-	{0} +			
 ec43af8aa3	Tweaks/Tooltips/FoodStats.cs	163	preserve	-	{0}%			
-e5dc734595	Tweaks/Tooltips/FoodStats.cs	166	translate	P1	 (Current 		 （目前	
+e5dc734595	Tweaks/Tooltips/FoodStats.cs	166	translate	P1	 (Current 		 (目前 	
 ec245747fa	Tweaks/Tooltips/FoodStats.cs	168	preserve	-	{0}			
 51a295f3c1	Tweaks/Tooltips/FoodStats.cs	170	preserve	-	)			
-a7658fc09a	Tweaks/Tooltips/FoodStats.cs	173	translate	P1	 (Max 		 （最大	
+a7658fc09a	Tweaks/Tooltips/FoodStats.cs	173	translate	P1	 (Max 		 (最大 	
 156937b216	Tweaks/Tooltips/FoodStats.cs	175	preserve	-	{0}			
 130ef50579	Tweaks/Tooltips/FoodStats.cs	177	preserve	-	)			
 9973158b85	Tweaks/Tooltips/FoodStats.cs	179	preserve	-	\n			
@@ -3127,7 +3127,7 @@ ae9b37cca8	Tweaks/Tooltips/ItemHotkeys.cs	20	preserve	-	Item Hotkeys	Item=道具
 be02fe04c9	Tweaks/Tooltips/ItemHotkeys.cs	70	preserve	-	\n{0}  {1}			
 d640533192	Tweaks/Tooltips/ItemHotkeys.cs	70	preserve	-	+			
 fc0379898a	Tweaks/Tooltips/ItemHotkeys.cs	102	internal-id	-	###{0}hotkeyDisplay{1}			
-fb3a98be20	Tweaks/Tooltips/ItemHotkeys.cs	107	translate	P1	Hide From Tooltip		不在提示框中顯示	
+fb3a98be20	Tweaks/Tooltips/ItemHotkeys.cs	107	translate	P1	Hide From Tooltip		不在說明提示中顯示	
 f69174df03	Tweaks/Tooltips/ItemHotkeys.cs	127	preserve	-	NoHelpText			
 370f8d241b	Tweaks/Tooltips/ItemHotkeys.cs	127	preserve	-	Don't show hotkey help on Tooltip			covered by Loc.Localize
 c8c96b21d8	Tweaks/Tooltips/ItemHotkeys.cs	149	preserve	-	ItemDetail			
@@ -3239,7 +3239,7 @@ d99ffd09ce	Tweaks/Tooltips/TrackGachaItems.cs	15	preserve	-	Adds the collectable
 69d33b1403	Tweaks/Tooltips/TrackGachaItems.cs	17	preserve	-	1.8.7.3			
 fa5dbcc5b8	Tweaks/Tooltips/TrackGachaItems.cs	17	translate	P2	Added 'Platinum Triad Card'	platinum Triad card=九宮幻卡白金包#Item:10077:0		changelog; attribute or Add() text, not wrapped
 f96b5b1e65	Tweaks/Tooltips/TrackGachaItems.cs	84	log	-	Unhandled Item Action Type: {0}			
-965724d513	Tweaks/Tooltips/TrackGachaItems.cs	111	translate	P1	All Options Obtained		已取得所有選項	
+965724d513	Tweaks/Tooltips/TrackGachaItems.cs	111	translate	P1	All Options Obtained		已取得所有可能道具	
 395f0a6394	Tweaks/Tooltips/TrackGachaItems.cs	116	translate	P1	Obtained: {0}/{1}		已取得：{0}/{1}	
 216918dd3b	Tweaks/Tooltips/TrackOutfits.cs	13	preserve	-	Track Outfits	Outfits=套裝#Addon:15624:0		covered by Loc.Localize
 642547af58	Tweaks/Tooltips/TrackOutfits.cs	14	preserve	-	Shows whether or not you've made an outfit out of the hovered item.			covered by Loc.Localize
@@ -3355,7 +3355,7 @@ d085357855	Tweaks/UiAdjustment/AddNumberSeparators.cs	18	preserve	-	Anna
 0ceb142111	Tweaks/UiAdjustment/AddNumberSeparators.cs	35	translate	P1	Add separators to damage/healing numbers		為傷害／治療數字加上分隔符號	
 03f7470c75	Tweaks/UiAdjustment/AddNumberSeparators.cs	36	translate	P1	Add separators to party list HP	Party List=小隊列表#Addon:7641:0	為小隊列表 HP 加上分隔符號	
 6cd6b775b4	Tweaks/UiAdjustment/AddNumberSeparators.cs	37	translate	P1	Add separators to ability costs on hotbars		為快速鍵上的技能消耗加上分隔符號	
-6f94af929a	Tweaks/UiAdjustment/AddNumberSeparators.cs	38	translate	P1	Add separators to ability costs in tooltips		為提示框中的技能消耗加上分隔符號	
+6f94af929a	Tweaks/UiAdjustment/AddNumberSeparators.cs	38	translate	P1	Add separators to ability costs in tooltips		為說明提示中的技能消耗加上分隔符號	
 654d0d1505	Tweaks/UiAdjustment/AddNumberSeparators.cs	42	translate	P1	Custom separator		自訂分隔符號	
 2c8ed413be	Tweaks/UiAdjustment/AddNumberSeparators.cs	58	preserve	-	E8 ?? ?? ?? ?? FF C7 41 D1 C7			
 50b8d7d71e	Tweaks/UiAdjustment/AddNumberSeparators.cs	59	preserve	-	E8 ?? ?? ?? ?? EB 6B 48 8B 03			
@@ -3400,7 +3400,7 @@ ef28c868cc	Tweaks/UiAdjustment/AlwaysYes.cs	101	translate	P1	Retainer entrust du
 b53660393e	Tweaks/UiAdjustment/AlwaysYes.cs	103	translate	P1	Materia extractions	!Materia=魔晶石#Addon:481:0;!Materia=魔晶石工藝#Addon:491:0;!Materia=魔晶石數量#Addon:1937:0;!Materia=要復原的魔晶石#Addon:4377:0;!Materia=魔晶石名#Addon:4429:0;Materia Extractions=精製魔晶石#Addon:4435:0	精製魔晶石	
 d376bb422d	Tweaks/UiAdjustment/AlwaysYes.cs	104	translate	P1	Materia retrievals	!Materia=魔晶石#Addon:481:0;!Materia=魔晶石工藝#Addon:491:0;!Materia=魔晶石數量#Addon:1937:0;!Materia=要復原的魔晶石#Addon:4377:0;!Materia=魔晶石名#Addon:4429:0;Materia Retrievals=回收魔晶石#Addon:5484:0	回收魔晶石	
 085d88abfd	Tweaks/UiAdjustment/AlwaysYes.cs	105	translate	P1	Glamour dispels	Glamour Dispels=解除投影#Addon:11450:0	解除投影	
-698505742c	Tweaks/UiAdjustment/AlwaysYes.cs	106	translate	P1	Dyes	Dyes=染劑#Addon:4703:0	染劑	
+698505742c	Tweaks/UiAdjustment/AlwaysYes.cs	106	translate	P1	Dyes	!Dyes=染劑#Addon:4703:0	染色	
 31aa2e720c	Tweaks/UiAdjustment/AlwaysYes.cs	107	translate	P1	Desynthesis	Desynthesis=道具分解#Addon:1815:0	道具分解	
 635dd02940	Tweaks/UiAdjustment/AlwaysYes.cs	108	translate	P1	Automatic aetherial reduction	Automatic Aetherial Reduction=自動精選#Addon:14182:0	自動精選	
 d1ec0b9a43	Tweaks/UiAdjustment/AlwaysYes.cs	109	translate	P1	Character selection dialogs	Character Selection=選擇角色#Lobby:2010:3	選擇角色對話框	
@@ -3895,7 +3895,7 @@ e01639ca38	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	149	parser	-	_Money
 475869c875	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	334	translate	P1	Select which direction relative to Currency Display to show new items	!Currency=貨幣#Addon:761:0;!Currency=貨幣一覽#Addon:3660:0;Currency Display=貨幣一覽#Addon:3660:0	選擇新物品要顯示在貨幣一覽的哪個方向	
 4d672fcc39	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	338	translate	P1	Direction		方向	
 c60dcc1677	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	361	translate	P1	Disable Interaction		停用互動	
-d54d9ca1d6	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	366	translate	P1	Disables tooltips for currency icons. \n - Should also help if you have issues with the UI moving unexpectedly.		停用貨幣圖示的提示框。\n - 也應該有助於解決介面意外移動的問題。	
+d54d9ca1d6	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	366	translate	P1	Disables tooltips for currency icons. \n - Should also help if you have issues with the UI moving unexpectedly.		停用貨幣圖示的說明提示。\n - 也應該有助於解決介面意外移動的問題。	
 18940755c3	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	368	translate	P1	Use Grid Layout	Layout=佈局#Addon:5807:0	使用網格佈局	
 2144a29152	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	375	translate	P1	Currencies Per Line		每行貨幣數	
 eb78213db9	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	382	translate	P1	Grid Growth Direction	!Growth=成長度#Addon:14315:0	網格延伸方向	
@@ -4206,7 +4206,7 @@ d9a9569114	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	17	preserve	-	Mi
 aae0d459cf	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	18	preserve	-	1.8.3.0			
 1c59c4741d	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	21	internal-id	-	Interject			
 df48b4669c	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	22	preserve	-	HeadGraze			
-e7fbc1aa76	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	37	translate	P1	Select which direction relative to Cast Bar to show interrupt icon	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0	選擇打斷圖示要顯示在詠唱條的哪個方向	glossary: Cast Bar=詠唱條
+e7fbc1aa76	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	37	translate	P1	Select which direction relative to Cast Bar to show interrupt icon	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0	選擇中斷圖示要顯示在詠唱欄的哪個方向	glossary: Cast Bar=詠唱條
 50c5895769	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	40	translate	P1	Direction		方向	
 df681fb8a2	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	56	preserve	-	_TargetInfoCastBar			
 e360bcad7d	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	56	preserve	-	_TargetInfo			
@@ -4237,9 +4237,9 @@ df86a189f1	Tweaks/UiAdjustment/KeepOpen.cs	52	preserve	-	RecipeNote
 9c6c58af96	Tweaks/UiAdjustment/KeepOpen.cs	53	preserve	-	RecipeTree			
 7aa2988404	Tweaks/UiAdjustment/KeepOpen.cs	53	translate	P1	Recipe Tree	Recipe Tree=配方樹狀圖#Addon:1712:0	配方樹狀圖	
 23c982e674	Tweaks/UiAdjustment/KeepOpen.cs	54	preserve	-	ContentsInfoDetail			
-5f33507631	Tweaks/UiAdjustment/KeepOpen.cs	54	translate	P1	Timer Details	Timers=任務計時#Addon:145:0	任務計時詳情	
+5f33507631	Tweaks/UiAdjustment/KeepOpen.cs	54	translate	P1	Timer Details	!Timers=任務計時#Addon:145:0	任務情報詳情	
 f809bc944b	Tweaks/UiAdjustment/KeepOpen.cs	55	preserve	-	ContentsInfo			
-331ccfb9f5	Tweaks/UiAdjustment/KeepOpen.cs	55	translate	P1	Timers	Timers=任務計時#Addon:145:0	任務計時	
+331ccfb9f5	Tweaks/UiAdjustment/KeepOpen.cs	55	translate	P1	Timers	!Timers=任務計時#Addon:145:0	任務情報	
 206ee569fd	Tweaks/UiAdjustment/KeepOpen.cs	56	preserve	-	RecipeMaterialList			
 03921cea69	Tweaks/UiAdjustment/KeepOpen.cs	56	translate	P1	Raw Material List	!Material=必要素材#Addon:10372:0	所需材料列表	glossary: Raw Material List=所需材料列表 (from Addon:1714:0 打開所需材料列表)
 1329d352d6	Tweaks/UiAdjustment/KeepOpen.cs	57	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
@@ -4250,7 +4250,7 @@ b330658c44	Tweaks/UiAdjustment/KeepOpen.cs	70	log	-	Attempting Reopen: {0}
 f851389fbb	Tweaks/UiAdjustment/LargeCooldownCounter.cs	14	preserve	-	Adjust Large Cooldown Counter	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0		covered by Loc.Localize
 3fde78e267	Tweaks/UiAdjustment/LargeCooldownCounter.cs	15	preserve	-	Make adjustments to the cooldown counter when using the large option.			covered by Loc.Localize
 1e2df0c746	Tweaks/UiAdjustment/LargeCooldownCounter.cs	20	preserve	-	E8 ?? ?? ?? ?? 49 8B CF E8 ?? ?? ?? ?? 48 8B 78 30 4C 3B 7F 08 75 3A			
-20cb84a763	Tweaks/UiAdjustment/LargeCooldownCounter.cs	36	translate	P1	Your UI is currently configured to use 'Bottom Left' recast timers.\nThis tweak only functions on 'Centered' recast timers.	tweak=調整#glossary;!Centered=安定#Addon:239:0	你的介面目前設定為使用「左下」的重新施放計時。\n此調整只在「中央」重新施放計時下運作。	glossary: recast timer=重新施放計時
+20cb84a763	Tweaks/UiAdjustment/LargeCooldownCounter.cs	36	translate	P1	Your UI is currently configured to use 'Bottom Left' recast timers.\nThis tweak only functions on 'Centered' recast timers.	tweak=調整#glossary;!Centered=安定#Addon:239:0	你的介面目前設定為使用「圖示左下」的倒數顯示位置。\n此調整只在「圖示中央」設定下運作。	glossary: recast timer=重新施放計時
 0e86248339	Tweaks/UiAdjustment/LargeCooldownCounter.cs	40	internal-id	-	setting_warning			
 30a7e805c9	Tweaks/UiAdjustment/LargeCooldownCounter.cs	41	translate	P1	Apply Config		套用設定	
 039e8fcb00	Tweaks/UiAdjustment/LargeCooldownCounter.cs	55	preserve	-	Font			covered by Loc.Localize
@@ -4634,7 +4634,7 @@ e60eff99ab	Tweaks/UiAdjustment/SubmarineDestinationLetters.cs	57	log	-	Error add
 5130905e09	Tweaks/UiAdjustment/TalkAdjustments.cs	14	preserve	-	1.10.8.0			
 144df33feb	Tweaks/UiAdjustment/TalkAdjustments.cs	19	preserve	-	Style			covered by Loc.Localize
 3b35a51d2f	Tweaks/UiAdjustment/TalkAdjustments.cs	24	preserve	-	Only Override Normal			covered by Loc.Localize
-27029a98f2	Tweaks/UiAdjustment/TalkAdjustments.cs	24	translate	P1	Set to only override the Talk style for talk boxes that were already normal styled		設定為只覆寫原本就是一般樣式的對話框的 Talk 樣式	wrapped at use: TwLoc.T(attr.HelpText) in BaseTweak.DrawAutoConfig
+27029a98f2	Tweaks/UiAdjustment/TalkAdjustments.cs	24	translate	P1	Set to only override the Talk style for talk boxes that were already normal styled		設定為只覆寫原本為一般樣式的對話框樣式	wrapped at use: TwLoc.T(attr.HelpText) in BaseTweak.DrawAutoConfig
 92ff14d3b0	Tweaks/UiAdjustment/TalkAdjustments.cs	27	preserve	-	Log Channel			covered by Loc.Localize
 3553bf7d1e	Tweaks/UiAdjustment/TalkAdjustments.cs	27	translate	P1	Chat channel to log all text boxes to	Chat=聊天#Addon:1212:0	記錄所有對話框文字的聊天頻道	wrapped at use: TwLoc.T(attr.HelpText) in BaseTweak.DrawAutoConfig
 acb67f9446	Tweaks/UiAdjustment/TalkAdjustments.cs	32	translate	P1	The normal style with a white background.		白色背景的一般樣式。	wrapped at use: TwLoc.T(tooltip) in BaseTweak.DrawAutoConfig
@@ -4665,8 +4665,8 @@ f6138d99c3	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	27	preserve	-	1.9.6.0
 69a7b49a53	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	28	preserve	-	1.9.6.0			
 d5dc2877e5	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	28	translate	P2	Fixed disable on primary and focus target	Focus Target=焦點目標#Addon:633:0		changelog; attribute or Add() text, not wrapped
 749fe5bbca	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	30	internal-id	-	Countdown	Countdown=戰鬥開始倒數#MainCommand:73:5		
-5f6fd97b3f	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	60	translate	P1	Enable Primary Target	Primary Target=攻擊目標#Status:1689:0	啟用攻擊目標	
-f19ef76517	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	64	translate	P1	Primary Target	Primary Target=攻擊目標#Status:1689:0	攻擊目標	
+5f6fd97b3f	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	60	translate	P1	Enable Primary Target	!Primary Target=攻擊目標#Status:1689:0	啟用主要目標	
+f19ef76517	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	64	translate	P1	Primary Target	!Primary Target=攻擊目標#Status:1689:0	主要目標	
 48a4f85a55	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	66	translate	P1	Position Offset		位置偏移	
 357fc5695f	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	68	translate	P1	Font Size	Font Size=字體大小#Addon:1203:0	字體大小	
 6ecc39a815	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	72	translate	P1	Enable Focus Target	Focus Target=焦點目標#Addon:633:0	啟用焦點目標	
