@@ -43,7 +43,7 @@ internal static class TwLoc
     public static string T(string english)
     {
         var translations = catalog;
-        if (!active || translations is null)
+        if (!active || Loc.CurrentLanguage != "zh-TW" || translations is null)
             return english;
 
         var suffix = english.IndexOf("##", StringComparison.Ordinal);
@@ -59,5 +59,6 @@ internal static class TwLoc
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 
-    private static void OnLanguageChanged(string language) => active = language == "tw";
+    // Follows SimpleTweaks' own language setting, so its two string sets never mix languages.
+    private static void OnLanguageChanged(string language) => active = true;
 }

@@ -23,6 +23,7 @@ public class LocalizedString {
 internal static class Loc {
     private static SortedDictionary<string, LocalizedString> _localizationStrings = new();
     private static string currentLanguage = "en";
+    internal static string CurrentLanguage => currentLanguage;
 
     internal static void LoadLanguage(string langCode) {
         currentLanguage = "en";
