@@ -110,7 +110,7 @@ public unsafe class CustomTimeFormat : UiAdjustments.SubTweak {
             ImGui.SetNextItemWidth(120);
             ImGui.InputText($"###preview{name}", ref preview, 50, ImGuiInputTextFlags.ReadOnly);
         } catch {
-            ImGui.Text("Format Invalid");
+            ImGui.Text(TwLoc.T("Format Invalid"));
         }
     }
 
@@ -122,7 +122,7 @@ public unsafe class CustomTimeFormat : UiAdjustments.SubTweak {
                     DrawClockConfig(index, LocString("Eorzea Time"), icons[0], ref hasChanged, ref showET, ref TweakConfig.CustomFormatET, ref moveAction, et);
                     if (hasChanged) Service.GameConfig.Set(UiConfigOption.TimeEorzea, showET);
                 } else {
-                    ImGui.TextColored(ImGuiColors.DalamudRed, "Error: Failed to get ET config.");
+                    ImGui.TextColored(ImGuiColors.DalamudRed, TwLoc.T("Error: Failed to get ET config."));
                 }
 
                 break;
@@ -132,7 +132,7 @@ public unsafe class CustomTimeFormat : UiAdjustments.SubTweak {
                     DrawClockConfig(index, LocString("Local Time"), icons[1], ref hasChanged, ref showLT, ref TweakConfig.CustomFormatLT, ref moveAction, DateTimeOffset.Now);
                     if (hasChanged) Service.GameConfig.Set(UiConfigOption.TimeLocal, showLT);
                 } else {
-                    ImGui.TextColored(ImGuiColors.DalamudRed, "Error: Failed to get LT config.");
+                    ImGui.TextColored(ImGuiColors.DalamudRed, TwLoc.T("Error: Failed to get LT config."));
                 }
 
                 break;
@@ -142,7 +142,7 @@ public unsafe class CustomTimeFormat : UiAdjustments.SubTweak {
                     DrawClockConfig(index, LocString("Server Time"), icons[2], ref hasChanged, ref showST, ref TweakConfig.CustomFormatST, ref moveAction, DateTimeOffset.UtcNow);
                     if (hasChanged) Service.GameConfig.Set(UiConfigOption.TimeServer, showST);
                 } else {
-                    ImGui.TextColored(ImGuiColors.DalamudRed, "Error: Failed to get ST config.");
+                    ImGui.TextColored(ImGuiColors.DalamudRed, TwLoc.T("Error: Failed to get ST config."));
                 }
 
                 break;
@@ -245,7 +245,7 @@ public unsafe class CustomTimeFormat : UiAdjustments.SubTweak {
                 }
             }
         } catch {
-            timeSeString.Payloads.Add(new TextPayload("Invalid Time Format"));
+            timeSeString.Payloads.Add(new TextPayload(TwLoc.T("Invalid Time Format")));
         }
 
         if (timeSeString.Payloads.Count > 0) {

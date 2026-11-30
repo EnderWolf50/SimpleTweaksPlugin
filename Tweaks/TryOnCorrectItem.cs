@@ -42,10 +42,10 @@ public class TryOnCorrectItem : Tweak {
 
         List<string> removalQueue = [];
 
-        ImGui.TableSetupColumn("Window", ImGuiTableColumnFlags.WidthFixed, 180 * ImGui.GetIO().FontGlobalScale);
-        ImGui.TableSetupColumn("No Modifier", ImGuiTableColumnFlags.WidthFixed, 130 * ImGui.GetIO().FontGlobalScale);
-        ImGui.TableSetupColumn("Holding Shift", ImGuiTableColumnFlags.WidthFixed, 130 * ImGui.GetIO().FontGlobalScale);
-        ImGui.TableSetupColumn("Manage", ImGuiTableColumnFlags.WidthFixed, 80 * ImGui.GetIO().FontGlobalScale);
+        ImGui.TableSetupColumn(TwLoc.T("Window"), ImGuiTableColumnFlags.WidthFixed, 180 * ImGui.GetIO().FontGlobalScale);
+        ImGui.TableSetupColumn(TwLoc.T("No Modifier"), ImGuiTableColumnFlags.WidthFixed, 130 * ImGui.GetIO().FontGlobalScale);
+        ImGui.TableSetupColumn(TwLoc.T("Holding Shift"), ImGuiTableColumnFlags.WidthFixed, 130 * ImGui.GetIO().FontGlobalScale);
+        ImGui.TableSetupColumn(TwLoc.T("Manage"), ImGuiTableColumnFlags.WidthFixed, 80 * ImGui.GetIO().FontGlobalScale);
 
         ImGui.TableHeadersRow();
 
@@ -73,13 +73,13 @@ public class TryOnCorrectItem : Tweak {
                 }
             }
 
-            ValueEditor("No Modifier", ref settings.NoModifier);
+            ValueEditor(TwLoc.T("No Modifier"), ref settings.NoModifier);
             ImGui.TableNextColumn();
-            ValueEditor("Holding Shift", ref settings.HoldingShift);
+            ValueEditor(TwLoc.T("Holding Shift"), ref settings.HoldingShift);
 
             ImGui.TableNextColumn();
             if (name != "Default") {
-                if (ImGui.Button("Remove")) {
+                if (ImGui.Button(TwLoc.T("Remove"))) {
                     removalQueue.Add(name);
                 }
             }
@@ -89,7 +89,7 @@ public class TryOnCorrectItem : Tweak {
             return editorChanged;
         }
 
-        hasChanged |= Editor("Default", Config.Default);
+        hasChanged |= Editor(TwLoc.T("Default"), Config.Default);
         foreach (var (name, settings) in Config.WindowSettings) {
             hasChanged |= Editor(name, settings);
         }
@@ -97,7 +97,7 @@ public class TryOnCorrectItem : Tweak {
         if (newWindows.Count > 0) {
             ImGui.TableNextColumn();
             ImGui.SetNextItemWidth(-1);
-            using var combo = ImRaii.Combo("##tryOnCorrectItemSettings_newWindow", "Select Window to Add...",
+            using var combo = ImRaii.Combo("##tryOnCorrectItemSettings_newWindow", TwLoc.T("Select Window to Add..."),
                 ImGuiComboFlags.None);
             if (combo) {
                 foreach (var window in newWindows) {

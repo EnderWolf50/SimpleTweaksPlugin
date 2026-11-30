@@ -27,12 +27,12 @@ public unsafe class SpecialCharacterInput : Tweak {
         // Create Sets
         sets.Clear();
         setSizes.Clear();
-        if (Config.ShowHistory) sets.Add($"{(char)SeIconChar.Clock}{(Config.ShowTitles ? " History" : "")}", new Lazy<IEnumerable<string>>(() => Config.History));
-        sets.Add($"{(char)SeIconChar.BotanistSprout}{(Config.ShowTitles ? " Custom" : "")}", new Lazy<IEnumerable<string>>(() => Config.Custom));
+        if (Config.ShowHistory) sets.Add($"{(char)SeIconChar.Clock}{(Config.ShowTitles ? TwLoc.T(" History") : "")}", new Lazy<IEnumerable<string>>(() => Config.History));
+        sets.Add($"{(char)SeIconChar.BotanistSprout}{(Config.ShowTitles ? TwLoc.T(" Custom") : "")}", new Lazy<IEnumerable<string>>(() => Config.Custom));
         sets.Add($"{(char)SeIconChar.BoxedStar}{(Config.ShowTitles ? " FFXIV" : "")}", new Lazy<IEnumerable<string>>(() => Enum.GetValues<SeIconChar>()
                 .Select(i => i.ToIconString())
                 .Concat(additionalSeIconChar.Select(s => $"{(char)s}")).OrderBy(s => s).Distinct()));
-        sets.Add($"♡{(Config.ShowTitles ? " Other" : "")}", new Lazy<IEnumerable<string>>(() => "←→↑↓《》■※☀★★☆♥♡☀☁☂℃℉°♀♂♠♣♦♣♧®©™€$£♯♭♪✓√◎◆◇♦■□〇●△▽▼▲‹›≤≥<«»".ToCharArray().Select(c => c.ToString())));
+        sets.Add($"♡{(Config.ShowTitles ? TwLoc.T(" Other") : "")}", new Lazy<IEnumerable<string>>(() => "←→↑↓《》■※☀★★☆♥♡☀☁☂℃℉°♀♂♠♣♦♣♧®©™€$£♯♭♪✓√◎◆◇♦■□〇●△▽▼▲‹›≤≥<«»".ToCharArray().Select(c => c.ToString())));
     }
 
     public class TweakConfigs : TweakConfig {
@@ -51,29 +51,29 @@ public unsafe class SpecialCharacterInput : Tweak {
     private readonly Dictionary<string, float> setSizes = new();
 
     protected void DrawConfig(ref bool hasChanged) {
-        if (HotkeyHelper.DrawHotkeyConfigEditor("Toggle Character Selector", Config.ToggleHotkey, out var newKeys)) {
+        if (HotkeyHelper.DrawHotkeyConfigEditor(TwLoc.T("Toggle Character Selector"), Config.ToggleHotkey, out var newKeys)) {
             Config.ToggleHotkey = newKeys;
             hasChanged = true;
         }
         
-        hasChanged |= ImGui.Checkbox("Show Full Tab Titles", ref Config.ShowTitles);
-        hasChanged |= ImGui.Checkbox("Show All Tab", ref Config.ShowAllTab);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Show Full Tab Titles"), ref Config.ShowTitles);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Show All Tab"), ref Config.ShowAllTab);
 
-        hasChanged |= ImGui.Checkbox("Show History", ref Config.ShowHistory);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Show History"), ref Config.ShowHistory);
 
         using (ImRaii.Disabled(!Config.ShowHistory)) {
             ImGui.SameLine();
-            if (ImGui.SmallButton("Clear History")) {
+            if (ImGui.SmallButton(TwLoc.T("Clear History"))) {
                 Config.History.Clear();
             }
 
             using (ImRaii.PushIndent()) {
                 ImGui.SetNextItemWidth(130 * ImGuiHelpers.GlobalScale);
-                hasChanged |= ImGui.InputInt("Max History", ref Config.MaxHistory);
+                hasChanged |= ImGui.InputInt(TwLoc.T("Max History"), ref Config.MaxHistory);
             }
         }
 
-        if (ImGui.CollapsingHeader($"Custom Entries ({Config.Custom.Count})###customEntriesHeader")) {
+        if (ImGui.CollapsingHeader(TwLoc.F("Custom Entries ({0})###customEntriesHeader", Config.Custom.Count))) {
             var delete = -1;
             using (ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, new Vector2(1, ImGui.GetStyle().ItemSpacing.Y))) {
                 int i;
@@ -245,7 +245,7 @@ public unsafe class SpecialCharacterInput : Tweak {
         if (!tabBar) return;
 
         if (Config.ShowAllTab) {
-            using var allTab = ImRaii.TabItem($"All##tab");
+            using var allTab = ImRaii.TabItem(TwLoc.T("All##tab"));
             if (allTab) {
                 using var child = ImRaii.Child("all_scroll", ImGui.GetContentRegionAvail());
                 if (child) {

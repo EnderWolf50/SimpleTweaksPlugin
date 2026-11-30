@@ -44,7 +44,7 @@ public unsafe class NoSellList : Tweak {
             var changed = false;
             if (ImGui.BeginChild("noSellItemListView", new Vector2(-1, 200))) {
                 if (ImGui.BeginTable("lockedItemsTable", 2)) {
-                    ImGui.TableSetupColumn("Item Name", ImGuiTableColumnFlags.WidthStretch);
+                    ImGui.TableSetupColumn(TwLoc.T("Item Name"), ImGuiTableColumnFlags.WidthStretch);
                     ImGui.TableSetupColumn("###deleteItem", ImGuiTableColumnFlags.WidthFixed, 100);
 
                     ImGui.TableHeadersRow();
@@ -56,7 +56,7 @@ public unsafe class NoSellList : Tweak {
                     ImGui.TableNextColumn();
 
                     if (ImGui.GetIO().KeyShift) {
-                        if (ImGui.Button("Import Clipboard")) {
+                        if (ImGui.Button(TwLoc.T("Import Clipboard"))) {
                             var lines = ImGui.GetClipboardText().Split('\n').Select(l => l.Trim()).ToArray();
                             var teamcraftRegex = new Regex(@"^(\d+)x (.*)$");
                             foreach (var l in lines) {
@@ -76,10 +76,10 @@ public unsafe class NoSellList : Tweak {
                         }
 
                         if (ImGui.IsItemHovered()) {
-                            ImGui.SetTooltip("Loads list of items from clipboard. One item per line, supports Teamcraft item list format.");
+                            ImGui.SetTooltip(TwLoc.T("Loads list of items from clipboard. One item per line, supports Teamcraft item list format."));
                         }
                     } else {
-                        if (ImGui.Button("Add Item") && !string.IsNullOrWhiteSpace(inputNewItemName)) {
+                        if (ImGui.Button(TwLoc.T("Add Item")) && !string.IsNullOrWhiteSpace(inputNewItemName)) {
                             addItemError = string.Empty;
                             var idValid = uint.TryParse(inputNewItemName, out var id);
 
@@ -89,14 +89,14 @@ public unsafe class NoSellList : Tweak {
                             }).ToArray();
 
                             switch (items.Length) {
-                                case 0: addItemError = "No item found"; break;
+                                case 0: addItemError = TwLoc.T("No item found"); break;
                                 case > 1:
-                                    addItemError = "Multiple matches found. Please select one.";
+                                    addItemError = TwLoc.T("Multiple matches found. Please select one.");
                                     matchedItems = items;
                                     break;
                                 default: {
                                     if (!itemList.Add(items[0].RowId)) {
-                                        addItemError = "Item already in list";
+                                        addItemError = TwLoc.T("Item already in list");
                                     } else {
                                         inputNewItemName = string.Empty;
                                     }
@@ -115,7 +115,7 @@ public unsafe class NoSellList : Tweak {
                         ImGui.Text($"[{item.RowId}] {item.Name.ExtractText()}");
                         ImGui.TableNextColumn();
                         ImGui.SetNextItemWidth(-1);
-                        if (ImGui.Button($"Add##addItem{item}")) {
+                        if (ImGui.Button(TwLoc.T($"Add##addItem{item}"))) {
                             clickedMatch = true;
                             itemList.Add(item.RowId);
                             changed = true;
@@ -134,7 +134,7 @@ public unsafe class NoSellList : Tweak {
                         ImGui.Text($"[{itemInfo.Value.RowId}] {itemInfo.Value.Name.ExtractText()}");
                         ImGui.TableNextColumn();
                         ImGui.SetNextItemWidth(-1);
-                        if (ImGui.Button($"Remove##removeItem{item}")) removeId = item;
+                        if (ImGui.Button(TwLoc.T($"Remove##removeItem{item}"))) removeId = item;
                     }
 
                     if (itemList.Contains(removeId)) {
@@ -151,9 +151,9 @@ public unsafe class NoSellList : Tweak {
             return changed;
         }
 
-        ImGui.Text("Locked Items:");
+        ImGui.Text(TwLoc.T("Locked Items:"));
         if (ImGui.BeginTabBar("noSellListTabs")) {
-            if (ImGui.BeginTabItem("Default List")) {
+            if (ImGui.BeginTabItem(TwLoc.T("Default List"))) {
                 hasChanged |= ShowList(Config.NoSellList);
                 ImGui.EndTabItem();
             }
@@ -176,7 +176,7 @@ public unsafe class NoSellList : Tweak {
                     ImGui.SameLine();
                     ImGui.InputText($"###name_{cl.Id}", ref cl.Name, 32);
                     ImGui.SameLine();
-                    if (ImGui.Button($"Delete List##{cl.Id}") && ImGui.GetIO().KeyShift) {
+                    if (ImGui.Button(TwLoc.T($"Delete List##{cl.Id}")) && ImGui.GetIO().KeyShift) {
                         Config.CustomLists.Remove(cl);
                         ImGui.EndTabItem();
                         ImGui.PopID();
@@ -185,7 +185,7 @@ public unsafe class NoSellList : Tweak {
                     }
 
                     if (ImGui.IsItemHovered() && !ImGui.GetIO().KeyShift) {
-                        ImGui.SetTooltip("Hold SHIFT to confirm delete.");
+                        ImGui.SetTooltip(TwLoc.T("Hold SHIFT to confirm delete."));
                     }
 
                     hasChanged |= ShowList(cl.NoSellList);
@@ -214,7 +214,7 @@ public unsafe class NoSellList : Tweak {
                         var item = Service.Data.Excel.GetSheet<Item>().GetRowOrDefault(slot->ItemId);
                         if (item == null) return false;
                         if (!string.IsNullOrEmpty(item.Value.Name.ExtractText())) {
-                            Service.Toasts.ShowError($"{item.Value.Name.ExtractText()} is locked by {Name} in {Plugin.Name}.");
+                            Service.Toasts.ShowError(TwLoc.F("{0} is locked by {1} in {2}.", item.Value.Name.ExtractText(), Name, Plugin.Name));
                             return false;
                         }
                     }
@@ -224,7 +224,7 @@ public unsafe class NoSellList : Tweak {
                         var item = Service.Data.Excel.GetSheet<Item>().GetRowOrDefault(slot->ItemId);
                         if (item == null) return false;
                         if (!string.IsNullOrEmpty(item.Value.Name.ExtractText())) {
-                            Service.Toasts.ShowError(new SeString(new TextPayload(item.Value.Name.ExtractText()), new TextPayload(" is locked by "), new TextPayload(customListMatch.Name), new NewLinePayload(), new TextPayload(Name), new TextPayload(" in "), new TextPayload(Plugin.Name), new TextPayload(".")));
+                            Service.Toasts.ShowError(new SeString(new TextPayload(item.Value.Name.ExtractText()), new TextPayload(TwLoc.T(" is locked by ")), new TextPayload(customListMatch.Name), new NewLinePayload(), new TextPayload(Name), new TextPayload(TwLoc.T(" in ")), new TextPayload(Plugin.Name), new TextPayload(".")));
                             return false;
                         }
                     }

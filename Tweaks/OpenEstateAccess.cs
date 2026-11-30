@@ -77,7 +77,7 @@ public unsafe class OpenEstateAccess : CommandTweak {
                 var housingManager = HousingManager.Instance();
                 if (housingManager == null || housingManager->IsInside() == false) {
                     if (ShowCommandErrors) {
-                        Service.Chat.PrintError("You are not inside your own estate.", Name);
+                        Service.Chat.PrintError(TwLoc.T("You are not inside your own estate."), Name);
                         Service.Chat.PrintError(CommandUsage, Name);
                     }
                     
@@ -95,7 +95,7 @@ public unsafe class OpenEstateAccess : CommandTweak {
                     agent->SelectedEstateType = SelectedEstateType.ApartmentRoom;
                 } else {
                     if (ShowCommandErrors) {
-                        Service.Chat.PrintError("You are not inside your own estate.", Name);
+                        Service.Chat.PrintError(TwLoc.T("You are not inside your own estate."), Name);
                         Service.Chat.PrintError(CommandUsage, Name);
                     }
                     
@@ -122,7 +122,7 @@ public unsafe class OpenEstateAccess : CommandTweak {
                 break;
             default:
                 if (ShowCommandErrors) {
-                    Service.Chat.PrintError("Unrecognised Estate Type", Name);
+                    Service.Chat.PrintError(TwLoc.T("Unrecognised Estate Type"), Name);
                     Service.Chat.PrintError(CommandUsage, Name);
                 }
                 

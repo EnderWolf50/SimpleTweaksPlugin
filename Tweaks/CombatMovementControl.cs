@@ -35,10 +35,10 @@ public unsafe class CombatMovementControl : Tweak {
             }
         }
 
-        ShowOption("Out of Combat", ref Config.OutOfCombat);
-        ShowOption("In Combat", ref Config.InCombat);
-        ShowOption("Weapon Drawn", ref Config.WeaponDrawn);
-        ShowOption("Weapon Sheathed", ref Config.WeaponSheathed);
+        ShowOption(TwLoc.T("Out of Combat"), ref Config.OutOfCombat);
+        ShowOption(TwLoc.T("In Combat"), ref Config.InCombat);
+        ShowOption(TwLoc.T("Weapon Drawn"), ref Config.WeaponDrawn);
+        ShowOption(TwLoc.T("Weapon Sheathed"), ref Config.WeaponSheathed);
     }
 
     protected override void Enable() {

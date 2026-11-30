@@ -117,7 +117,7 @@ public unsafe class AccurateVentureTimes : UiAdjustments.SubTweak {
                                     if (tSpan.Hours > 0) timeString.Add($"{tSpan.Hours}h");
                                     if (tSpan.Minutes > 0) timeString.Add($"{tSpan.Minutes}m");
                                     timeString.Add($"{tSpan.Seconds}s");
-                                    ventureText->SetText($"Complete in {string.Join(' ', timeString)}");
+                                    ventureText->SetText(TwLoc.F("Complete in {0}", string.Join(' ', timeString)));
                                     break;
                             }
                         }

@@ -11,21 +11,21 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakReleaseVersion("1.9.0.0")]
 public unsafe class LeaveDutyCommand : CommandTweak {
     protected override string Command => "/leaveduty";
-    protected override string HelpMessage => "Leave the current duty";
+    protected override string HelpMessage => TwLoc.T("Leave the current duty");
 
     protected override void OnCommand(string args) {
         if (Service.Condition.Cutscene()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You cannot leave during a cutscene.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You cannot leave during a cutscene."));
             return;
         }
 
         if (!Service.Condition.Duty()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You are not in a duty.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You are not in a duty."));
             return;
         }
 
         if (!EventFramework.CanLeaveCurrentContent()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You cannot leave your current duty.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You cannot leave your current duty."));
             return;
         }
 

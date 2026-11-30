@@ -18,7 +18,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 public unsafe class HouseLightCommand : CommandTweak {
     public override bool Experimental => true;
     protected override string Command => "lights";
-    protected override string HelpMessage => $"Adjust the lighting of the house or apartment you are currently in. /{CustomOrDefaultCommand} (0-5) [ssao-on | ssao-off] [save]";
+    protected override string HelpMessage => TwLoc.F("Adjust the lighting of the house or apartment you are currently in. /{0} (0-5) [ssao-on | ssao-off] [save]", CustomOrDefaultCommand);
     protected override bool ShowInHelp => true;
 
     private readonly string[] permanentMarkers = ["save"];
@@ -27,12 +27,12 @@ public unsafe class HouseLightCommand : CommandTweak {
         var housingManager = HousingManager.Instance();
 
         if (!housingManager->IsInside()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You must be inside a house or apartment to use that command.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You must be inside a house or apartment to use that command."));
             return;
         }
         
         if (!housingManager->HasHousePermissions()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You don't have permission to adjust the lights in this house/apartment.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You don't have permission to adjust the lights in this house/apartment."));
             return;
         }
         
@@ -75,11 +75,11 @@ public unsafe class HouseLightCommand : CommandTweak {
         } else {
             Service.Chat.Print(
                 new SeString(
-                    new TextPayload("Lighting has been changed on your client. Use "),
+                    new TextPayload(TwLoc.T("Lighting has been changed on your client. Use ")),
                     new UIForegroundPayload(500),
                     new TextPayload($"/{Command} {brightness}  {(ssaoEnable ? "ssao-on" : "ssao-off")} save"),
                     new UIForegroundPayload(0),
-                    new TextPayload(" to make it permanent.")
+                    new TextPayload(TwLoc.T(" to make it permanent."))
                     )
                 );
         }

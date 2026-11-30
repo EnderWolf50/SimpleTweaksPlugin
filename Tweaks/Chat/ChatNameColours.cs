@@ -211,7 +211,7 @@ public class ChatNameColours : ChatTweaks.SubTweak {
 
                     ImGui.SameLine();
                     if (fc.Glow == null) {
-                        if (ImGui.SmallButton($"add glow##addGlow_{fc.PlayerName}@{fc.WorldName}")) {
+                        if (ImGui.SmallButton(TwLoc.T($"add glow##addGlow_{fc.PlayerName}@{fc.WorldName}"))) {
                             fc.Glow = Vector3.One;
                         }
                     } else {
@@ -221,7 +221,7 @@ public class ChatNameColours : ChatTweaks.SubTweak {
                         }
 
                         ImGui.SameLine();
-                        if (ImGui.SmallButton($"remove glow##removeGlow_{fc.PlayerName}@{fc.WorldName}")) {
+                        if (ImGui.SmallButton(TwLoc.T($"remove glow##removeGlow_{fc.PlayerName}@{fc.WorldName}"))) {
                             fc.Glow = null;
                         }
                     }
@@ -307,7 +307,7 @@ public class ChatNameColours : ChatTweaks.SubTweak {
                 if (target is IPlayerCharacter pc && !Config.ForcedColours.Any(f => f.PlayerName == pc.Name.TextValue && f.WorldName == pc.HomeWorld.Value.Name.ExtractText())) {
                     ImGui.TableNextColumn();
                     ImGui.TableNextColumn();
-                    if (ImGui.Button($"Add {pc.Name.TextValue}")) {
+                    if (ImGui.Button(TwLoc.F("Add {0}", pc.Name.TextValue))) {
                         var colourKey = GetColourKey(pc.Name.TextValue, pc.HomeWorld.Value.Name.ExtractText(), true) ?? 0;
                         Config.ForcedColours.Add(new ForcedColour() {
                             PlayerName = pc.Name.TextValue, WorldName = pc.HomeWorld.Value.Name.ExtractText(), ColourKey = colourKey, Color = Config.LegacyColours || ImGui.GetIO().KeyShift ? LegacyToNew(colourKey) : GetColor(pc.Name.TextValue, pc.HomeWorld.Value.Name.ExtractText(), true) ?? Vector3.One,
@@ -320,11 +320,11 @@ public class ChatNameColours : ChatTweaks.SubTweak {
             ImGui.EndTable();
         }
 
-        if (ImGui.CollapsingHeader("Chat Channel Config")) {
+        if (ImGui.CollapsingHeader(TwLoc.T("Chat Channel Config"))) {
             if (ImGui.BeginTable("chatChannelConfig", 3)) {
-                ImGui.TableSetupColumn("Channel");
-                ImGui.TableSetupColumn("Colour Sender Name");
-                ImGui.TableSetupColumn("Colour Names in Message");
+                ImGui.TableSetupColumn(TwLoc.T("Channel"));
+                ImGui.TableSetupColumn(TwLoc.T("Colour Sender Name"));
+                ImGui.TableSetupColumn(TwLoc.T("Colour Names in Message"));
                 ImGui.TableHeadersRow();
 
                 foreach (var channel in Config.ChannelConfigs.Keys) {
@@ -338,7 +338,7 @@ public class ChatNameColours : ChatTweaks.SubTweak {
                 ImGui.TableNextRow();
                 ImGui.TableNextColumn();
                 ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X);
-                if (ImGui.BeginCombo("##selectChannel", "Add Channel...")) {
+                if (ImGui.BeginCombo("##selectChannel", TwLoc.T("Add Channel..."))) {
                     var eValues = Enum.GetValues<XivChatType>();
 
                     foreach (var v in eValues) {
@@ -363,7 +363,7 @@ public class ChatNameColours : ChatTweaks.SubTweak {
         ImGui.TableNextRow();
         ImGui.TableNextColumn();
         if (type == None) {
-            ImGui.TextDisabled("All Other Channels");
+            ImGui.TextDisabled(TwLoc.T("All Other Channels"));
         } else {
             if (ImGuiComponents.IconButton($"##{type}_delete", FontAwesomeIcon.Trash)) {
                 config = null;

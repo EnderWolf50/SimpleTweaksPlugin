@@ -77,7 +77,7 @@ public unsafe class EchoPartyFinder : ChatTweaks.SubTweak {
     private void PrintListing() {
         if (partyDescription is not null && partyLeader is not null)
             Service.Chat.Print(new SeStringBuilder()
-                .AddUiForeground("[Listing Info] ", 62)
+                .AddUiForeground(TwLoc.T("[Listing Info] "), 62)
                 .AddUiForeground($"[{partyLeader}] ", 45)
                 .AddText(partyDescription)
                 .Build());

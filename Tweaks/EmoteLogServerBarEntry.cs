@@ -41,6 +41,6 @@ public class EmoteLogServerBarEntry : Tweak {
 
     private void SetDtrEntryText() {
         var text = Service.GameConfig.UiConfig.GetBool("EmoteTextType") ? "" : "";
-        emoteLogBarEntry.Text = $"Emotes: {text}";
+        emoteLogBarEntry.Text = TwLoc.F("Emotes: {0}", text);
     }
 }

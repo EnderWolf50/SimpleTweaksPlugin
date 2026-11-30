@@ -47,7 +47,7 @@ public class CollectableRewards : TooltipTweaks.SubTweak {
     private const ushort Green = 504;
     private const ushort Orange = 500;
     private const ushort Purple = 522;
-    private const string HeaderText = "Collectable Delivery Rewards";
+    private static string HeaderText => TwLoc.T("Collectable Delivery Rewards");
 
     private class CollectableCachedDetails {
         public sbyte? JobTableIndex;
@@ -155,9 +155,9 @@ public class CollectableRewards : TooltipTweaks.SubTweak {
         }
 
         var (scripType, scripUiColour) = itemDetails.ScripRewardType switch {
-            2 or 4 => ("Purple", Purple),
-            6 or 7 => ("Orange", Orange),
-            _ => ("Unknown", (ushort)1),
+            2 or 4 => (TwLoc.T("Purple"), Purple),
+            6 or 7 => (TwLoc.T("Orange"), Orange),
+            _ => (TwLoc.T("Unknown"), (ushort)1),
         };
         if (!Config.ColourScripValues) {
             scripUiColour = 1;
@@ -179,12 +179,12 @@ public class CollectableRewards : TooltipTweaks.SubTweak {
             // Temporary container, means it could be from a link, crafting log, or collectable appraiser.
             // We show all the values for all reward levels.
 
-            description.AddUiForeground($"      Level: ", Green)
+            description.AddUiForeground(TwLoc.T("      Level: "), Green)
                 .AddText($"{itemDetails.LevelMin} - {itemDetails.LevelMax} ")
                 .AddUiForeground($"{itemDetails.JobName}\n", Green);
 
             if (!Config.ColourScripValues) {
-                description.AddUiForeground("      Scrip Colour: ", Green)
+                description.AddUiForeground(TwLoc.T("      Scrip Colour: "), Green)
                     .AddUiForeground($"{scripType}\n", scripUiColour);
             }
 
@@ -196,7 +196,7 @@ public class CollectableRewards : TooltipTweaks.SubTweak {
             // We show only the relevant reward.
 
             if (Item.SpiritbondOrCollectability < itemDetails.Rewards[0].QualityRequired) {
-                description.AddUiForeground($"      Minimum quality of {itemDetails.Rewards[0].QualityRequired} has not been reached.", 16);
+                description.AddUiForeground(TwLoc.F("      Minimum quality of {0} has not been reached.", itemDetails.Rewards[0].QualityRequired), 16);
             } else if (Item.SpiritbondOrCollectability < itemDetails.Rewards[1].QualityRequired) {
                 AddItemRewardToDescription(itemDetails.Rewards[0], scripType, scripUiColour, description);
             } else if (Item.SpiritbondOrCollectability < itemDetails.Rewards[2].QualityRequired) {
@@ -217,26 +217,26 @@ public class CollectableRewards : TooltipTweaks.SubTweak {
     }
 
     private void AddGenericRewardToDescription(CollectableReward reward, int? nextQuality, ushort scripUiColour, SeStringBuilder description) {
-        var maxQualityForReward = nextQuality != null ? (nextQuality - 1).ToString() : "Max";
+        var maxQualityForReward = nextQuality != null ? (nextQuality - 1).ToString() : TwLoc.T("Max");
 
-        description.AddUiForeground("      Quality: ", Green)
+        description.AddUiForeground(TwLoc.T("      Quality: "), Green)
             .AddText($"{reward.QualityRequired} - {maxQualityForReward}")
-            .AddUiForeground("      Exp: ", Green)
+            .AddUiForeground(TwLoc.T("      Exp: "), Green)
             .AddText($"{reward.Experience:N0}")
-            .AddUiForeground("      Scrips: ", Green)
+            .AddUiForeground(TwLoc.T("      Scrips: "), Green)
             .AddUiForeground($"{reward.ScriptRewardCount}\n", scripUiColour);
     }
 
     private void AddItemRewardToDescription(CollectableReward reward, string scripType, ushort scripUiColour, SeStringBuilder description) {
-        description.AddUiForeground("      Exp: ", Green)
+        description.AddUiForeground(TwLoc.T("      Exp: "), Green)
             .AddText($"{reward.Experience:N0}\n");
 
         if (!Config.ColourScripValues) {
-            description.AddUiForeground("      Scrip Colour: ", Green)
+            description.AddUiForeground(TwLoc.T("      Scrip Colour: "), Green)
                 .AddUiForeground($"{scripType}\n", scripUiColour);
         }
 
-        description.AddUiForeground("      Scrips: ", Green)
+        description.AddUiForeground(TwLoc.T("      Scrips: "), Green)
             .AddUiForeground($"{reward.ScriptRewardCount}\n", scripUiColour);
     }
 }

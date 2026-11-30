@@ -26,7 +26,7 @@ public unsafe class KeepOpen : Tweak {
     public Configs Config { get; private set; }
 
     protected void DrawConfig(ref bool hasChanged) {
-        ImGui.TextWrapped("Windows to keep open when accessing retainers, shops or market board:");
+        ImGui.TextWrapped(TwLoc.T("Windows to keep open when accessing retainers, shops or market board:"));
         foreach (var (internalName, displayName) in windows) {
             var enabled = Config.EnabledWindows.Contains(internalName);
 
@@ -48,13 +48,13 @@ public unsafe class KeepOpen : Tweak {
     };
 
     private readonly Dictionary<string, WindowInfo> windows = new() {
-        ["ItemFinder"] = "Item Search List",
-        ["RecipeNote"] = "Crafting Log",
-        ["RecipeTree"] = "Recipe Tree",
-        ["ContentsInfoDetail"] = "Timer Details",
-        ["ContentsInfo"] = "Timers",
-        ["RecipeMaterialList"] = "Raw Material List",
-        ["Character"] = new("Character Window", true),
+        ["ItemFinder"] = TwLoc.T("Item Search List"),
+        ["RecipeNote"] = TwLoc.T("Crafting Log"),
+        ["RecipeTree"] = TwLoc.T("Recipe Tree"),
+        ["ContentsInfoDetail"] = TwLoc.T("Timer Details"),
+        ["ContentsInfo"] = TwLoc.T("Timers"),
+        ["RecipeMaterialList"] = TwLoc.T("Raw Material List"),
+        ["Character"] = new(TwLoc.T("Character Window"), true),
     };
 
     private void* HideDetour(AtkUnitBase* atkUnitBase, byte a2, byte a3, int a4) {

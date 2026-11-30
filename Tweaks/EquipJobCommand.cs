@@ -17,7 +17,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakAutoConfig]
 public unsafe class EquipJobCommand : CommandTweak {
     protected override string Command => "equipjob";
-    protected override string HelpMessage => "Switches to the highest item-level gearset for a job.";
+    protected override string HelpMessage => TwLoc.T("Switches to the highest item-level gearset for a job.");
 
     private class Config : TweakConfig {
         public bool AllowPriority;
@@ -45,9 +45,9 @@ public unsafe class EquipJobCommand : CommandTweak {
         if (string.IsNullOrWhiteSpace(arguments)) {
             if (!ShowCommandErrors) return;
             if (TweakConfig.AllowPriority)
-                Service.Chat.PrintError($"/{Command} (priority list of job abbreviations...)");
+                Service.Chat.PrintError(TwLoc.F("/{0} (priority list of job abbreviations...)", Command));
             else
-                Service.Chat.PrintError($"/{Command} (job abbreviation / name)");
+                Service.Chat.PrintError(TwLoc.F("/{0} (job abbreviation / name)", Command));
             return;
         }
 
@@ -60,10 +60,10 @@ public unsafe class EquipJobCommand : CommandTweak {
                     case SwitchClassJobResult.FailedToFindGearset:
                         continue;
                     case SwitchClassJobResult.FailedToFindClassJob:
-                        if (ShowCommandErrors) Service.Chat.PrintError($"Bad job/class abbreviation: \"{option}\"");
+                        if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.F("Bad job/class abbreviation: \"{0}\"", option));
                         continue;
                     case SwitchClassJobResult.InternalError:
-                        if (ShowCommandErrors) Service.Chat.PrintError("An error occurred.");
+                        if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("An error occurred."));
                         return;
                     default:
                         throw new ArgumentOutOfRangeException();
@@ -74,13 +74,13 @@ public unsafe class EquipJobCommand : CommandTweak {
                 case SwitchClassJobResult.Success:
                     break;
                 case SwitchClassJobResult.FailedToFindGearset:
-                    if (ShowCommandErrors) Service.Chat.PrintError("No suitable gearset found");
+                    if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("No suitable gearset found"));
                     break;
                 case SwitchClassJobResult.FailedToFindClassJob:
-                    if (ShowCommandErrors) Service.Chat.PrintError($"Unable to find job {arguments}");
+                    if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.F("Unable to find job {0}", arguments));
                     break;
                 case SwitchClassJobResult.InternalError:
-                    if (ShowCommandErrors) Service.Chat.PrintError("An error occurred.");
+                    if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("An error occurred."));
                     break;
                 default:
                     throw new ArgumentOutOfRangeException();
@@ -119,7 +119,7 @@ public unsafe class EquipJobCommand : CommandTweak {
         }).Where(x => x.ClassJob == classJobId).OrderByDescending(x => x.ILvl).FirstOrDefault();
         if (bestGearset.ClassJob == 0) return SwitchClassJobResult.FailedToFindGearset;
         raptureGearsetModule->EquipGearset(bestGearset.Id);
-        Service.Chat.Print($"Equipping gearset #{bestGearset.Id + 1}");
+        Service.Chat.Print(TwLoc.F("Equipping gearset #{0}", bestGearset.Id + 1));
         return SwitchClassJobResult.Success;
     }
 }

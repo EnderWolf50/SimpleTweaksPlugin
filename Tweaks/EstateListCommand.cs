@@ -13,11 +13,11 @@ namespace SimpleTweaksPlugin.Tweaks;
 [Changelog("1.8.7.2", "Fixed tweak not working in 6.4")]
 public unsafe class EstateListCommand : CommandTweak {
     protected override string Command => "estatelist";
-    protected override string HelpMessage => "Opens the estate list for one of your friends.";
+    protected override string HelpMessage => TwLoc.T("Opens the estate list for one of your friends.");
 
     protected override void OnCommand(string arguments) {
         if (string.IsNullOrWhiteSpace(arguments)) {
-            if (ShowCommandErrors) Service.Chat.PrintError($"/{Command} <name>");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.F("/{0} <name>", Command));
             return;
         }
 
@@ -51,6 +51,6 @@ public unsafe class EstateListCommand : CommandTweak {
             }
         }
 
-        if (ShowCommandErrors) Service.Chat.PrintError($"No friend with name \"{arguments}\" on your current world.");
+        if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.F("No friend with name \"{0}\" on your current world.", arguments));
     }
 }

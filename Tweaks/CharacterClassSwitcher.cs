@@ -144,7 +144,7 @@ public unsafe class CharacterClassSwitcher : Tweak {
                     SimpleLog.Log($"Send Command: /gearset change {gearsetId.Value + 1}");
                     ChatHelper.SendMessage($"/gearset change {gearsetId.Value + 1}");
                 } else {
-                    Service.Chat.PrintError($"No saved gearset for {classJob.Name.ExtractText()}");
+                    Service.Chat.PrintError(TwLoc.F("No saved gearset for {0}", classJob.Name.ExtractText()));
                 }
             }
         } catch (Exception ex) {

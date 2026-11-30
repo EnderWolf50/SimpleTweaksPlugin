@@ -331,11 +331,11 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
 
     private void DrawDirectionComboBox()
     {
-        ImGui.TextUnformatted("Select which direction relative to Currency Display to show new items");
+        ImGui.TextUnformatted(TwLoc.T("Select which direction relative to Currency Display to show new items"));
         
         var regionSize = ImGui.GetContentRegionAvail();
         ImGui.SetNextItemWidth(regionSize.X * 2.0f / 3.0f);
-        if (ImGui.BeginCombo("Direction", TweakConfig.DisplayDirection.ToString())) {
+        if (ImGui.BeginCombo(TwLoc.T("Direction"), TweakConfig.DisplayDirection.ToString())) {
             foreach (var direction in Enum.GetValues<Direction>()) {
                 if (ImGui.Selectable(direction.ToString(), TweakConfig.DisplayDirection == direction)) {
                     TweakConfig.DisplayDirection = direction;
@@ -358,28 +358,28 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
 
     private void DrawGridConfig() {
 
-        if (ImGui.Checkbox("Disable Interaction", ref TweakConfig.DisableEvents)) {
+        if (ImGui.Checkbox(TwLoc.T("Disable Interaction"), ref TweakConfig.DisableEvents)) {
             SaveConfig(TweakConfig);
             FreeAllNodes();
         }
         ImGui.SameLine();
-        ImGuiComponents.HelpMarker("Disables tooltips for currency icons. \n - Should also help if you have issues with the UI moving unexpectedly.");
+        ImGuiComponents.HelpMarker(TwLoc.T("Disables tooltips for currency icons. \n - Should also help if you have issues with the UI moving unexpectedly."));
 
-        ImGui.Checkbox("Use Grid Layout", ref TweakConfig.Grid);
+        ImGui.Checkbox(TwLoc.T("Use Grid Layout"), ref TweakConfig.Grid);
 
         if (TweakConfig.Grid) {
             ImGui.Indent();
             var regionSize = ImGui.GetContentRegionAvail();
             
             ImGui.SetNextItemWidth(regionSize.X * 2.0f / 3.0f);
-            if (ImGui.InputInt("Currencies Per Line", ref TweakConfig.GridSize)) {
+            if (ImGui.InputInt(TwLoc.T("Currencies Per Line"), ref TweakConfig.GridSize)) {
                 if (TweakConfig.GridSize < 2) TweakConfig.GridSize = 2;
                 SaveConfig(TweakConfig);
             }
             if (TweakConfig.GridSize < 2) TweakConfig.GridSize = 2;
             
             ImGui.SetNextItemWidth(regionSize.X * 2.0f / 3.0f);
-            if (ImGui.BeginCombo("Grid Growth Direction", TweakConfig.GridGrowth.ToString()))
+            if (ImGui.BeginCombo(TwLoc.T("Grid Growth Direction"), TweakConfig.GridGrowth.ToString()))
             {
                 foreach (var direction in Enum.GetValues<Direction>())
                 {
@@ -396,7 +396,7 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
                 ImGui.EndCombo();
             }
 
-            ImGui.Text("Grid Spacing: ");
+            ImGui.Text(TwLoc.T("Grid Spacing: "));
             ImGui.Indent();
 
             for (var spacingIndex = 0; spacingIndex < TweakConfig.GridSpacing.Length; spacingIndex++) {
@@ -408,10 +408,10 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
                     spacingIndex--;
                     continue;
                 }
-                if (ImGui.IsItemHovered()) ImGui.SetTooltip("Remove Column");
+                if (ImGui.IsItemHovered()) ImGui.SetTooltip(TwLoc.T("Remove Column"));
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X * 2.0f / 3.0f);
-                if (ImGui.DragFloat($"Column#{spacingIndex + 1}", ref TweakConfig.GridSpacing[spacingIndex], 0.5f)) {
+                if (ImGui.DragFloat(TwLoc.F("Column#{0}", spacingIndex + 1), ref TweakConfig.GridSpacing[spacingIndex], 0.5f)) {
                     SaveConfig(TweakConfig);
                 }
             }
@@ -419,7 +419,7 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
             if (ImGuiExt.IconButton("addGridSpacing", FontAwesomeIcon.Plus)) {
                 Array.Resize(ref TweakConfig.GridSpacing, TweakConfig.GridSpacing.Length + 1);
             }
-            if (ImGui.IsItemHovered()) ImGui.SetTooltip("Add Column");
+            if (ImGui.IsItemHovered()) ImGui.SetTooltip(TwLoc.T("Add Column"));
             ImGui.Unindent();
             ImGui.Unindent();
         }
@@ -441,24 +441,24 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
     }
     
     private void DrawAddCurrency() {
-        ImGui.TextUnformatted("Search and select items to display");
+        ImGui.TextUnformatted(TwLoc.T("Search and select items to display"));
 
         var regionSize = ImGui.GetContentRegionAvail();
         ImGui.SetNextItemWidth(regionSize.X * 2.0f / 3.0f);
-        if (ImGui.InputTextWithHint("###ItemSearch", "Search", ref searchString, 60, ImGuiInputTextFlags.AutoSelectAll)) {
+        if (ImGui.InputTextWithHint("###ItemSearch", TwLoc.T("Search"), ref searchString, 60, ImGuiInputTextFlags.AutoSelectAll)) {
             UpdateSearch();
         }
         ImGui.SameLine();
-        if (ImGui.Checkbox("HQ Item", ref hqItemSearch)) {
+        if (ImGui.Checkbox(TwLoc.T("HQ Item"), ref hqItemSearch)) {
             if (hqItemSearch) collectibleItemSearch = false;
             UpdateSearch();
         }
-        ImGuiComponents.HelpMarker("To track HQ items such as Tinctures or Foods, enable 'HQ Item'");
+        ImGuiComponents.HelpMarker(TwLoc.T("To track HQ items such as Tinctures or Foods, enable 'HQ Item'"));
 
         if (ImGui.BeginChild("###SearchResultChild", new Vector2(regionSize.X * 2.0f / 3.0f, 100.0f * ImGuiHelpers.GlobalScale), true)) {
             if (searchedItems.Count == 0) {
                 var innerRegion = ImGui.GetContentRegionAvail();
-                const string text = "Search for Items Above";
+                var text = TwLoc.T("Search for Items Above");
                 var textSize = ImGui.CalcTextSize(text);
                 
                 ImGui.SetCursorPos(innerRegion / 2.0f - textSize / 2.0f);
@@ -494,15 +494,15 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
         ImGui.EndChild();
 
         ImGui.SameLine();
-        if (ImGui.Checkbox("Collectible Item", ref collectibleItemSearch)) {
+        if (ImGui.Checkbox(TwLoc.T("Collectible Item"), ref collectibleItemSearch)) {
             if (collectibleItemSearch) hqItemSearch = false;
             UpdateSearch();
         }
-        ImGuiComponents.HelpMarker("To track Collectible items.");
+        ImGuiComponents.HelpMarker(TwLoc.T("To track Collectible items."));
     }
     
     private void DrawCurrencies() {
-        ImGui.TextUnformatted("Items being displayed:\n");
+        ImGui.TextUnformatted(TwLoc.T("Items being displayed:\n"));
         var shownAutoGc = false;
         foreach (var index in Enumerable.Range(0, TweakConfig.Currencies.Count)) {
             var currency = TweakConfig.Currencies[index];
@@ -551,14 +551,14 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
             }
 
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip(currency.UseCustomPosition ? "Return to main layout" : "Set a custom position");
+                ImGui.SetTooltip(currency.UseCustomPosition ? TwLoc.T("Return to main layout") : TwLoc.T("Set a custom position"));
             }
             
             ImGui.SameLine();
             
             if (TweakConfig.DisplayDirection is Direction.Left or Direction.Right && TweakConfig.Grid == false) {
                 ImGui.SetNextItemWidth(120 * ImGuiHelpers.GlobalScale);
-                ImGui.DragFloat($"##spacing_{index}", ref currency.HorizontalSpacing, 0.5f, currency.HorizontalSpacing - 100, currency.HorizontalSpacing + 100, "Spacing: %.0f");
+                ImGui.DragFloat($"##spacing_{index}", ref currency.HorizontalSpacing, 0.5f, currency.HorizontalSpacing - 100, currency.HorizontalSpacing + 100, TwLoc.T("Spacing: %.0f"));
                 ImGui.SameLine();
             }
 
@@ -584,12 +584,12 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
             if (!shownAutoGc && currency.ItemId is 20 or 21 or 22) {
                 shownAutoGc = true;
                 ImGui.SameLine();
-                if (ImGui.Checkbox("Automatically Select Grand Company", ref currency.AutoAdjustGrandCompany)) {
+                if (ImGui.Checkbox(TwLoc.T("Automatically Select Grand Company"), ref currency.AutoAdjustGrandCompany)) {
                     FreeAllNodes();
                     SaveConfig(TweakConfig);
                 }
                 if (ImGui.IsItemHovered()) {
-                    ImGui.SetTooltip("If enabled, grand company seals will be automatically adjusted to show your current grand company.");
+                    ImGui.SetTooltip(TwLoc.T("If enabled, grand company seals will be automatically adjusted to show your current grand company."));
                 }
             }
             

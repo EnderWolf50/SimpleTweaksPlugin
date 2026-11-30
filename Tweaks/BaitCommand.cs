@@ -14,7 +14,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakDescription("Adds /$[CustomOrDefaultCommand] to switch fishing baits.")]
 [Changelog("1.8.7.0", "Fixed tweak not enabling when starting the game.")]
 public unsafe class BaitCommand : CommandTweak {
-    protected override string HelpMessage => "Switches fishing baits.";
+    protected override string HelpMessage => TwLoc.T("Switches fishing baits.");
     protected override string Command => "bait";
 
     private static readonly Dictionary<string, uint> Bait = Service.Data.GetExcelSheet<Item>()!
@@ -29,7 +29,7 @@ public unsafe class BaitCommand : CommandTweak {
     protected override void OnCommand(string args) {
         if (!Bait.TryGetValue(args.ToLower(), out var bait) || bait == 0) {
             SimpleLog.Debug("invalid bait");
-            Service.Chat.PrintError("Invalid Bait", Name);
+            Service.Chat.PrintError(TwLoc.T("Invalid Bait"), Name);
             return;
         }
 
@@ -43,14 +43,14 @@ public unsafe class BaitCommand : CommandTweak {
 
         if (InventoryManager.Instance()->GetInventoryItemCount(bait) <= 0) {
             SimpleLog.Debug("refusing to switch, not enough bait");
-            if (ShowCommandErrors) Service.Chat.PrintError("You have none of that bait.", Name);
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You have none of that bait."), Name);
             return;
         }
         
         var fishing = Service.Condition[ConditionFlag.Fishing];
         if (fishing) {
             SimpleLog.Debug("refusing to switch, fishing");
-            if (ShowCommandErrors) Service.Chat.PrintError("You cannot currently change bait.", Name);
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You cannot currently change bait."), Name);
             return;
         }
 

@@ -68,7 +68,7 @@ public class CommandAlias : Tweak {
         ImGui.NextColumn();
         ImGui.Text(LocString("Alt\nMode"));
         if (ImGui.IsItemHovered()) {
-            ImGui.SetTooltip("Use an alternative method to send the alias.");
+            ImGui.SetTooltip(TwLoc.T("Use an alternative method to send the alias."));
         }
         ImGui.NextColumn();
         ImGui.NextColumn();
@@ -83,7 +83,7 @@ public class CommandAlias : Tweak {
             if (aliasEntry.IsValid()) {
                 change = ImGui.Checkbox($"###aliasToggle{aliasEntry.UniqueId}", ref aliasEntry.Enabled) || change;
             } else {
-                ImGui.Text("Invalid");
+                ImGui.Text(TwLoc.T("Invalid"));
             }
 
             ImGui.NextColumn();
@@ -180,7 +180,7 @@ public class CommandAlias : Tweak {
                                     resendSafety.Restart();
                                     ChatHelper.SendMessage(newStr);
                                 } else {
-                                    Service.Chat.PrintError("[Simple Tweaks] Something went wrong... You seem to have a command loop");
+                                    Service.Chat.PrintError(TwLoc.T("[Simple Tweaks] Something went wrong... You seem to have a command loop"));
                                 }
                                 return;
                             }

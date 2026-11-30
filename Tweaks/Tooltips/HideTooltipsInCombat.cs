@@ -106,9 +106,9 @@ public unsafe class HideTooltipsInCombat : TooltipTweaks.SubTweak {
 
         var seString = text.Text.ToDalamudString();
         if (!allowEditing) {
-            TooltipManager.AddTooltip(addon, &textNode->AtkResNode, $"Setting managed by Simple Tweak:\n  - {LocalizedName}");
+            TooltipManager.AddTooltip(addon, &textNode->AtkResNode, TwLoc.F("Setting managed by Simple Tweak:\n  - {0}", LocalizedName));
             seString.Append(new UIForegroundPayload(500));
-            seString.Append(" (Managed by Simple Tweaks)");
+            seString.Append(TwLoc.T(" (Managed by Simple Tweaks)"));
             seString.Append(new UIForegroundPayload(0));
         } else {
             TooltipManager.RemoveTooltip(addon, &textNode->AtkResNode);

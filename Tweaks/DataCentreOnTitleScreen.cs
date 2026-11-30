@@ -50,7 +50,7 @@ public unsafe class DataCentreOnTitleScreen : Tweak {
             }
 
             if (selectedServiceIndex >= 0) {
-                displayText += $"\nService Account {selectedServiceIndex + 1}";
+                displayText += TwLoc.F("\nService Account {0}", selectedServiceIndex + 1);
                 text->TextFlags |= TextFlags.MultiLine;
                 text->FontSize = 15;
                 text->LineSpacing = 13;

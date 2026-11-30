@@ -35,7 +35,7 @@ public unsafe class BattleTalkAdjustments : UiAdjustments.SubTweak {
         if (!changed || (timeSincePreview.ElapsedMilliseconds <= 10000 && timeSincePreview.IsRunning)) return;
         if (!Common.GetUnitBase("_BattleTalk", out var bt) || bt->IsVisible) return;
         
-        UIModule.Instance()->ShowBattleTalk("Simple Tweaks", "This is a preview of the Battle Talk adjustments.", 10f, 1);
+        UIModule.Instance()->ShowBattleTalk("Simple Tweaks", TwLoc.T("This is a preview of the Battle Talk adjustments."), 10f, 1);
         timeSincePreview.Restart();
     }
 

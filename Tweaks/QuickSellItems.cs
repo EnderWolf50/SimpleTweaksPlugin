@@ -34,7 +34,7 @@ public unsafe class QuickSellItems : Tweak {
     [TweakConfig] public Configs Config { get; private set; }
 
     protected void DrawConfig() {
-        ImGui.Text("Modifier Keys to Auto Sell:");
+        ImGui.Text(TwLoc.T("Modifier Keys to Auto Sell:"));
         ImGui.Spacing();
         using (ImRaii.PushIndent()) {
             using (ImRaii.Group()) {
@@ -50,24 +50,24 @@ public unsafe class QuickSellItems : Tweak {
             ImGui.SameLine();
 
             using (ImRaii.Group()) {
-                var s2 = ImGui.CalcTextSize(" + RIGHT CLICK");
+                var s2 = ImGui.CalcTextSize(TwLoc.T(" + RIGHT CLICK"));
                 ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, Vector2.Zero);
                 ImGui.Dummy(new Vector2(s.Y / 2 - s2.Y / 2));
-                ImGui.Text(" + RIGHT CLICK");
+                ImGui.Text(TwLoc.T(" + RIGHT CLICK"));
                 ImGui.PopStyleVar();
 
                 if (!(Config.Shift || Config.Ctrl || Config.Alt)) {
                     ImGui.PushStyleColor(ImGuiCol.Text, 0xFF3333DD);
-                    ImGui.Text("  At least one modifier key must be enabled.");
+                    ImGui.Text(TwLoc.T("  At least one modifier key must be enabled."));
                     ImGui.PopStyleColor();
                 }
             }
         }
         
-        ImGui.Checkbox("Enable Quick Sell from retainer inventory", ref Config.RetainerSell);
-        ImGui.Checkbox("Enable Quick Sell from player inventory at retainer", ref Config.SellAtRetainer);
+        ImGui.Checkbox(TwLoc.T("Enable Quick Sell from retainer inventory"), ref Config.RetainerSell);
+        ImGui.Checkbox(TwLoc.T("Enable Quick Sell from player inventory at retainer"), ref Config.SellAtRetainer);
         ImGui.Spacing();
-        ImGui.Text("You may still receive a prompt to confirm for some items.\nThis can be disabled in the Character Configuration.");
+        ImGui.Text(TwLoc.T("You may still receive a prompt to confirm for some items.\nThis can be disabled in the Character Configuration."));
     }
 
     public InventoryType[] CanSellFrom = [InventoryType.Inventory1, InventoryType.Inventory2, InventoryType.Inventory3, InventoryType.Inventory4, InventoryType.ArmoryMainHand, InventoryType.ArmoryHead, InventoryType.ArmoryBody, InventoryType.ArmoryHands, InventoryType.ArmoryLegs, InventoryType.ArmoryFeets, InventoryType.ArmoryEar, InventoryType.ArmoryNeck, InventoryType.ArmoryWrist, InventoryType.ArmoryRings, InventoryType.ArmoryOffHand];

@@ -18,7 +18,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakDescription("Adds commands to change various settings.")]
 public unsafe class SetOptionCommand : CommandTweak {
     protected override string Command => "setoption";
-    protected override string HelpMessage => "Usage: /setoption <option> <value>";
+    protected override string HelpMessage => TwLoc.T("Usage: /setoption <option> <value>");
     protected override string[] Alias => new[] { "setopt" };
 
     protected override void Setup() {
@@ -168,7 +168,7 @@ public unsafe class SetOptionCommand : CommandTweak {
 
     protected void DrawConfig() {
         ImGui.TextDisabled("/setopt list");
-        ImGui.TextDisabled("/setopt [option] [value]");
+        ImGui.TextDisabled(TwLoc.T("/setopt [option] [value]"));
 
         if (ImGui.TreeNode(LocString("Available Options") + "##optionListTree")) {
             ImGui.Columns(3);
@@ -214,7 +214,7 @@ public unsafe class SetOptionCommand : CommandTweak {
                 sb.Append($"{o.Name} ");
             }
 
-            Service.Chat.Print($"Options:\n{sb}");
+            Service.Chat.Print(TwLoc.F("Options:\n{0}", sb));
 
             return;
         }
@@ -225,8 +225,8 @@ public unsafe class SetOptionCommand : CommandTweak {
 
         if (optionDefinition == null) {
             if (ShowCommandErrors) {
-                Service.Chat.PrintError("Unknown Option");
-                Service.Chat.PrintError("/setoption list for a list of options");
+                Service.Chat.PrintError(TwLoc.T("Unknown Option"));
+                Service.Chat.PrintError(TwLoc.T("/setoption list for a list of options"));
             }
 
             return;
@@ -264,7 +264,7 @@ public unsafe class SetOptionCommand : CommandTweak {
                     optionSection.Set(optionDefinition.ID, toggleValue);
 
                     var valueName = i.Values.Where(kvp => kvp.Value == toggleValue).Select(kvp => kvp.Key).FirstOrDefault() ?? i.ValueAlias.Where(kvp => kvp.Value == toggleValue).Select(kvp => kvp.Key).FirstOrDefault() ?? $"{toggleValue}";
-                    Service.Chat.Print($"{optionDefinition.Name} set to {valueName}");
+                    Service.Chat.Print(TwLoc.F("{0} set to {1}", optionDefinition.Name, valueName));
                     return;
                 }
             }

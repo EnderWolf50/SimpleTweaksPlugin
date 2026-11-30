@@ -14,7 +14,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakAuthor("nebel")]
 [TweakReleaseVersion("1.9.7.0")]
 public unsafe class UseCollectionCommand : CommandTweak {
-    protected override string HelpMessage => "Use a Collection item by name or ID. Use without parameters to list available items and IDs.";
+    protected override string HelpMessage => TwLoc.T("Use a Collection item by name or ID. Use without parameters to list available items and IDs.");
     protected override string Command => "usecollection";
 
     private static readonly Dictionary<string, uint> McGuffin = Service.Data.GetExcelSheet<McGuffin>()!
@@ -25,10 +25,10 @@ public unsafe class UseCollectionCommand : CommandTweak {
         var agent = AgentMcGuffin.Instance();
 
         if (args.Length == 0) {
-            Service.Chat.Print("Available Collection items:");
+            Service.Chat.Print(TwLoc.T("Available Collection items:"));
             foreach (var (name, id) in McGuffin) {
                 if (agent->CanOpenMcGuffin(id)) {
-                    Service.Chat.Print($"  {name} (ID: {id})");
+                    Service.Chat.Print(TwLoc.F("  {0} (ID: {1})", name, id));
                 }
             }
 

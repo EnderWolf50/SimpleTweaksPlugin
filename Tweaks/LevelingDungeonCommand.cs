@@ -17,17 +17,17 @@ public class LevelingDungeonCommand : CommandTweak
 {
     protected override string Command => "/levelingdungeon";
 
-    protected override string HelpMessage => "Open the highest level leveling dungeon.";
+    protected override string HelpMessage => TwLoc.T("Open the highest level leveling dungeon.");
     
     protected override unsafe void OnCommand(string args)
     {
         if (Service.Condition.Cutscene()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You cannot open the Duty Finder during a cutscene.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You cannot open the Duty Finder during a cutscene."));
             return;
         }
 
         if (Service.Condition.Duty()) {
-            if (ShowCommandErrors) Service.Chat.PrintError("You cannot open the Duty Finder while in a duty.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("You cannot open the Duty Finder while in a duty."));
             return;
         }
 
@@ -43,6 +43,6 @@ public class LevelingDungeonCommand : CommandTweak
         if (id.HasValue)
             AgentContentsFinder.Instance()->OpenRegularDuty(id.Value);
         else if (ShowCommandErrors)
-            Service.Chat.PrintError("Failed to find a valid leveling dungeon.");
+            Service.Chat.PrintError(TwLoc.T("Failed to find a valid leveling dungeon."));
     }
 }

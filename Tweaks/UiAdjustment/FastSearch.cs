@@ -69,7 +69,7 @@ public unsafe class FastSearch : UiAdjustments.SubTweak {
     private void SetupItemSearch(AddonItemSearch* addon) {
         var checkbox = addon->PartialSearchCheckBox;
         var text = checkbox->AtkComponentButton.ButtonTextNode;
-        text->SetText(Config.UseFuzzySearch ? "Fuzzy Item Search" : "Fast Item Search");
+        text->SetText(Config.UseFuzzySearch ? TwLoc.T("Fuzzy Item Search") : TwLoc.T("Fast Item Search"));
     }
 
     private void RecipeNoteRecieveDetour(AgentRecipeNote* a1, Utf8String* a2, bool a3, bool a4) {
@@ -94,7 +94,7 @@ public unsafe class FastSearch : UiAdjustments.SubTweak {
         var partialString = Service.Data.GetExcelSheet<Addon>().GetRow(3136).Text.ExtractText();
         var isPartial = MemoryHelper.ReadStringNullTerminated((nint)a3).Equals(partialString, StringComparison.Ordinal);
         if (isPartial) {
-            var newText = Encoding.UTF8.GetBytes(Config.UseFuzzySearch ? "Fuzzy Item Search" : "Fast Item Search");
+            var newText = Encoding.UTF8.GetBytes(Config.UseFuzzySearch ? TwLoc.T("Fuzzy Item Search") : TwLoc.T("Fast Item Search"));
             fixed (byte* t = newText) {
                 a3 = t;
             }

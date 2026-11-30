@@ -52,7 +52,7 @@ public unsafe class ContentsFinderConfirmClassSwitch : Tweak {
                 return;
             }
         }
-        Service.Chat.PrintError($"You have no gearset for {classJob.Value.Name.ExtractText()}");
+        Service.Chat.PrintError(TwLoc.F("You have no gearset for {0}", classJob.Value.Name.ExtractText()));
     }
 
     [AddonPostSetup("ContentsFinderConfirm")]

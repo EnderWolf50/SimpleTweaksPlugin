@@ -12,7 +12,7 @@ namespace SimpleTweaksPlugin.Tweaks;
 [TweakDescription("Adds a command to open adventurer plates.")]
 public unsafe class CharaCardCommand : CommandTweak {
     protected override string Command => "playerplate";
-    protected override string HelpMessage => "Opens the character card for the selected character.";
+    protected override string HelpMessage => TwLoc.T("Opens the character card for the selected character.");
 
     protected override void OnCommand(string arguments) {
         if (string.IsNullOrWhiteSpace(arguments)) {
@@ -35,7 +35,7 @@ public unsafe class CharaCardCommand : CommandTweak {
         if (resolve != null && resolve->ObjectKind == ObjectKind.Pc && resolve->SubKind == 4) {
             AgentCharaCard.Instance()->OpenCharaCard(resolve);
         } else {
-            if (ShowCommandErrors) Service.Chat.PrintError($"{arguments} is not a player.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.F("{0} is not a player.", arguments));
         }
     }
 }

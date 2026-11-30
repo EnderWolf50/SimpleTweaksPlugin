@@ -37,7 +37,7 @@ public unsafe class EchoStorySelection : ChatTweaks.SubTweak {
     private string newIgnoredMessageString = string.Empty;
 
     protected void DrawConfig() {
-        if (!ImGui.CollapsingHeader($"Hidden Choices ({TweakConfig.IgnoredMessages.Count})###HiddenMessages_{nameof(EchoStorySelection)}")) return;
+        if (!ImGui.CollapsingHeader(TwLoc.F("Hidden Choices ({0})###HiddenMessages_{1}", TweakConfig.IgnoredMessages.Count, nameof(EchoStorySelection)))) return;
         using (ImRaii.PushIndent()) {
             for (var i = 0; i < TweakConfig.IgnoredMessages.Count; i++) {
                 using (ImRaii.PushId($"ignoredMessage_{i}")) {
@@ -105,7 +105,7 @@ public unsafe class EchoStorySelection : ChatTweaks.SubTweak {
 
         var playerName = PlayerState.Instance()->CharacterNameString;
 
-        var name = new SeStringBuilder().AddUiForeground(TweakConfig.DisplayCharacterName ? playerName : "Story Selection", 62)
+        var name = new SeStringBuilder().AddUiForeground(TweakConfig.DisplayCharacterName ? playerName : TwLoc.T("Story Selection"), 62)
             .Build();
 
         Service.Chat.Print(new XivChatEntry {

@@ -37,31 +37,31 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
         private string newException = string.Empty;
 
         protected void DrawConfig(ref bool hasChanged) {
-            hasChanged |= ImGui.Checkbox("Hide", ref Config.Hide);
+            hasChanged |= ImGui.Checkbox(TwLoc.T("Hide"), ref Config.Hide);
             if (Config.Hide) {
                 ImGui.SameLine();
-                hasChanged |= ImGui.Checkbox("Show in combat", ref Config.ShowInCombat);
+                hasChanged |= ImGui.Checkbox(TwLoc.T("Show in combat"), ref Config.ShowInCombat);
             }
 
             if (!Config.Hide || Config.ShowInCombat) {
                 var offsetChanged = false;
                 ImGui.SetNextItemWidth(100 * ImGui.GetIO().FontGlobalScale);
-                offsetChanged |= ImGui.InputInt("Horizontal Offset##offsetPosition", ref Config.OffsetXPosition, 1);
+                offsetChanged |= ImGui.InputInt(TwLoc.T("Horizontal Offset##offsetPosition"), ref Config.OffsetXPosition, 1);
                 ImGui.SetNextItemWidth(100 * ImGui.GetIO().FontGlobalScale);
-                offsetChanged |= ImGui.InputInt("Vertical Offset##offsetPosition", ref Config.OffsetYPosition, 1);
+                offsetChanged |= ImGui.InputInt(TwLoc.T("Vertical Offset##offsetPosition"), ref Config.OffsetYPosition, 1);
                 ImGui.SetNextItemWidth(200 * ImGui.GetIO().FontGlobalScale);
-                offsetChanged |= ImGui.SliderFloat("##toastScale", ref Config.Scale, 0.1f, 5f, "Toast Scale: %.1fx");
+                offsetChanged |= ImGui.SliderFloat("##toastScale", ref Config.Scale, 0.1f, 5f, TwLoc.T("Toast Scale: %.1fx"));
                 if (offsetChanged) {
                     var toastNode = GetToastNode(2);
                     if (toastNode != null && !toastNode->IsVisible())
-                        Service.Toasts.ShowNormal("This is a preview of a toast message.");
+                        Service.Toasts.ShowNormal(TwLoc.T("This is a preview of a toast message."));
                     hasChanged = true;
                 }
             }
 
             if (Config.Hide) return;
 
-            ImGui.Text("Hide toast if text contains:");
+            ImGui.Text(TwLoc.T("Hide toast if text contains:"));
             for (var i = 0; i < Config.Exceptions.Count; i++) {
                 ImGui.PushID($"Exception_{i.ToString()}");
                 var exception = Config.Exceptions[i];

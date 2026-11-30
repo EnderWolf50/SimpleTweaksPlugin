@@ -28,7 +28,7 @@ public class PrintSearchComment : ChatTweaks.SubTweak {
             } else if (searchInfo.Payloads.Count > 0 && obj is IPlayerCharacter { ObjectKind: ObjectKind.Player } character) {
                 var builder = new Lumina.Text.SeStringBuilder()
                     .PushColorType(45)
-                    .Append("Search Info from <")
+                    .Append(TwLoc.T("Search Info from <"))
                     .PushLinkCharacter(character.Name.TextValue, character.HomeWorld.RowId)
                     .Append(character.Name.TextValue)
                     .PopLink()

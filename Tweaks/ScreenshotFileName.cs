@@ -27,23 +27,23 @@ public unsafe class ScreenshotFileName : Tweak {
     [TweakConfig] public Configs Config { get; private set; }
 
     protected void DrawConfig() {
-        ImGui.InputText("Format", ref Config.DateFormatString, 512);
+        ImGui.InputText(TwLoc.T("Format"), ref Config.DateFormatString, 512);
 
         using (ImRaii.PushColor(ImGuiCol.Text, ImGui.GetColorU32(ImGuiCol.TextDisabled))) {
             ImGui.TextUnformatted(GetScreenshotName());
         }
 
-        if (!ImGui.CollapsingHeader("Placeholders")) return;
+        if (!ImGui.CollapsingHeader(TwLoc.T("Placeholders"))) return;
         if (ImGui.BeginTable("Placeholders", 3, ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable | ImGuiTableFlags.NoSavedSettings)) {
-            ImGui.TableSetupColumn("Placeholder", ImGuiTableColumnFlags.WidthFixed, 80 * ImGui.GetIO().FontGlobalScale);
-            ImGui.TableSetupColumn("Value", ImGuiTableColumnFlags.WidthFixed, 140 * ImGui.GetIO().FontGlobalScale);
-            ImGui.TableSetupColumn("Description", ImGuiTableColumnFlags.WidthStretch);
+            ImGui.TableSetupColumn(TwLoc.T("Placeholder"), ImGuiTableColumnFlags.WidthFixed, 80 * ImGui.GetIO().FontGlobalScale);
+            ImGui.TableSetupColumn(TwLoc.T("Value"), ImGuiTableColumnFlags.WidthFixed, 140 * ImGui.GetIO().FontGlobalScale);
+            ImGui.TableSetupColumn(TwLoc.T("Description"), ImGuiTableColumnFlags.WidthStretch);
             ImGui.TableHeadersRow();
             foreach (var ph in ValidPlaceholderFormats) {
                 ImGui.TableNextColumn();
                 ImGui.TextUnformatted($"%{ph.Placeholder}");
                 if (ImGui.IsItemClicked()) ImGui.SetClipboardText($"%{ph.Placeholder}");
-                if (ImGui.IsItemHovered()) ImGui.SetTooltip("Click to Copy");
+                if (ImGui.IsItemHovered()) ImGui.SetTooltip(TwLoc.T("Click to Copy"));
                 ImGui.TableNextColumn();
                 ImGui.TextUnformatted($"{ph.GetValue()}");
                 ImGui.TableNextColumn();
@@ -87,7 +87,7 @@ public unsafe class ScreenshotFileName : Tweak {
 
                 var fileInfo = new FileInfo(str);
                 if (fileInfo.Exists) {
-                    Service.Chat.PrintError($"Screenshot Already Exists: {str}");
+                    Service.Chat.PrintError(TwLoc.F("Screenshot Already Exists: {0}", str));
                 }
 
                 fileInfo.Directory?.Create();
@@ -104,22 +104,22 @@ public unsafe class ScreenshotFileName : Tweak {
     private record PlaceholderFormat(string Placeholder, Func<string> GetDescription, Func<string> GetValue);
 
     private static readonly PlaceholderFormat[] ValidPlaceholderFormats = [
-        new("Y", () => "Four-digit year", () => DateTime.Now.ToString("yyyy")),
-        new("y", () => "Two-digit year", () => DateTime.Now.ToString("yy")),
-        new("B", () => "Month name", () => DateTime.Now.ToString("MMMM")),
-        new("b", () => "Abbreviated month name", () => DateTime.Now.ToString("MMM")),
-        new("m", () => "Two-digit month", () => DateTime.Now.ToString("MM")),
-        new("d", () => "Two-digit day of the month", () => DateTime.Now.ToString("dd")),
-        new("j", () => "Three-digit day of the year", () => (DateTime.Now.DayOfYear - 1).ToString("000")),
-        new("A", () => "Day name", () => DateTime.Now.ToString("dddd")),
-        new("a", () => "Abbreviated day name", () => DateTime.Now.ToString("ddd")),
-        new("H", () => "Two-digit hour (24-hour)", () => DateTime.Now.ToString("HH")),
-        new("I", () => "Two-digit hour (12-hour)", () => DateTime.Now.ToString("hh")),
-        new("p", () => "a.m. or p.m.", () => DateTime.Now.Hour < 12 ? "a.m." : "p.m."),
-        new("M", () => "Two-digit minute", () => DateTime.Now.ToString("mm")),
-        new("S", () => "Two-digit second", () => DateTime.Now.ToString("ss")),
-        new("F", () => "Three-digit milliseconds", () => DateTime.Now.Millisecond.ToString("D3")),
-        new("ChrName", () => "Current character name", () => UIState.Instance()->PlayerState.CharacterNameString),
-        new("Location", () => "Current location name", () => Service.Data.GetExcelSheet<TerritoryType>()?.GetRowOrDefault(Service.ClientState.TerritoryType)?.PlaceName.Value.Name.ExtractText() ?? "Unknown Location"),
+        new("Y", () => TwLoc.T("Four-digit year"), () => DateTime.Now.ToString("yyyy")),
+        new("y", () => TwLoc.T("Two-digit year"), () => DateTime.Now.ToString("yy")),
+        new("B", () => TwLoc.T("Month name"), () => DateTime.Now.ToString("MMMM")),
+        new("b", () => TwLoc.T("Abbreviated month name"), () => DateTime.Now.ToString("MMM")),
+        new("m", () => TwLoc.T("Two-digit month"), () => DateTime.Now.ToString("MM")),
+        new("d", () => TwLoc.T("Two-digit day of the month"), () => DateTime.Now.ToString("dd")),
+        new("j", () => TwLoc.T("Three-digit day of the year"), () => (DateTime.Now.DayOfYear - 1).ToString("000")),
+        new("A", () => TwLoc.T("Day name"), () => DateTime.Now.ToString("dddd")),
+        new("a", () => TwLoc.T("Abbreviated day name"), () => DateTime.Now.ToString("ddd")),
+        new("H", () => TwLoc.T("Two-digit hour (24-hour)"), () => DateTime.Now.ToString("HH")),
+        new("I", () => TwLoc.T("Two-digit hour (12-hour)"), () => DateTime.Now.ToString("hh")),
+        new("p", () => TwLoc.T("a.m. or p.m."), () => DateTime.Now.Hour < 12 ? "a.m." : "p.m."),
+        new("M", () => TwLoc.T("Two-digit minute"), () => DateTime.Now.ToString("mm")),
+        new("S", () => TwLoc.T("Two-digit second"), () => DateTime.Now.ToString("ss")),
+        new("F", () => TwLoc.T("Three-digit milliseconds"), () => DateTime.Now.Millisecond.ToString("D3")),
+        new("ChrName", () => TwLoc.T("Current character name"), () => UIState.Instance()->PlayerState.CharacterNameString),
+        new("Location", () => TwLoc.T("Current location name"), () => Service.Data.GetExcelSheet<TerritoryType>()?.GetRowOrDefault(Service.ClientState.TerritoryType)?.PlaceName.Value.Name.ExtractText() ?? "Unknown Location"),
     ];
 }

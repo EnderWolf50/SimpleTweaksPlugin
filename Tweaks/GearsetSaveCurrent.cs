@@ -14,7 +14,7 @@ public unsafe class GearsetSaveCurrent : CommandTweak {
     protected override void OnCommand(string args) {
         var module = RaptureGearsetModule.Instance();
         if (module->CurrentGearsetIndex < 0 || !module->IsValidGearset(module->CurrentGearsetIndex)) {
-            Service.Chat.PrintError("No gearset is active.");
+            Service.Chat.PrintError(TwLoc.T("No gearset is active."));
             return;
         }
 
@@ -22,7 +22,7 @@ public unsafe class GearsetSaveCurrent : CommandTweak {
         if (activeGearset == null) return;
 
         if (activeGearset->ClassJob != UIState.Instance()->PlayerState.CurrentClassJobId) {
-            if (ShowCommandErrors) Service.Chat.PrintError("Active gearset class does not match current class.");
+            if (ShowCommandErrors) Service.Chat.PrintError(TwLoc.T("Active gearset class does not match current class."));
             return;
         }
 

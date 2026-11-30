@@ -39,7 +39,7 @@ public unsafe class SearchableFriendList : Tweak {
     }
 
     protected void DrawConfig() {
-        if (ImGui.InputText("Search", ref searchString, 60)) {
+        if (ImGui.InputText(TwLoc.T("Search"), ref searchString, 60)) {
             InfoProxyFriendList.Instance()->ApplyFilters();
         }
     }

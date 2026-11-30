@@ -45,20 +45,20 @@ public unsafe class AlwaysYes : UiAdjustments.SubTweak {
     private string newException = string.Empty;
 
     protected void DrawConfig(ref bool hasChanged) {
-        hasChanged |= ImGui.Checkbox("Default cursor to the checkbox when one exists", ref Config.SelectCheckBox);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Default cursor to the checkbox when one exists"), ref Config.SelectCheckBox);
         ImGui.BeginDisabled(!Config.SelectCheckBox);
         ImGui.Indent();
-        hasChanged |= ImGui.Checkbox("Ignore the previous setting if the checkbox is ticked", ref Config.IgnoreTickedCheckBox);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Ignore the previous setting if the checkbox is ticked"), ref Config.IgnoreTickedCheckBox);
         ImGui.Unindent();
         ImGui.EndDisabled();
 
-        ImGui.Text("Enable for:");
+        ImGui.Text(TwLoc.T("Enable for:"));
         ImGui.Indent();
 
-        hasChanged |= ImGui.Checkbox("Most yes/(hold)/no dialogs", ref Config.YesNo);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Most yes/(hold)/no dialogs"), ref Config.YesNo);
         ImGui.Indent();
-        if (ImGui.CollapsingHeader("Exceptions##AlwaysYes")) {
-            ImGui.Text("Do not change default if dialog text contains:");
+        if (ImGui.CollapsingHeader(TwLoc.T("Exceptions##AlwaysYes"))) {
+            ImGui.Text(TwLoc.T("Do not change default if dialog text contains:"));
             for (var i = 0; i < Config.ExceptionsYesNo.Count; i++) {
                 ImGui.PushID($"AlwaysYesBlacklist_{i.ToString()}");
                 var exception = Config.ExceptionsYesNo[i];
@@ -95,20 +95,20 @@ public unsafe class AlwaysYes : UiAdjustments.SubTweak {
 
         ImGui.Unindent();
 
-        hasChanged |= ImGui.Checkbox("Duty confirmations", ref Config.DutyConfirmation);
-        hasChanged |= ImGui.Checkbox("TT cards sales", ref Config.CardsShop);
-        hasChanged |= ImGui.Checkbox("Retainer ventures", ref Config.RetainerVentures);
-        hasChanged |= ImGui.Checkbox("Retainer entrust duplicates", ref Config.RetainerEntrustDuplicates);
-        hasChanged |= ImGui.Checkbox("Materia melds", ref Config.MateriaMelds);
-        hasChanged |= ImGui.Checkbox("Materia extractions", ref Config.MateriaExtractions);
-        hasChanged |= ImGui.Checkbox("Materia retrievals", ref Config.MateriaRetrievals);
-        hasChanged |= ImGui.Checkbox("Glamour dispels", ref Config.GlamourDispels);
-        hasChanged |= ImGui.Checkbox("Dyes", ref Config.Dyes);
-        hasChanged |= ImGui.Checkbox("Desynthesis", ref Config.Desynthesis);
-        hasChanged |= ImGui.Checkbox("Automatic aetherial reduction", ref Config.AutomaticAetherialReduction);
-        hasChanged |= ImGui.Checkbox("Character selection dialogs", ref Config.Lobby);
-        hasChanged |= ImGui.Checkbox("Item exchange confirmations", ref Config.ItemExchangeConfirmations);
-        hasChanged |= ImGui.Checkbox("Blunderville exit dialog", ref Config.BlundervilleExitDialog);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Duty confirmations"), ref Config.DutyConfirmation);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("TT cards sales"), ref Config.CardsShop);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Retainer ventures"), ref Config.RetainerVentures);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Retainer entrust duplicates"), ref Config.RetainerEntrustDuplicates);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Materia melds"), ref Config.MateriaMelds);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Materia extractions"), ref Config.MateriaExtractions);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Materia retrievals"), ref Config.MateriaRetrievals);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Glamour dispels"), ref Config.GlamourDispels);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Dyes"), ref Config.Dyes);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Desynthesis"), ref Config.Desynthesis);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Automatic aetherial reduction"), ref Config.AutomaticAetherialReduction);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Character selection dialogs"), ref Config.Lobby);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Item exchange confirmations"), ref Config.ItemExchangeConfirmations);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Blunderville exit dialog"), ref Config.BlundervilleExitDialog);
 
         ImGui.Unindent();
 

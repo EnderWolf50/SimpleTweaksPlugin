@@ -27,11 +27,11 @@ public unsafe class HideHotbarLock : Tweak {
 
     protected void DrawConfig(ref bool hasChanged) {
         ImGui.BeginGroup();
-        var s2 = ImGui.CalcTextSize("Show while holding");
+        var s2 = ImGui.CalcTextSize(TwLoc.T("Show while holding"));
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, Vector2.Zero);
 
         ImGui.Dummy(new Vector2(boxSize.Y / 2 - s2.Y / 2));
-        ImGui.Checkbox("Show while holding ", ref Config.ShowWhileHoldingShift);
+        ImGui.Checkbox(TwLoc.T("Show while holding "), ref Config.ShowWhileHoldingShift);
         ImGui.PopStyleVar();
         ImGui.Dummy(Vector2.Zero);
         ImGui.EndGroup();

@@ -57,27 +57,27 @@ public unsafe class TargetCastbarCountdown : UiAdjustments.SubTweak {
     }
 
     private void DrawConfig() {
-        var rebuild = ImGui.Checkbox("Enable Primary Target", ref TweakConfig.PrimaryTargetEnabled);
+        var rebuild = ImGui.Checkbox(TwLoc.T("Enable Primary Target"), ref TweakConfig.PrimaryTargetEnabled);
         var hasChanged = false;
         if (TweakConfig.PrimaryTargetEnabled) {
             using (ImRaii.PushIndent()) {
-                hasChanged |= DrawCombo(ref TweakConfig.CastbarPosition, "Primary Target");
+                hasChanged |= DrawCombo(ref TweakConfig.CastbarPosition, TwLoc.T("Primary Target"));
                 ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
-                hasChanged |= ImGui.DragFloat2("Position Offset##primary", ref TweakConfig.Offset);
+                hasChanged |= ImGui.DragFloat2(TwLoc.T("Position Offset##primary"), ref TweakConfig.Offset);
                 ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
-                hasChanged |= ImGui.SliderInt("Font Size##primary", ref TweakConfig.FontSize, 8, 30);
+                hasChanged |= ImGui.SliderInt(TwLoc.T("Font Size##primary"), ref TweakConfig.FontSize, 8, 30);
             }
         }
         
-        rebuild |= ImGui.Checkbox("Enable Focus Target", ref TweakConfig.FocusTargetEnabled);
+        rebuild |= ImGui.Checkbox(TwLoc.T("Enable Focus Target"), ref TweakConfig.FocusTargetEnabled);
         
         if (TweakConfig.FocusTargetEnabled) {
             using (ImRaii.PushIndent()) {
-                hasChanged |= DrawCombo(ref TweakConfig.FocusTargetPosition, "Focus Target");
+                hasChanged |= DrawCombo(ref TweakConfig.FocusTargetPosition, TwLoc.T("Focus Target"));
                 ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
-                hasChanged |= ImGui.DragFloat2("Position Offset##focus", ref TweakConfig.FocusOffset);
+                hasChanged |= ImGui.DragFloat2(TwLoc.T("Position Offset##focus"), ref TweakConfig.FocusOffset);
                 ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
-                hasChanged |= ImGui.SliderInt("Font Size##focus", ref TweakConfig.FocusFontSize, 8, 30);
+                hasChanged |= ImGui.SliderInt(TwLoc.T("Font Size##focus"), ref TweakConfig.FocusFontSize, 8, 30);
             }
         }
 

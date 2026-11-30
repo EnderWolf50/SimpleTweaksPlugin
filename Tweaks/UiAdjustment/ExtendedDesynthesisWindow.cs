@@ -45,7 +45,7 @@ public unsafe class ExtendedDesynthesisWindow : UiAdjustments.SubTweak {
         ImGui.Checkbox(LocString("YellowForSkillGain", "Highlight potential skill gains (Yellow)"), ref Config.YellowForSkillGain);
         ImGui.Checkbox(LocString("DesynthesisDelta", "Show desynthesis delta"), ref Config.Delta);
 
-        ImGui.TextDisabled("The 'Show All Items' option is currently removed.");
+        ImGui.TextDisabled(TwLoc.T("The 'Show All Items' option is currently removed."));
     }
     
     private delegate nint UpdateItemDelegate(nint a1, uint index, nint a3, AtkComponentBase* listItemRenderer);
@@ -250,8 +250,8 @@ public unsafe class ExtendedDesynthesisWindow : UiAdjustments.SubTweak {
             }
         }
 
-        AddHeader("Skill", CustomNodes.Get(this, "Skill"), 120);
-        AddHeader("Gear\nSet", CustomNodes.Get(this, "GearSet"), 60);
+        AddHeader(TwLoc.T("Skill"), CustomNodes.Get(this, "Skill"), 120);
+        AddHeader(TwLoc.T("Gear\nSet"), CustomNodes.Get(this, "GearSet"), 60);
     }
 
     protected override void Enable() {

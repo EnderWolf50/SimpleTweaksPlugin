@@ -33,12 +33,12 @@ public unsafe class LargeCooldownCounter : UiAdjustments.SubTweak {
 
     protected void DrawConfig(ref bool hasChanged) {
         if (Service.GameConfig.TryGet(UiConfigOption.HotbarDispRecastTimeDispType, out uint v) && v != 1) {
-            var warningText = "Your UI is currently configured to use 'Bottom Left' recast timers.\nThis tweak only functions on 'Centered' recast timers.";
+            var warningText = TwLoc.T("Your UI is currently configured to use 'Bottom Left' recast timers.\nThis tweak only functions on 'Centered' recast timers.");
             var textSize = ImGui.CalcTextSize(warningText);
             ImGui.PushStyleColor(ImGuiCol.Border, 0x880000FF);
             ImGui.PushStyleVar(ImGuiStyleVar.ChildBorderSize, 3);
             if (ImGui.BeginChild("setting_warning", new Vector2(ImGui.GetContentRegionAvail().X, textSize.Y + ImGui.GetStyle().WindowPadding.Y * 2), true)) {
-                if (ImGui.Button("Apply Config##largeCooldownFixButton", textSize with { X = 100 * ImGuiHelpers.GlobalScale })) {
+                if (ImGui.Button(TwLoc.T("Apply Config##largeCooldownFixButton"), textSize with { X = 100 * ImGuiHelpers.GlobalScale })) {
                     Service.GameConfig.Set(UiConfigOption.HotbarDispRecastTimeDispType, 1);
                 }
 

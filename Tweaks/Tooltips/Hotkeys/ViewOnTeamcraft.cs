@@ -22,7 +22,7 @@ public class ViewOnTeamcraft : ItemHotkey {
 
     public override void DrawExtraConfig() {
         ImGui.SameLine();
-        if (ImGui.Checkbox("Browser Only", ref Config.ForceBrowser)) SaveConfig();
+        if (ImGui.Checkbox(TwLoc.T("Browser Only"), ref Config.ForceBrowser)) SaveConfig();
     }
 
     public override void OnTriggered(Item item) {

@@ -34,10 +34,10 @@ public unsafe class ImprovedInterruptableCastbars : UiAdjustments.SubTweak{
     }
 
     protected void DrawConfig() {
-        ImGui.TextUnformatted("Select which direction relative to Cast Bar to show interrupt icon");
+        ImGui.TextUnformatted(TwLoc.T("Select which direction relative to Cast Bar to show interrupt icon"));
         
         ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X / 3.0f);
-        using var combo = ImRaii.Combo("Direction", TweakConfig.Position.ToString());
+        using var combo = ImRaii.Combo(TwLoc.T("Direction"), TweakConfig.Position.ToString());
         if (!combo) return;
         
         foreach (var direction in Enum.GetValues<NodePosition>()) {

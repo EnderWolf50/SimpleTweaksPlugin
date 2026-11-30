@@ -121,7 +121,7 @@ public abstract class BaseTweak {
                     if (previewImage != null) {
                         ImGui.Image(previewImage.Handle, new Vector2(previewImage.Width, previewImage.Height));
                     } else {
-                        ImGui.Text("Image Loading...");
+                        ImGui.Text(TwLoc.T("Image Loading..."));
                     }
                 } catch {
                     hasPreviewImage = false;
@@ -133,12 +133,12 @@ public abstract class BaseTweak {
 
         if (this.Experimental) {
             ImGui.SameLine();
-            ImGui.TextColored(new Vector4(1, 0, 0, 1), "  Experimental");
+            ImGui.TextColored(new Vector4(1, 0, 0, 1), TwLoc.T("  Experimental"));
         }
 
         if (!string.IsNullOrEmpty(Author)) {
             ImGui.SameLine();
-            ImGui.TextDisabled($"  by {Author}");
+            ImGui.TextDisabled(TwLoc.F("  by {0}", Author));
         }
 
         if (PluginConfig.ShowTweakIDs) {
@@ -158,7 +158,7 @@ public abstract class BaseTweak {
         }
 
         if (TweakManager is { Enabled: false }) {
-            ImGui.TextColored(ImGuiColors.DalamudRed, $"\tThis tweak is part of {TweakManager.Name}. Enable it in General Options.");
+            ImGui.TextColored(ImGuiColors.DalamudRed, TwLoc.F("\tThis tweak is part of {0}. Enable it in General Options.", TweakManager.Name));
         }
     }
 
@@ -282,7 +282,7 @@ public abstract class BaseTweak {
                 if (Enabled && UseAutoConfig) DrawAutoConfig(ref hasChanged);
                 if (Enabled) DrawConfigTree?.Invoke(ref hasChanged);
                 if (this is CommandTweak ct) {
-                    if (Enabled && (UseAutoConfig || DrawConfigTree != null)) ImGui.Text("Customize Commands:");
+                    if (Enabled && (UseAutoConfig || DrawConfigTree != null)) ImGui.Text(TwLoc.T("Customize Commands:"));
                     using var _ = ImRaii.PushIndent(condition: Enabled && (UseAutoConfig || DrawConfigTree != null));
                     ct.DrawCommandEditor(false);
                 }
@@ -318,7 +318,7 @@ public abstract class BaseTweak {
         try {
             var configProperty = this.GetType().GetProperties(BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic).FirstOrDefault(p => p.PropertyType.IsSubclassOf(typeof(TweakConfig)));
             if (configProperty == null) {
-                ImGui.Text("No Config Property Found");
+                ImGui.Text(TwLoc.T("No Config Property Found"));
                 return;
             }
 
@@ -386,36 +386,36 @@ public abstract class BaseTweak {
 
                     if (attr.EditorSize != int.MinValue) ImGui.SetNextItemWidth(attr.EditorSize == -1 ? -1 : attr.EditorSize * ImGui.GetIO().FontGlobalScale);
 
-                    if (ImGui.BeginCombo($"{localizedName}##{f.Name}_{this.GetType().Namespace}_{configOptionIndex++}", $"{v.GetDescription()}")) {
+                    if (ImGui.BeginCombo($"{localizedName}##{f.Name}_{this.GetType().Namespace}_{configOptionIndex++}", $"{TwLoc.T(v.GetDescription())}")) {
                         foreach (var eV in f.FieldType.GetEnumValues()) {
                             if (eV is not Enum enumValue) {
                                 ImGui.Selectable($"???{eV}");
                                 continue;
                             }
 
-                            if (ImGui.Selectable($"{enumValue.GetDescription()}", v.Equals(enumValue))) {
+                            if (ImGui.Selectable($"{TwLoc.T(enumValue.GetDescription())}", v.Equals(enumValue))) {
                                 f.SetValue(configObj, enumValue);
                             }
 
                             if (ImGui.IsItemHovered() && enumValue.TryGetTooltip(out var tooltip)) {
-                                ImGui.SetTooltip(tooltip);
+                                ImGui.SetTooltip(TwLoc.T(tooltip));
                             }
                         }
 
                         ImGui.EndCombo();
                     }
                 } else {
-                    ImGui.Text($"Invalid Auto Field Type: {f.Name}");
+                    ImGui.Text(TwLoc.F("Invalid Auto Field Type: {0}", f.Name));
                     continue;
                 }
 
                 if (!string.IsNullOrWhiteSpace(attr.HelpText)) {
                     ImGui.SameLine();
-                    ImGuiComponents.HelpMarker(attr.HelpText);
+                    ImGuiComponents.HelpMarker(TwLoc.T(attr.HelpText));
                 }
             }
         } catch (Exception ex) {
-            ImGui.Text($"Error with AutoConfig: {ex.Message}");
+            ImGui.Text(TwLoc.F("Error with AutoConfig: {0}", ex.Message));
             ImGui.TextWrapped($"{ex.StackTrace}");
         }
     }
@@ -424,7 +424,7 @@ public abstract class BaseTweak {
         SimpleLog.Debug($"[{Key}] Command Handler: {string.Join(" , ", args)}");
         if (UseAutoConfig) {
             if (!Enabled) {
-                Service.Chat.PrintError($"'{Name}' is not enabled.");
+                Service.Chat.PrintError(TwLoc.F("'{0}' is not enabled.", Name));
                 return;
             }
 
@@ -460,7 +460,7 @@ public abstract class BaseTweak {
                                     break;
                                 }
                                 default: {
-                                    Service.Chat.PrintError($"'{args[1]}' is not a valid value for a boolean.");
+                                    Service.Chat.PrintError(TwLoc.F("'{0}' is not a valid value for a boolean.", args[1]));
                                     return;
                                 }
                             }
@@ -472,7 +472,7 @@ public abstract class BaseTweak {
                                 field.f.SetValue(configObj, val);
                                 RequestSaveConfig();
                             } else {
-                                Service.Chat.PrintError($"'{args[1]}' is not a valid integer between {field.Item2.IntMin} and {field.Item2.IntMax}.");
+                                Service.Chat.PrintError(TwLoc.F("'{0}' is not a valid integer between {1} and {2}.", args[1], field.Item2.IntMin, field.Item2.IntMax));
                             }
                         }
 
@@ -481,7 +481,7 @@ public abstract class BaseTweak {
                 }
 
                 // Print all options
-                if (args.Length == 0) Service.Chat.PrintError($"'{Name}' Command Config:");
+                if (args.Length == 0) Service.Chat.PrintError(TwLoc.F("'{0}' Command Config:", Name));
                 foreach (var aField in fields) {
                     if (args.Length > 0) {
                         if (args[0] != aField.f.Name) continue;
@@ -506,7 +506,7 @@ public abstract class BaseTweak {
             }
         }
 
-        Service.Chat.PrintError($"'{Name}' does not support command usage.");
+        Service.Chat.PrintError(TwLoc.F("'{0}' does not support command usage.", Name));
     }
 
     protected delegate void DrawConfigDelegate(ref bool hasChanged);

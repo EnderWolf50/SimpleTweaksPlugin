@@ -184,7 +184,7 @@ public unsafe class ComboTimer : UiAdjustments.SubTweak {
             textNode->LineSpacing = (byte)(Config.FontSize);
             textNode->CharSpacing = 1;
             var comboTimer = (comboAvailable ? combo->Timer : 0.0f).ToString($"{(Config.LeadingZero ? "00" : "0")}{(Config.DecimalPlaces > 0 ? "." + new string('0', Config.DecimalPlaces) : "")}");
-            textNode->SetText(Config.NoComboText ? $"{comboTimer}" : $"Combo\n{comboTimer}");
+            textNode->SetText(Config.NoComboText ? $"{comboTimer}" : TwLoc.F("Combo\n{0}", comboTimer));
         } else {
             textNode->AtkResNode.ToggleVisibility(false);
         }

@@ -33,30 +33,30 @@ public unsafe class HideUnwantedBanner : UiAdjustments.SubTweak {
     private record BannerSetting(int Id, string Label, bool Custom = false);
 
     private readonly List<BannerSetting> banners = new() {
-        new BannerSetting(120031, "Levequest Accepted"),
-        new BannerSetting(120032, "Levequest Complete"),
-        new BannerSetting(120055, "Delivery Complete"),
-        new BannerSetting(120081, "FATE Joined"),
-        new BannerSetting(120082, "FATE Complete"),
-        new BannerSetting(120083, "FATE Failed"),
-        new BannerSetting(120084, "FATE Joined EXP BONUS"),
-        new BannerSetting(120085, "FATE Complete EXP BONUS"),
-        new BannerSetting(120086, "FATE Failed EXP BONUS"),
-        new BannerSetting(120093, "Treasure Obtained!"),
-        new BannerSetting(120094, "Treasure Found!"),
-        new BannerSetting(120095, "Venture Commenced!"),
-        new BannerSetting(120096, "Venture Accomplished!"),
-        new BannerSetting(120141, "Voyage Commenced"),
-        new BannerSetting(120142, "Voyage Complete"),
-        new BannerSetting(121081, "Tribal Quest Accepted"),
-        new BannerSetting(121082, "Tribal Quest Complete"),
-        new BannerSetting(121561, "GATE Joined"),
-        new BannerSetting(121562, "GATE Complete"),
-        new BannerSetting(121563, "GATE Failed"),
-        new BannerSetting(128370, "Stellar Mission Commenced"),
-        new BannerSetting(128371, "Stellar Mission Abandoned"),
-        new BannerSetting(128372, "Stellar Mission Failed"),
-        new BannerSetting(128373, "Stellar Mission Complete"),
+        new BannerSetting(120031, TwLoc.T("Levequest Accepted")),
+        new BannerSetting(120032, TwLoc.T("Levequest Complete")),
+        new BannerSetting(120055, TwLoc.T("Delivery Complete")),
+        new BannerSetting(120081, TwLoc.T("FATE Joined")),
+        new BannerSetting(120082, TwLoc.T("FATE Complete")),
+        new BannerSetting(120083, TwLoc.T("FATE Failed")),
+        new BannerSetting(120084, TwLoc.T("FATE Joined EXP BONUS")),
+        new BannerSetting(120085, TwLoc.T("FATE Complete EXP BONUS")),
+        new BannerSetting(120086, TwLoc.T("FATE Failed EXP BONUS")),
+        new BannerSetting(120093, TwLoc.T("Treasure Obtained!")),
+        new BannerSetting(120094, TwLoc.T("Treasure Found!")),
+        new BannerSetting(120095, TwLoc.T("Venture Commenced!")),
+        new BannerSetting(120096, TwLoc.T("Venture Accomplished!")),
+        new BannerSetting(120141, TwLoc.T("Voyage Commenced")),
+        new BannerSetting(120142, TwLoc.T("Voyage Complete")),
+        new BannerSetting(121081, TwLoc.T("Tribal Quest Accepted")),
+        new BannerSetting(121082, TwLoc.T("Tribal Quest Complete")),
+        new BannerSetting(121561, TwLoc.T("GATE Joined")),
+        new BannerSetting(121562, TwLoc.T("GATE Complete")),
+        new BannerSetting(121563, TwLoc.T("GATE Failed")),
+        new BannerSetting(128370, TwLoc.T("Stellar Mission Commenced")),
+        new BannerSetting(128371, TwLoc.T("Stellar Mission Abandoned")),
+        new BannerSetting(128372, TwLoc.T("Stellar Mission Failed")),
+        new BannerSetting(128373, TwLoc.T("Stellar Mission Complete")),
     };
     
     public class Config : TweakConfig {
@@ -68,15 +68,15 @@ public unsafe class HideUnwantedBanner : UiAdjustments.SubTweak {
     private readonly HashSet<int> seenIds = [];
     
     protected void DrawConfig() {
-        ImGui.Checkbox("Show Preview", ref TweakConfig.ShowPreview);
+        ImGui.Checkbox(TwLoc.T("Show Preview"), ref TweakConfig.ShowPreview);
         ImGui.SameLine(ImGui.GetItemRectSize().X + 80);
         
         ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);;
-        if (ImGui.BeginCombo("##customBannerPicker", "Add Other Banner...")) {
+        if (ImGui.BeginCombo("##customBannerPicker", TwLoc.T("Add Other Banner..."))) {
             if (seenIds.Count == 0) {
                 ImGui.Dummy(new Vector2(300, 1) * ImGuiHelpers.GlobalScale);
                 using (ImRaii.PushColor(ImGuiCol.Text, ImGui.GetColorU32(ImGuiCol.TextDisabled))) {
-                    ImGui.TextWrapped("Banners will be displayed here if they are detected. Come back when you see one you want to block.");
+                    ImGui.TextWrapped(TwLoc.T("Banners will be displayed here if they are detected. Come back when you see one you want to block."));
                 }
             }
 
@@ -99,7 +99,7 @@ public unsafe class HideUnwantedBanner : UiAdjustments.SubTweak {
         }
         
         if (ImGui.BeginTable("bannerList", 2, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.BordersInnerH | ImGuiTableFlags.BordersOuter)) {
-            foreach (var banner in banners.Concat(TweakConfig.HiddenBanners.Where(p => banners.All(b => b.Id != p)).Select(p => new BannerSetting(p, $"Custom Banner#{p}", true)))) {
+            foreach (var banner in banners.Concat(TweakConfig.HiddenBanners.Where(p => banners.All(b => b.Id != p)).Select(p => new BannerSetting(p, TwLoc.F("Custom Banner#{0}", p), true)))) {
                 var enabled = TweakConfig.HiddenBanners.Contains(banner.Id);
                 ImGui.TableNextColumn();
                 if (TweakConfig.ShowPreview) {

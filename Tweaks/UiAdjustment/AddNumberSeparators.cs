@@ -32,14 +32,14 @@ public unsafe class AddNumberSeparators : UiAdjustments.SubTweak {
     [TweakConfig] public Configs Config { get; protected set; }
 
     protected void DrawConfig(ref bool hasChanged) {
-        hasChanged |= ImGui.Checkbox("Add separators to damage/healing numbers", ref Config.FlyText);
-        hasChanged |= ImGui.Checkbox("Add separators to party list HP", ref Config.PartyList);
-        hasChanged |= ImGui.Checkbox("Add separators to ability costs on hotbars", ref Config.AbilityCost);
-        hasChanged |= ImGui.Checkbox("Add separators to ability costs in tooltips", ref Config.AbilityTooltip);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Add separators to damage/healing numbers"), ref Config.FlyText);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Add separators to party list HP"), ref Config.PartyList);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Add separators to ability costs on hotbars"), ref Config.AbilityCost);
+        hasChanged |= ImGui.Checkbox(TwLoc.T("Add separators to ability costs in tooltips"), ref Config.AbilityTooltip);
 
         var custom = Config.CustomSeparator?.ToString() ?? string.Empty;
         
-        if (ImGui.InputText("Custom separator", ref custom, 1, ImGuiInputTextFlags.CallbackAlways, SelectChar)) {
+        if (ImGui.InputText(TwLoc.T("Custom separator"), ref custom, 1, ImGuiInputTextFlags.CallbackAlways, SelectChar)) {
             hasChanged = true;
             Config.CustomSeparator = string.IsNullOrEmpty(custom) || !char.IsAscii(custom[0]) || char.IsControl(custom[0]) ? null : custom[0];
             SetSeparatorDetour();
@@ -120,9 +120,9 @@ public unsafe class AddNumberSeparators : UiAdjustments.SubTweak {
     }
 
     internal void ConfigureInstructions() {
-        ConfigureInstruction("Fly Text", Signatures.FlyTextStringify, Config.FlyText);
-        ConfigureInstruction("Hotbar Resource Cost", Signatures.HotbarManaStringify, Config.AbilityCost);
-        ConfigureInstruction("Party List HP", Signatures.PartyListStringify, Config.PartyList);
+        ConfigureInstruction(TwLoc.T("Fly Text"), Signatures.FlyTextStringify, Config.FlyText);
+        ConfigureInstruction(TwLoc.T("Hotbar Resource Cost"), Signatures.HotbarManaStringify, Config.AbilityCost);
+        ConfigureInstruction(TwLoc.T("Party List HP"), Signatures.PartyListStringify, Config.PartyList);
     }
 
     private void ConfigureInstruction(string name, string sig, bool enabled) {

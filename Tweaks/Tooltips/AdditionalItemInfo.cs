@@ -85,7 +85,7 @@ public unsafe class AdditionalItemInfo : TooltipTweaks.SubTweak {
                     c.Add(cj.Abbreviation.ExtractText());
                 }
 
-                str.AppendLine(j.Count == 8 ? $"Craftable - All" : j.Count >= 4 ? $"Craftable - {string.Join(",", c)}" : $"Craftable - {string.Join(", ", j)}");
+                str.AppendLine(j.Count == 8 ? TwLoc.T("Craftable - All") : j.Count >= 4 ? TwLoc.F("Craftable - {0}", string.Join(",", c)) : TwLoc.F("Craftable - {0}", string.Join(", ", j)));
             }
         }
         
@@ -101,7 +101,7 @@ public unsafe class AdditionalItemInfo : TooltipTweaks.SubTweak {
                         _ => BitmapFontIcon.NoCircle
                     }));
                     
-                    str.AppendLine(new TextPayload($"Seals: {gcSealValue.SealsExpertDelivery:N0}"));
+                    str.AppendLine(new TextPayload(TwLoc.F("Seals: {0:N0}", gcSealValue.SealsExpertDelivery)));
                 }
             }
         }
@@ -110,13 +110,13 @@ public unsafe class AdditionalItemInfo : TooltipTweaks.SubTweak {
             var gearSets = GetGearSetsWithItem(item.RowId, hq);
 
             if (gearSets.Count == 1) {
-                str.AppendLine($"Gearset: {gearSets[0].name}");
+                str.AppendLine(TwLoc.F("Gearset: {0}", gearSets[0].name));
             } else if (gearSets.Count > 1) {
 
                 var l = 10;
                 var c = 0;
                 
-                str.Append($"Gearsets: ");
+                str.Append(TwLoc.T("Gearsets: "));
 
                 foreach(var gearSet in gearSets) {
                     if (l + gearSet.name.Length > 55) {
@@ -149,7 +149,7 @@ public unsafe class AdditionalItemInfo : TooltipTweaks.SubTweak {
                 var config = tweak.Config;
                 if (config.NoSellList.Contains(item.RowId) || config.CustomLists.Any(l => l.Enabled && l.NoSellList.Contains(item.RowId))) {
                     str.Append(new UIForegroundPayload(539));
-                    str.Append($"Selling blocked by {tweak.Name}");
+                    str.Append(TwLoc.F("Selling blocked by {0}", tweak.Name));
                     str.Append(UIForegroundPayload.UIForegroundOff);
                     str.AppendLine();
                 }

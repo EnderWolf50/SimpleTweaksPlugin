@@ -60,7 +60,7 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
         protected void DrawConfig(ref bool hasChanged) {
             statusSheet ??= Service.Data.GetExcelSheet<Lumina.Excel.Sheets.Status>().ToDictionary(row => (ushort)row.RowId, row => row);
 
-            ImGui.Text("Limiting:");
+            ImGui.Text(TwLoc.T("Limiting:"));
             ImGui.SetNextItemWidth(100 * ImGui.GetIO().FontGlobalScale);
             if (ImGui.InputInt(LocString("NbStatusEffects", "Number of status effects displayed (default 30)##nbStatusEffectsDisplayed"), ref Config.NbStatusEffects, 1)) {
                 hasChanged = true;
@@ -74,8 +74,8 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
             hasChanged |= ImGui.Checkbox(LocString("LimitOnlyInCombat", "Only limit in combat##LimitOnlyInCombat"), ref Config.LimitOnlyInCombat);
 
             ImGui.Separator();
-            ImGui.Text("Filtering:");
-            ImGui.TextColored(ImGuiColors.DalamudGrey, "Note: Your status effects will never be filtered and the filtering is disabled in PvP and on you.");
+            ImGui.Text(TwLoc.T("Filtering:"));
+            ImGui.TextColored(ImGuiColors.DalamudGrey, TwLoc.T("Note: Your status effects will never be filtered and the filtering is disabled in PvP and on you."));
             hasChanged |= ImGui.Checkbox(LocString("FilterOnlyInCombat", "Only filter in combat##FilterOnlyInCombat"), ref Config.FilterOnlyInCombat);
             hasChanged |= ImGui.Checkbox(LocString("FilterTarget", "Filter target##FilterTarget"), ref Config.FilterTarget);
             hasChanged |= ImGui.Checkbox(LocString("FilterFocusTarget", "Filter focus target##FilterFocusTarget"), ref Config.FilterFocusTarget);
@@ -84,17 +84,17 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
             ImGui.SameLine();
             ImGui.TextColored(ImGuiColors.DalamudGrey, "(?)");
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip("This should only display relevant status for you.\nIf you find one that should be filtered but is not, please report it\nby using the feedback button or by pinging Aireil in goat place Discord.");
+                ImGui.SetTooltip(TwLoc.T("This should only display relevant status for you.\nIf you find one that should be filtered but is not, please report it\nby using the feedback button or by pinging Aireil in goat place Discord."));
             }
 
             ImGui.SameLine();
-            if (ImGui.Button("Personal Status List##PersonalStatusList")) {
+            if (ImGui.Button(TwLoc.T("Personal Status List##PersonalStatusList"))) {
                 ImGui.OpenPopup("PersonalStatusList");
             }
 
             DrawPersonalStatusListPopup();
 
-            ImGui.Text("Custom filtered status (added to the setting above):");
+            ImGui.Text(TwLoc.T("Custom filtered status (added to the setting above):"));
 
             var ySize = 23.0f + (25.0f * Config.FilteredStatusCustom.Count);
             if (ySize > 125.0f) {
@@ -104,9 +104,9 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
             if (statusSheet != null && ImGui.BeginTable("##FilteredStatusCustom", 4, ImGuiTableFlags.BordersInnerH | ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.ScrollY, new Vector2(-1, ySize * ImGuiHelpers.GlobalScale))) {
                 ImGui.TableSetupScrollFreeze(0, 1);
 
-                ImGui.TableSetupColumn("Status ID");
-                ImGui.TableSetupColumn("Icon", ImGuiTableColumnFlags.WidthFixed, 25 * ImGuiHelpers.GlobalScale);
-                ImGui.TableSetupColumn("Name");
+                ImGui.TableSetupColumn(TwLoc.T("Status ID"));
+                ImGui.TableSetupColumn(TwLoc.T("Icon"), ImGuiTableColumnFlags.WidthFixed, 25 * ImGuiHelpers.GlobalScale);
+                ImGui.TableSetupColumn(TwLoc.T("Name"));
                 ImGui.TableSetupColumn("", ImGuiTableColumnFlags.WidthFixed, 20 * ImGuiHelpers.GlobalScale);
 
                 ImGui.TableHeadersRow();
@@ -149,7 +149,7 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
 
                 hasChanged |= DrawStatusPopup();
             } else {
-                ImGui.TextColored(ImGuiColors.DalamudRed, "Could not load status sheet, custom filtered status are unavailable.");
+                ImGui.TextColored(ImGuiColors.DalamudRed, TwLoc.T("Could not load status sheet, custom filtered status are unavailable."));
             }
 
             if (hasChanged) {
@@ -369,9 +369,9 @@ namespace SimpleTweaksPlugin.Tweaks.UiAdjustment {
             if (statusSheet != null && ImGui.BeginTable("##PersonalStatusList", 3, ImGuiTableFlags.BordersInnerH | ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.ScrollY)) {
                 ImGui.TableSetupScrollFreeze(0, 1);
 
-                ImGui.TableSetupColumn("Status ID");
-                ImGui.TableSetupColumn("Icon");
-                ImGui.TableSetupColumn("Name");
+                ImGui.TableSetupColumn(TwLoc.T("Status ID"));
+                ImGui.TableSetupColumn(TwLoc.T("Icon"));
+                ImGui.TableSetupColumn(TwLoc.T("Name"));
 
                 ImGui.TableHeadersRow();
 

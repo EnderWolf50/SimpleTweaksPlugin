@@ -31,12 +31,12 @@ public unsafe class DisableChatAutoscroll : ChatTweaks.SubTweak {
     private void DrawPanelConfig(string name, ref bool hasChanged, PanelConfig panelConfig) {
         using var _ = ImRaii.PushId(name);
 
-        hasChanged |= ImGui.Checkbox($"Disable Autoscroll in {name}", ref panelConfig.Enabled);
+        hasChanged |= ImGui.Checkbox(TwLoc.F("Disable Autoscroll in {0}", name), ref panelConfig.Enabled);
 
         if (panelConfig.Enabled) {
             ImGui.SetNextItemWidth(90 * ImGuiHelpers.GlobalScale);
             ImGui.Indent();
-            hasChanged |= ImGui.InputInt("Minimum messages below scroll", ref panelConfig.Tolerance);
+            hasChanged |= ImGui.InputInt(TwLoc.T("Minimum messages below scroll"), ref panelConfig.Tolerance);
             ImGui.Unindent();
         }
 
@@ -44,10 +44,10 @@ public unsafe class DisableChatAutoscroll : ChatTweaks.SubTweak {
     }
 
     protected void DrawConfig(ref bool hasChanged) {
-        DrawPanelConfig("Tab 1", ref hasChanged, Config.Panel0);
-        DrawPanelConfig("Tab 2", ref hasChanged, Config.Panel1);
-        DrawPanelConfig("Tab 3", ref hasChanged, Config.Panel2);
-        DrawPanelConfig("Tab 4", ref hasChanged, Config.Panel3);
+        DrawPanelConfig(TwLoc.T("Tab 1"), ref hasChanged, Config.Panel0);
+        DrawPanelConfig(TwLoc.T("Tab 2"), ref hasChanged, Config.Panel1);
+        DrawPanelConfig(TwLoc.T("Tab 3"), ref hasChanged, Config.Panel2);
+        DrawPanelConfig(TwLoc.T("Tab 4"), ref hasChanged, Config.Panel3);
     }
 
     private delegate void* ScrollToBottomDelegate(LogViewer* a1);

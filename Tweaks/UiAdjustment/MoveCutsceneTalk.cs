@@ -71,9 +71,9 @@ public unsafe class MoveCutsceneTalk : Tweak {
         addon->SetPosition((short)position.X, (short)position.Y);
     }
 
-    private readonly Dictionary<PositionKind, string> horizontalPositionKindLabels = new() { [PositionKind.FromMin] = "From Left Side", [PositionKind.FromCentre] = "From Center", [PositionKind.FromMax] = "From Right Side", };
+    private readonly Dictionary<PositionKind, string> horizontalPositionKindLabels = new() { [PositionKind.FromMin] = TwLoc.T("From Left Side"), [PositionKind.FromCentre] = TwLoc.T("From Center"), [PositionKind.FromMax] = TwLoc.T("From Right Side"), };
 
-    private readonly Dictionary<PositionKind, string> verticalPositionKindLabels = new() { [PositionKind.FromMin] = "From Top", [PositionKind.FromCentre] = "From Center", [PositionKind.FromMax] = "From Bottom", };
+    private readonly Dictionary<PositionKind, string> verticalPositionKindLabels = new() { [PositionKind.FromMin] = TwLoc.T("From Top"), [PositionKind.FromCentre] = TwLoc.T("From Center"), [PositionKind.FromMax] = TwLoc.T("From Bottom"), };
 
     protected void DrawConfig() {
         var anyChange = false;
@@ -104,8 +104,8 @@ public unsafe class MoveCutsceneTalk : Tweak {
             ImGui.Text(label);
         }
 
-        PositionEditor("Horizontal", ref TweakConfig.AddonTalkConfig.Position.X, ref TweakConfig.AddonTalkConfig.HorizontalPositionKind, horizontalPositionKindLabels, Device.Instance()->Width);
-        PositionEditor("Vertical", ref TweakConfig.AddonTalkConfig.Position.Y, ref TweakConfig.AddonTalkConfig.VerticalPositionKind, verticalPositionKindLabels, Device.Instance()->Height);
+        PositionEditor(TwLoc.T("Horizontal"), ref TweakConfig.AddonTalkConfig.Position.X, ref TweakConfig.AddonTalkConfig.HorizontalPositionKind, horizontalPositionKindLabels, Device.Instance()->Width);
+        PositionEditor(TwLoc.T("Vertical"), ref TweakConfig.AddonTalkConfig.Position.Y, ref TweakConfig.AddonTalkConfig.VerticalPositionKind, verticalPositionKindLabels, Device.Instance()->Height);
 
         if (anyChange) Enable();
     }
