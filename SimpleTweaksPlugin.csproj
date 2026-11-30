@@ -105,7 +105,7 @@
         <Compile Remove="lib\**" />
 	</ItemGroup>
     <ItemGroup>
-        <EmbeddedResource Include="Localization\zh-TW.json" LogicalName="SimpleTweaksPlugin.Localization.zh-TW.json" WithCulture="false" />
+        <EmbeddedResource Include="Localization\zh-TW.strings.json" LogicalName="SimpleTweaksPlugin.Localization.zh-TW.json" WithCulture="false" />
     </ItemGroup>
     <Target Name="Clean CS" Condition="'$(Configuration)'!='CustomCS' and $([MSBuild]::IsOSPlatform('Windows'))" BeforeTargets="PreBuildEvent">
         <Exec Command="del $(TargetDir)FFXIVClientStructs.dll" EchoOff="true" StandardErrorImportance="low" StandardOutputImportance="low"/>
