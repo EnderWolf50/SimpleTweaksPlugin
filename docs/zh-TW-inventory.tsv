@@ -1331,7 +1331,7 @@ ecbe84dba8	TweakSystem/BaseTweak.cs	70	log	-	InvalidTemplate.Error({0}): {1}
 9f72f5110c	TweakSystem/BaseTweak.cs	104	preserve	-	{0} - {1}			
 e7f5400195	TweakSystem/BaseTweak.cs	105	preserve	-	{0} / {1}			
 329e64d12b	TweakSystem/BaseTweak.cs	105	preserve	-	[{0}] {1}			
-a46f000599	TweakSystem/BaseTweak.cs	115	internal-id	-	##previewButton			
+2cbb917678	TweakSystem/BaseTweak.cs	115	internal-id	-				
 f7a6302165	TweakSystem/BaseTweak.cs	119	preserve	-	TweakPreviews			
 6200f6b4fe	TweakSystem/BaseTweak.cs	119	preserve	-	{0}.png			
 4a01d7c91a	TweakSystem/BaseTweak.cs	124	translate	P1	Image Loading...		圖片載入中……	
@@ -1597,26 +1597,26 @@ d4b649e3f5	Tweaks/Chat/ChatNameColours.cs	138	preserve	-	RandomColours
 c966392b57	Tweaks/Chat/ChatNameColours.cs	138	preserve	-	Use random colours for unlisted players			covered by Loc.Localize
 879d26f0b6	Tweaks/Chat/ChatNameColours.cs	142	preserve	-	ApplyDefaultColour			
 93c3569165	Tweaks/Chat/ChatNameColours.cs	142	preserve	-	Use a specific colour for unlisted players			covered by Loc.Localize
-250caf5f63	Tweaks/Chat/ChatNameColours.cs	149	internal-id	-	##picker_default			
-2b23199acb	Tweaks/Chat/ChatNameColours.cs	151	internal-id	-				
+2b23199acb	Tweaks/Chat/ChatNameColours.cs	149	internal-id	-				
+59af946f48	Tweaks/Chat/ChatNameColours.cs	151	preserve	-				
 28c50d751a	Tweaks/Chat/ChatNameColours.cs	154	internal-id	-	forcedPlayerNames			
-59af946f48	Tweaks/Chat/ChatNameColours.cs	155	preserve	-				
+d01e6a29c4	Tweaks/Chat/ChatNameColours.cs	155	preserve	-				
 ff6d777570	Tweaks/Chat/ChatNameColours.cs	156	preserve	-	Player Name	Player Name=玩家名#Addon:9818:0		covered by Loc.Localize
 d293b8992a	Tweaks/Chat/ChatNameColours.cs	157	preserve	-	Server			covered by Loc.Localize
-d01e6a29c4	Tweaks/Chat/ChatNameColours.cs	158	preserve	-				
+5af115c80b	Tweaks/Chat/ChatNameColours.cs	158	internal-id	-				
 e45c8154bd	Tweaks/Chat/ChatNameColours.cs	166	preserve	-	X			
 09b0a1806b	Tweaks/Chat/ChatNameColours.cs	190	preserve	-	{0}			
 25068b8691	Tweaks/Chat/ChatNameColours.cs	193	preserve	-	{0}			
-5af115c80b	Tweaks/Chat/ChatNameColours.cs	208	internal-id	-				
+4108d319d5	Tweaks/Chat/ChatNameColours.cs	208	internal-id	-				
 ef838adb31	Tweaks/Chat/ChatNameColours.cs	214	translate	P1	add glow		新增光暈	
-4108d319d5	Tweaks/Chat/ChatNameColours.cs	219	internal-id	-				
+38484b1e85	Tweaks/Chat/ChatNameColours.cs	219	internal-id	-				
 d45ff17e50	Tweaks/Chat/ChatNameColours.cs	224	translate	P1	remove glow		移除光暈	
-cff1e026c3	Tweaks/Chat/ChatNameColours.cs	229	internal-id	-	##picker_{0}@{1}			
+719b6cc4f5	Tweaks/Chat/ChatNameColours.cs	229	internal-id	-				
 0e82e879cc	Tweaks/Chat/ChatNameColours.cs	239	preserve	-	+			
 262a1b578f	Tweaks/Chat/ChatNameColours.cs	242	preserve	-	NameAlreadyAddedError			
 865764bc99	Tweaks/Chat/ChatNameColours.cs	242	preserve	-	Name is already in list.			covered by Loc.Localize
-38484b1e85	Tweaks/Chat/ChatNameColours.cs	259	internal-id	-				
-719b6cc4f5	Tweaks/Chat/ChatNameColours.cs	266	internal-id	-				
+e010886531	Tweaks/Chat/ChatNameColours.cs	259	internal-id	-				
+7974a88838	Tweaks/Chat/ChatNameColours.cs	266	internal-id	-				
 503235eec9	Tweaks/Chat/ChatNameColours.cs	268	internal-id	-	serverSelectDC			
 32a9a722fc	Tweaks/Chat/ChatNameColours.cs	271	internal-id	-	regionSelectDC			
 b4e6d9abf1	Tweaks/Chat/ChatNameColours.cs	310	translate	P1	Add {0}		新增 {0}	
@@ -1625,7 +1625,7 @@ a68897835c	Tweaks/Chat/ChatNameColours.cs	324	internal-id	-	chatChannelConfig
 08090a3494	Tweaks/Chat/ChatNameColours.cs	325	translate	P1	Channel		頻道	
 cbecf79f99	Tweaks/Chat/ChatNameColours.cs	326	translate	P1	Colour Sender Name		為發言者名稱上色	
 74f58a13fd	Tweaks/Chat/ChatNameColours.cs	327	translate	P1	Colour Names in Message		為訊息中的名稱上色	
-e010886531	Tweaks/Chat/ChatNameColours.cs	341	internal-id	-				
+0247e9066d	Tweaks/Chat/ChatNameColours.cs	341	internal-id	-				
 666beeee2a	Tweaks/Chat/ChatNameColours.cs	341	translate	P1	Add Channel...		新增頻道……	
 bfd67c47e2	Tweaks/Chat/ChatNameColours.cs	348	preserve	-	{0}			
 eb22ff0ad9	Tweaks/Chat/ChatNameColours.cs	348	preserve	-	{0}			
@@ -1768,7 +1768,7 @@ f0227bedaf	Tweaks/Chat/HideChatAuto.cs	28	preserve	-	ChatLog
 d45638aa46	Tweaks/Chat/HideChatAuto.cs	28	preserve	-	ChatLogPanel_2			
 d147e42b31	Tweaks/Chat/HideChatAuto.cs	28	preserve	-	ChatLogPanel_3			
 e137e9463c	Tweaks/Chat/HideChatAuto.cs	31	translate	P1	Everywhere		所有地方	
-b6459160b8	Tweaks/Chat/HideChatAuto.cs	34	translate	P1	In Instance	!instance=分線#glossary	在副本中	
+b6459160b8	Tweaks/Chat/HideChatAuto.cs	34	translate	P1	In Instance	!instance=分流#glossary	在副本中	
 671e66dc6a	Tweaks/Chat/HideChatAuto.cs	35	translate	P1	In Battle	Battle=戰鬥#Addon:663:0	戰鬥中	
 dd0272a682	Tweaks/Chat/HideChatAuto.cs	36	translate	P1	In Cutscenes		過場動畫中	
 9653bc26e2	Tweaks/Chat/HideChatAuto.cs	73	preserve	-	ChatLog			
@@ -1942,13 +1942,15 @@ f71d727a7c	Tweaks/ClickableAlarm.cs	43	parser	-	_DTR
 991f4573de	Tweaks/ClickableAlarm.cs	45	preserve	-	/alarm			
 9f74923b7b	Tweaks/CombatMovementControl.cs	9	preserve	-	Combat Movement Type Control	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0;Control=加工精度#Addon:275:0		covered by Loc.Localize
 a133cd6ed3	Tweaks/CombatMovementControl.cs	10	preserve	-	Set movement type between Standard and Legacy when in/out of combat or when weapon is drawn/sheathed.	Legacy=傳奇#Addon:3356:0		covered by Loc.Localize
-3d9f739525	Tweaks/CombatMovementControl.cs	30	preserve	-	{0}			
 a5c30f1ae0	Tweaks/CombatMovementControl.cs	38	translate	P1	Out of Combat		非戰鬥中	
 897ff235f4	Tweaks/CombatMovementControl.cs	39	translate	P1	In Combat		戰鬥中	
 c918bb73f0	Tweaks/CombatMovementControl.cs	40	translate	P1	Weapon Drawn		拔出武器時	
 c95543a0af	Tweaks/CombatMovementControl.cs	41	translate	P1	Weapon Sheathed		收起武器時	
 738b2c78ad	Tweaks/CombatMovementControl.cs	62	preserve	-	MoveMode			
 c448092ad8	Tweaks/CombatMovementControl.cs	70	preserve	-	MoveMode			
+54f1eec83e	Tweaks/CombatMovementControl.cs	79	translate	P1	Ignore		忽略	
+ede339ae6d	Tweaks/CombatMovementControl.cs	80	translate	P1	Standard		標準	from Addon:7551:0 / 7552:0 movement types
+0ec4eae0b4	Tweaks/CombatMovementControl.cs	81	translate	P1	Legacy	!Legacy=傳奇#Addon:3356:0	傳統	from Addon:7552:0 傳統：基於視角朝向的操作方式
 eb32294abe	Tweaks/CommandAlias.cs	16	preserve	-	Command Alias	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		covered by Loc.Localize
 8f5e0acff1	Tweaks/CommandAlias.cs	17	preserve	-	Allows replacing commands typed into chat box with other commands.			covered by Loc.Localize
 d6ef31db6d	Tweaks/CommandAlias.cs	30	preserve	-	xlplugins			
@@ -3932,6 +3934,10 @@ d1d701b405	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	577	internal-id	-
 cb94781209	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	587	translate	P1	Automatically Select Grand Company	Grand Company=軍隊#Addon:337:0	自動選擇軍隊	
 4d8f4f5360	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	592	translate	P1	If enabled, grand company seals will be automatically adjusted to show your current grand company.	Grand Company=軍隊#Addon:337:0;grand company seals=軍票#Addon:3284:0	啟用後，軍票將自動調整為顯示你目前所屬的軍隊。	
 d69a4f561f	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	634	preserve	-	n0			
+0e34a88ec7	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	729	translate	P1	Left		左	
+261809a8fb	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	730	translate	P1	Right		右	
+2be3216087	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	731	translate	P1	Up		上	
+fa16d84404	Tweaks/UiAdjustment/ExpandedCurrencyDisplay.cs	732	translate	P1	Down		下	
 5496769230	Tweaks/UiAdjustment/ExtendedDesynthesisWindow.cs	18	preserve	-	Extended Desynthesis Window	Extended=較大#Addon:8188:0;Desynthesis=道具分解#Addon:1815:0;Desynthesis=分解#GeneralAction:5:0		covered by Loc.Localize
 ed27ea82d2	Tweaks/UiAdjustment/ExtendedDesynthesisWindow.cs	19	preserve	-	Shows your current desynthesis level and the item's optimal level on the desynthesis item selection window.\nAlso indicates if an item is part of a gear set, optionally preventing selection of gearset items.	Gear Set=套裝#Addon:756:0		covered by Loc.Localize
 7d62113201	Tweaks/UiAdjustment/ExtendedDesynthesisWindow.cs	44	preserve	-	BlockClickOnGearset			
@@ -4217,6 +4223,9 @@ e360bcad7d	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	56	preserve	-	_T
 085e1b3207	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	142	preserve	-	_TargetInfoCastBar			
 734d340bfe	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	143	preserve	-	_TargetInfo			
 5c4f2d32d9	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	144	preserve	-	_FocusTargetInfo			
+a0696e402d	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	166	translate	P1	Left		左	
+8e29bc67b3	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	167	translate	P1	Right		右	
+e83abab5ec	Tweaks/UiAdjustment/ImprovedInterruptableCastbars.cs	168	translate	P1	TopLeft		左上	
 63e8874047	Tweaks/UiAdjustment/ImprovedWorldVisit.cs	10	preserve	-	Cleaner World Visit Menu	World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3		covered by Loc.Localize
 34460a12d7	Tweaks/UiAdjustment/ImprovedWorldVisit.cs	11	preserve	-	Cleans up the world visit menu and shows your current location in order on the list.	World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3		covered by Loc.Localize
 b169c86a89	Tweaks/UiAdjustment/ImprovedWorldVisit.cs	13	preserve	-	WorldTravelSelect			
@@ -4683,6 +4692,12 @@ ec6423efb6	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	153	preserve	-	00.00
 8696a6eafc	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	196	preserve	-	_TargetInfoCastBar			
 6ed9fc9168	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	197	preserve	-	_TargetInfo			
 d0f632a7a4	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	198	preserve	-	_FocusTargetInfo			
+b94a5f30a9	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	215	translate	P1	Right		右	
+bc6df532cd	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	216	translate	P1	Left		左	
+787073b323	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	217	translate	P1	TopLeft		左上	
+1368e945da	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	218	translate	P1	TopRight		右上	
+f4e45ba3b5	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	219	translate	P1	BottomLeft		左下	
+16461de031	Tweaks/UiAdjustment/TargetCastbarCountdown.cs	220	translate	P1	BottomRight		右下	
 0894ebf70c	Tweaks/UiAdjustment/TargetHP.cs	13	preserve	-	Target HP			covered by Loc.Localize
 a3564d2021	Tweaks/UiAdjustment/TargetHP.cs	14	preserve	-	Displays the exact (or optionally rounded) value of target's hitpoints.			covered by Loc.Localize
 098333b735	Tweaks/UiAdjustment/TargetHP.cs	34	translate	P1	Full Number		完整數字	wrapped at use: TwLoc.T(GetDescription()) in BaseTweak.DrawAutoConfig and TargetHP.DrawConfig

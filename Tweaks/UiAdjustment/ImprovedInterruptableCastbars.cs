@@ -37,11 +37,11 @@ public unsafe class ImprovedInterruptableCastbars : UiAdjustments.SubTweak{
         ImGui.TextUnformatted(TwLoc.T("Select which direction relative to Cast Bar to show interrupt icon"));
         
         ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X / 3.0f);
-        using var combo = ImRaii.Combo(TwLoc.T("Direction"), TweakConfig.Position.ToString());
+        using var combo = ImRaii.Combo(TwLoc.T("Direction"), PositionName(TweakConfig.Position));
         if (!combo) return;
         
         foreach (var direction in Enum.GetValues<NodePosition>()) {
-            if (ImGui.Selectable(direction.ToString(), TweakConfig.Position == direction)) {
+            if (ImGui.Selectable(PositionName(direction), TweakConfig.Position == direction)) {
                 TweakConfig.Position = direction;
                 SaveConfig(TweakConfig);
                 FreeAllNodes();
@@ -161,4 +161,11 @@ public unsafe class ImprovedInterruptableCastbars : UiAdjustments.SubTweak{
             UiHelper.UnlinkAndFreeImageNode(imageNode, addon);
         }
     }
+
+    private static string PositionName(NodePosition value) => value switch {
+        NodePosition.Left => TwLoc.T("Left"),
+        NodePosition.Right => TwLoc.T("Right"),
+        NodePosition.TopLeft => TwLoc.T("TopLeft"),
+        _ => value.ToString(),
+    };
 }

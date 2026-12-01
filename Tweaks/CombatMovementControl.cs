@@ -27,10 +27,10 @@ public unsafe class CombatMovementControl : Tweak {
 
     protected void DrawConfig() {
         void ShowOption(string label, ref MoveModeType c) {
-            if (ImGui.BeginCombo(label, $"{c}")) {
-                if (ImGui.Selectable(nameof(MoveModeType.Ignore), c == MoveModeType.Ignore)) c = MoveModeType.Ignore;
-                if (ImGui.Selectable(nameof(MoveModeType.Standard), c == MoveModeType.Standard)) c = MoveModeType.Standard;
-                if (ImGui.Selectable(nameof(MoveModeType.Legacy), c == MoveModeType.Standard)) c = MoveModeType.Legacy;
+            if (ImGui.BeginCombo(label, MoveModeName(c))) {
+                if (ImGui.Selectable(MoveModeName(MoveModeType.Ignore), c == MoveModeType.Ignore)) c = MoveModeType.Ignore;
+                if (ImGui.Selectable(MoveModeName(MoveModeType.Standard), c == MoveModeType.Standard)) c = MoveModeType.Standard;
+                if (ImGui.Selectable(MoveModeName(MoveModeType.Legacy), c == MoveModeType.Standard)) c = MoveModeType.Legacy;
                 ImGui.EndCombo();
             }
         }
@@ -74,4 +74,11 @@ public unsafe class CombatMovementControl : Tweak {
     protected override void Disable() {
         Service.Condition.ConditionChange -= OnConditionChange;
     }
+
+    private static string MoveModeName(MoveModeType value) => value switch {
+        MoveModeType.Ignore => TwLoc.T("Ignore"),
+        MoveModeType.Standard => TwLoc.T("Standard"),
+        MoveModeType.Legacy => TwLoc.T("Legacy"),
+        _ => value.ToString(),
+    };
 }

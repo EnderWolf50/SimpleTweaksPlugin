@@ -87,9 +87,9 @@ public unsafe class TargetCastbarCountdown : UiAdjustments.SubTweak {
 
     private bool DrawCombo(ref NodePosition setting, string label) {
         ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
-        if (ImGui.BeginCombo(label, setting.ToString())) {
+        if (ImGui.BeginCombo(label, PositionName(setting))) {
             foreach (var direction in Enum.GetValues<NodePosition>()) {
-                if (ImGui.Selectable(direction.ToString(), setting == direction)) {
+                if (ImGui.Selectable(PositionName(direction), setting == direction)) {
                     setting = direction;
                     ImGui.EndCombo();
                     return true;
@@ -210,4 +210,14 @@ public unsafe class TargetCastbarCountdown : UiAdjustments.SubTweak {
             UiHelper.UnlinkAndFreeTextNode(textNode, addon);
         }
     }
+
+    private static string PositionName(NodePosition value) => value switch {
+        NodePosition.Right => TwLoc.T("Right"),
+        NodePosition.Left => TwLoc.T("Left"),
+        NodePosition.TopLeft => TwLoc.T("TopLeft"),
+        NodePosition.TopRight => TwLoc.T("TopRight"),
+        NodePosition.BottomLeft => TwLoc.T("BottomLeft"),
+        NodePosition.BottomRight => TwLoc.T("BottomRight"),
+        _ => value.ToString(),
+    };
 }

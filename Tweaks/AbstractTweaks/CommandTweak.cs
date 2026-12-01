@@ -17,7 +17,7 @@ public abstract class CommandTweak : Tweak {
     protected abstract string Command { get; }
     protected string CustomOrDefaultCommand => customMainCommand.IsNullOrEmpty() ? Command.TrimStart('/') : customMainCommand.TrimStart('/');
     protected virtual string[] Alias => [];
-    protected virtual string HelpMessage => $"[{Plugin.Name} {Name}";
+    protected virtual string HelpMessage => $"[{Plugin.Name} {LocalizedName}";
     protected virtual bool ShowInHelp => true;
 
     protected abstract void OnCommand(string args);
