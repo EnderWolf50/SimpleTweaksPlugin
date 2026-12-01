@@ -3285,15 +3285,17 @@ c9844987f2	Tweaks/TryOnCorrectItem.cs	46	translate	P1	No Modifier		無修飾鍵
 34a7f91c2a	Tweaks/TryOnCorrectItem.cs	47	translate	P1	Holding Shift		按住 Shift	
 e7538a4f97	Tweaks/TryOnCorrectItem.cs	48	translate	P1	Manage		管理	
 18b79899e7	Tweaks/TryOnCorrectItem.cs	56	internal-id	-	tryOnCorrectWindowSettings_{0}			
+75dafa5ba0	Tweaks/TryOnCorrectItem.cs	58	parser	-	Default			
+adf1dcaf1a	Tweaks/TryOnCorrectItem.cs	58	translate	P1	Default		預設	
 60354df411	Tweaks/TryOnCorrectItem.cs	64	internal-id	-				
 43ff058f20	Tweaks/TryOnCorrectItem.cs	64	preserve	-	{0}			
 a7ac7491a1	Tweaks/TryOnCorrectItem.cs	66	preserve	-	{0}			
 69b4373227	Tweaks/TryOnCorrectItem.cs	70	preserve	-	{0}			
 27139a6e22	Tweaks/TryOnCorrectItem.cs	76	translate	P1	No Modifier		無修飾鍵	
 bdad528f92	Tweaks/TryOnCorrectItem.cs	78	translate	P1	Holding Shift		按住 Shift	
-75dafa5ba0	Tweaks/TryOnCorrectItem.cs	81	parser	-	Default			
+ba4fc334f5	Tweaks/TryOnCorrectItem.cs	81	parser	-	Default			
 21408e5212	Tweaks/TryOnCorrectItem.cs	82	translate	P1	Remove		移除	
-adf1dcaf1a	Tweaks/TryOnCorrectItem.cs	92	translate	P1	Default		預設	
+e4cec94854	Tweaks/TryOnCorrectItem.cs	92	preserve	-	Default			English row key; translated at ImGui.Text
 873b7e1167	Tweaks/TryOnCorrectItem.cs	100	internal-id	-				
 8163f4a229	Tweaks/TryOnCorrectItem.cs	100	translate	P1	Select Window to Add...		選擇要新增的視窗……	
 4b1b41fcc8	Tweaks/TryOnCorrectItem.cs	141	log	-	Try on from : {0}			

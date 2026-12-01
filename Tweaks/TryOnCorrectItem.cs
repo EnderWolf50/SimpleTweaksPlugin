@@ -55,7 +55,7 @@ public class TryOnCorrectItem : Tweak {
 
             ImGui.PushID($"tryOnCorrectWindowSettings_{name}");
             ImGui.TableNextColumn();
-            ImGui.Text(name);
+            ImGui.Text(name == "Default" ? TwLoc.T("Default") : name);
             ImGui.TableNextColumn();
 
             void ValueEditor(string key, ref TryOnItem value)
@@ -89,7 +89,7 @@ public class TryOnCorrectItem : Tweak {
             return editorChanged;
         }
 
-        hasChanged |= Editor(TwLoc.T("Default"), Config.Default);
+        hasChanged |= Editor("Default", Config.Default);
         foreach (var (name, settings) in Config.WindowSettings) {
             hasChanged |= Editor(name, settings);
         }
