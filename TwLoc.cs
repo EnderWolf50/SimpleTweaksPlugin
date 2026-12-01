@@ -59,6 +59,12 @@ internal static class TwLoc
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 
+    public static bool IsActive => active && Loc.CurrentLanguage == "zh-TW" && catalog is not null;
+
+    // For a combo item whose text comes from a function that already translates: unchanged in English,
+    // and with tw an ID that does not depend on the translation.
+    public static string WithId(string shown, string id) => IsActive ? shown + "###" + id : shown;
+
     // Follows SimpleTweaks' own language setting, so its two string sets never mix languages.
     private static void OnLanguageChanged(string language) => active = true;
 }

@@ -41,7 +41,7 @@ public unsafe class ImprovedInterruptableCastbars : UiAdjustments.SubTweak{
         if (!combo) return;
         
         foreach (var direction in Enum.GetValues<NodePosition>()) {
-            if (ImGui.Selectable(PositionName(direction), TweakConfig.Position == direction)) {
+            if (ImGui.Selectable(TwLoc.WithId(PositionName(direction), direction.ToString()), TweakConfig.Position == direction)) {
                 TweakConfig.Position = direction;
                 SaveConfig(TweakConfig);
                 FreeAllNodes();

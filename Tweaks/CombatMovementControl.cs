@@ -28,9 +28,9 @@ public unsafe class CombatMovementControl : Tweak {
     protected void DrawConfig() {
         void ShowOption(string label, ref MoveModeType c) {
             if (ImGui.BeginCombo(label, MoveModeName(c))) {
-                if (ImGui.Selectable(MoveModeName(MoveModeType.Ignore), c == MoveModeType.Ignore)) c = MoveModeType.Ignore;
-                if (ImGui.Selectable(MoveModeName(MoveModeType.Standard), c == MoveModeType.Standard)) c = MoveModeType.Standard;
-                if (ImGui.Selectable(MoveModeName(MoveModeType.Legacy), c == MoveModeType.Standard)) c = MoveModeType.Legacy;
+                if (ImGui.Selectable(TwLoc.WithId(MoveModeName(MoveModeType.Ignore), nameof(MoveModeType.Ignore)), c == MoveModeType.Ignore)) c = MoveModeType.Ignore;
+                if (ImGui.Selectable(TwLoc.WithId(MoveModeName(MoveModeType.Standard), nameof(MoveModeType.Standard)), c == MoveModeType.Standard)) c = MoveModeType.Standard;
+                if (ImGui.Selectable(TwLoc.WithId(MoveModeName(MoveModeType.Legacy), nameof(MoveModeType.Legacy)), c == MoveModeType.Standard)) c = MoveModeType.Legacy;
                 ImGui.EndCombo();
             }
         }

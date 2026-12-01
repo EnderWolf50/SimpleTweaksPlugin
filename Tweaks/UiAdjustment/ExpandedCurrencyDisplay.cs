@@ -337,7 +337,7 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
         ImGui.SetNextItemWidth(regionSize.X * 2.0f / 3.0f);
         if (ImGui.BeginCombo(TwLoc.T("Direction"), DirectionName(TweakConfig.DisplayDirection))) {
             foreach (var direction in Enum.GetValues<Direction>()) {
-                if (ImGui.Selectable(DirectionName(direction), TweakConfig.DisplayDirection == direction)) {
+                if (ImGui.Selectable(TwLoc.WithId(DirectionName(direction), direction.ToString()), TweakConfig.DisplayDirection == direction)) {
                     TweakConfig.DisplayDirection = direction;
                     TweakConfig.GridGrowth = direction switch {
                         Direction.Up when TweakConfig.GridGrowth is not Direction.Right => Direction.Left,
@@ -386,7 +386,7 @@ public unsafe class ExpandedCurrencyDisplay : UiAdjustments.SubTweak {
                     if (TweakConfig.DisplayDirection is Direction.Up or Direction.Down && direction is Direction.Up or Direction.Down) continue;
                     if (TweakConfig.DisplayDirection is Direction.Left or Direction.Right && direction is Direction.Left or Direction.Right) continue;
                     
-                    if (ImGui.Selectable(DirectionName(direction), TweakConfig.DisplayDirection == direction))
+                    if (ImGui.Selectable(TwLoc.WithId(DirectionName(direction), direction.ToString()), TweakConfig.DisplayDirection == direction))
                     {
                         TweakConfig.GridGrowth = direction;
                         SaveConfig(TweakConfig);

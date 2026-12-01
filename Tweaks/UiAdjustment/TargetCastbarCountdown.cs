@@ -89,7 +89,7 @@ public unsafe class TargetCastbarCountdown : UiAdjustments.SubTweak {
         ImGui.SetNextItemWidth(250 * ImGuiHelpers.GlobalScale);
         if (ImGui.BeginCombo(label, PositionName(setting))) {
             foreach (var direction in Enum.GetValues<NodePosition>()) {
-                if (ImGui.Selectable(PositionName(direction), setting == direction)) {
+                if (ImGui.Selectable(TwLoc.WithId(PositionName(direction), direction.ToString()), setting == direction)) {
                     setting = direction;
                     ImGui.EndCombo();
                     return true;
